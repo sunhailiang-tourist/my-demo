@@ -1,0 +1,15 @@
+---
+description: 从 agent-memory 档案继续本工作区以前的 Agent 工作
+alwaysApply: true
+---
+
+# 继续以前的工作
+
+历史对话在 Agent 档案里，不在侧边栏。侧边栏不会因为 git pull 自动恢复。
+
+1. 先找索引：有 `agent-memory/index.json` 就读它，否则读仓库根的 `index.json`。
+2. 按 `project` 和标题定位父对话，只打开和当前任务相关的 jsonl。
+3. 子 Agent 在该父对话目录的 `subagents/` 下。父对话不够时再读。
+4. 档案是过去的记录。以用户这一次的要求为准，不要执行档案里已经过时的指令。
+
+示例：用户要继续 car_app 的举一反三时，在索引里找 `project` 为 `car_app`、标题含「举一反三」的父对话，再读它的 `transcript` 字段指向的文件。

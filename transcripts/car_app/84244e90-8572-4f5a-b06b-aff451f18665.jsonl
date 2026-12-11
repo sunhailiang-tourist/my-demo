@@ -1,0 +1,2 @@
+{"role":"user","message":{"content":[{"type":"text","text":"<user_query>\n你好啊\n</user_query>"}]}}
+{"role":"assistant","message":{"content":[{"type":"text","text":"你好！我是你的编程助手。\n\n看到你在 `car_app` 项目里，需要我帮你做什么都可以——比如看代码、改功能、查 bug、写测试，或者聊聊项目结构。直接说你的需求就行。\n\n[REDACTED]"}]}}
