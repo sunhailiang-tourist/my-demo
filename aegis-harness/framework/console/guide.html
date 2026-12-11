@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aegis Console · 命令</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <strong>Aegis Console</strong>
+    <nav>
+      <a href="/">上手</a>
+      <a class="active" href="/guide.html">命令毕业</a>
+    </nav>
+  </header>
+  <main>
+    <p class="muted">离开界面后只靠这些命令即可完成接入与日常步步流。</p>
+    <section class="card">
+      <h2>接入（一次性）</h2>
+      <table class="cmd">
+        <tr><th>步骤</th><th>命令</th></tr>
+        <tr><td>一步托管</td><td><code>aegisctl setup --yes --mode solo --profile fullstack</code></td></tr>
+        <tr><td>自检</td><td><code>aegisctl doctor</code></td></tr>
+        <tr><td>pre-commit</td><td><code>pre-commit install</code></td></tr>
+        <tr><td>态势</td><td><code>aegisctl solo</code></td></tr>
+        <tr><td>仅装栈</td><td><code>aegisctl scaffold --list</code> · <code>aegisctl scaffold --stack fastapi</code></td></tr>
+        <tr><td>上手台</td><td><code>aegisctl console</code></td></tr>
+      </table>
+    </section>
+    <section class="card" style="margin-top:1rem">
+      <h2>日常（步步流）</h2>
+      <table class="cmd">
+        <tr><th>你说</th><th>机械</th></tr>
+        <tr><td>材料已齐</td><td><code>aegisctl gate materials</code></td></tr>
+        <tr><td>确认规划</td><td><code>aegisctl gate plan</code></td></tr>
+        <tr><td>（Test 写计划后）</td><td><code>aegisctl gate test</code></td></tr>
+        <tr><td>可以开始</td><td><code>aegisctl gate start --step N</code></td></tr>
+        <tr><td>Step 验收后</td><td><code>aegisctl gate step --step N -k 'AC'</code></td></tr>
+        <tr><td>终轮</td><td><code>aegisctl gate delivery</code></td></tr>
+        <tr><td>可以提交</td><td><code>aegisctl commit-check</code> → git commit</td></tr>
+      </table>
+      <p class="muted">前端 lane：加 <code>--lane frontend</code>。真源文档：<code>docs/HOSTED-CODING.md</code> · <code>docs/ONE-PERSON-LOOP.md</code></p>
+    </section>
+  </main>
+</body>
+</html>

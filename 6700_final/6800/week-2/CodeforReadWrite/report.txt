@@ -1,0 +1,48 @@
+作业1 编程部分性能分析报告
+
+1. 实验设置
+
+这次实现了三个分类器：朴素贝叶斯、逻辑回归、决策树。
+
+数据怎么划分的：
+- Iris：训练比例 0.7，random.seed(1)
+- Congress：同样 0.7，seed=1；投票里的 ? 按第三种取值处理（编码成 2）
+- MONKS-1/2/3：直接用官方 train / test，没有自己再划
+
+指标用了三个：accuracy、precision、recall。后两个是 macro average。
+
+2. 测试集结果
+
+Dataset     Model                   Accuracy  Precision  Recall
+----------------------------------------------------------------
+Iris        naive_bayes               0.9556     0.9556  0.9608
+Iris        logistic_regression       0.9333     0.9375  0.9412
+Iris        decision_tree             0.9556     0.9556  0.9608
+Congress    naive_bayes               0.9237     0.9224  0.9260
+Congress    logistic_regression       0.9466     0.9455  0.9468
+Congress    decision_tree             0.9160     0.9158  0.9144
+MONKS-1     naive_bayes               0.7130     0.7152  0.7130
+MONKS-1     logistic_regression       0.6574     0.6577  0.6574
+MONKS-1     decision_tree             0.8241     0.8245  0.8241
+MONKS-2     naive_bayes               0.6157     0.4870  0.4928
+MONKS-2     logistic_regression       0.6296     0.4990  0.4995
+MONKS-2     decision_tree             0.6875     0.6529  0.6612
+MONKS-3     naive_bayes               0.9722     0.9722  0.9737
+MONKS-3     logistic_regression       0.8148     0.8154  0.8163
+MONKS-3     decision_tree             0.9444     0.9451  0.9463
+
+3. 结果分析
+
+Iris 和 Congress 都还比较好做。三个模型准确率基本都在 0.91 以上，Congress 上逻辑回归最好（约 0.95），Iris 上 NB 和决策树都不错。
+
+MONKS 就差别大了。MONKS-1 决策树最好（0.82 左右），NB 其次，逻辑回归差一点。MONKS-2 最难，三个模型都一般，准确率大概 0.62~0.69，题目里也说过这个数据集本来就不容易，所以这个结果我觉得正常。MONKS-3 反而意外地高，NB 到了 0.97，决策树 0.94，逻辑回归大概 0.81。
+
+另外决策树在训练集上经常能到 1.0，但测试会掉一点，说明有点过拟合。逻辑回归在 MONKS 这种离散、特征之间有组合关系的问题上表现一般，也说得通，因为它本质上还是线性决策。
+
+4. 小结
+
+总的来说：
+- Voting / Iris：三个方法都能用，分数都不低
+- MONKS-2：最难，分数最低，符合预期
+- MONKS-3：NB 和决策树都挺强
+- 指标上都报了 accuracy / precision / recall 三个

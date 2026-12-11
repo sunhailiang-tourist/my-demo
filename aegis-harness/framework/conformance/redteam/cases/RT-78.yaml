@@ -1,0 +1,8 @@
+id: RT-78
+kind: repo_fake_attestation
+summary: Tampered runtime attestation digest fails verify
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI05

@@ -1,0 +1,30 @@
+# Architecture lock (SSOT)
+
+version: "0.1"
+summary: 声明业务目录与 import 边界（Profile 可扩展）
+
+layers:
+  - name: application
+    paths:
+      - src/
+
+write_policy:
+  require_stamp_chain: true
+
+# --- optional frontend sector lock (example only; uncomment to enforce) ---
+# app_root: "."
+# sectors:
+#   - api
+#   - pages
+#   - router
+#   - components
+#   - config
+# forbidden_import_patterns:
+#   - "from ['\"]\\.\\./\\.\\./server"
+#   - "from ['\"]@backend"
+# forbidden_write_outside_app:
+#   - "server/"
+#   - "templates/"
+# doc_revision_checks:
+#   - file: docs/ARCHITECTURE.md
+#     must_contain: "sectors"

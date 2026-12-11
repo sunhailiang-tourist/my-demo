@@ -1,0 +1,129 @@
+{
+  "total": 14,
+  "items": [
+    {
+      "id": "wb_260901_q07",
+      "file": "_tmp/records/wb_260901_q07.json",
+      "points": [
+        "有理数的概念",
+        "相反数",
+        "绝对值的几何意义",
+        "整数的分类"
+      ]
+    },
+    {
+      "id": "wb_260901_q10",
+      "file": "_tmp/records/wb_260901_q10.json",
+      "points": [
+        "新定义运算",
+        "乘方",
+        "有理数乘法"
+      ]
+    },
+    {
+      "id": "wb_260901_q13",
+      "file": "_tmp/records/wb_260901_q13.json",
+      "points": [
+        "有理数加减",
+        "省略括号和加号"
+      ]
+    },
+    {
+      "id": "wb_260901_q14",
+      "file": "_tmp/records/wb_260901_q14.json",
+      "points": [
+        "绝对值的代数意义",
+        "相反数"
+      ]
+    },
+    {
+      "id": "wb_260901_q15",
+      "file": "_tmp/records/wb_260901_q15.json",
+      "points": [
+        "代数式的符号",
+        "绝对值",
+        "乘方"
+      ]
+    },
+    {
+      "id": "wb_260901_q16",
+      "file": "_tmp/records/wb_260901_q16.json",
+      "points": [
+        "有理数乘法",
+        "积的符号",
+        "最值"
+      ]
+    },
+    {
+      "id": "wb_260901_q17",
+      "file": "_tmp/records/wb_260901_q17.json",
+      "points": [
+        "数轴对折",
+        "中点",
+        "两点距离"
+      ]
+    },
+    {
+      "id": "wb_260901_q18",
+      "file": "_tmp/records/wb_260901_q18.json",
+      "points": [
+        "绝对值的几何意义",
+        "数轴距离",
+        "最值"
+      ]
+    },
+    {
+      "id": "wb_260901_q20",
+      "file": "_tmp/records/wb_260901_q20.json",
+      "points": [
+        "数轴描点",
+        "有理数大小比较",
+        "乘方与绝对值"
+      ]
+    },
+    {
+      "id": "wb_260901_q21",
+      "file": "_tmp/records/wb_260901_q21.json",
+      "points": [
+        "有理数混合运算",
+        "乘法分配律",
+        "乘方运算顺序"
+      ]
+    },
+    {
+      "id": "wb_260901_q23",
+      "file": "_tmp/records/wb_260901_q23.json",
+      "points": [
+        "积的乘方",
+        "有理数乘方"
+      ]
+    },
+    {
+      "id": "wb_260901_q24",
+      "file": "_tmp/records/wb_260901_q24.json",
+      "points": [
+        "新定义",
+        "有理数方程",
+        "乘方"
+      ]
+    },
+    {
+      "id": "wb_260901_q25",
+      "file": "_tmp/records/wb_260901_q25.json",
+      "points": [
+        "正负数实际应用",
+        "有理数加减",
+        "平均数"
+      ]
+    },
+    {
+      "id": "wb_260901_q26",
+      "file": "_tmp/records/wb_260901_q26.json",
+      "points": [
+        "数轴单位长度",
+        "两点距离",
+        "分类讨论"
+      ]
+    }
+  ]
+}

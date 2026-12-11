@@ -1,0 +1,495 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2024
+    },
+    "query": "七年级 (a+b)² (a-b)² 完全平方 面积拼图 恒等式 求(a-b)²",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-923b22ee1cdd9e3a27918aab3053701b",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_0c91832d71a295d7d2accda4",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "所谓完全平方式，就是对于一个整式![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)，如果存在另一个整式![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)，使![](https://ali-cdn.actwise.xyz/images/mirrors/b6f3165a2cc307404aa0b84a6755c98437e688cbc4e8aec2a23a6b5eb15ac73f.png)，则称![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)是完全平方式，例如：![](https://ali-cdn.actwise.xyz/images/mirrors/afaea14e86f1654e885bfa92f7e6cd1fe40a08fa584741a592637121d4302ab1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/46fe679e1bf0a9635a727d6711725c930e5aa41de875e380ccea6ce69a83bbd0.png)，所以![](https://ali-cdn.actwise.xyz/images/mirrors/5a0fadf8c677ff98acc430086d7366f316f38caba451c6a079fba72fc7ccee5c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/6d25b3c538551e51fd14fc85b2b914309a5b7cd639e211292b3e076a50f8dfd5.png)就是完全平方式．请解决下列问题：\n(1)已知![](https://ali-cdn.actwise.xyz/images/mirrors/597279afca31ef305f171bf6382019e1b940ffe035913369287c674bc285db90.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/a9e83087b3a2d706c54e5b6f463d6915efeb98a8851bf513f7f4d8684cd560e0.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/45799f3543248b91a042ad4b57ec9be2426eedaa3cf914ce3204ed75768f6b08.png)______．\n(2)如果![](https://ali-cdn.actwise.xyz/images/mirrors/2b5766ddf99c83e589dfcf872e5dadbd9841dbfe9a6c70ed01b1d4d2520c769a.png)是一个完全平方式，则![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)的值为______．\n(3)若x满足![](https://ali-cdn.actwise.xyz/images/mirrors/3862075959962074153e1814ec0c64e3d235ed72c79d9bb6e817ecb9f477959c.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/2b77dc33c29e2729d8c8fa3c5ce054d99ab3eca40caa0e9689a35d5b92941dbe.png)的值．\n(4)如图所示，在长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/71935057d1d29051ab45c88d54bbced779f4f1c6a8beb723ae92e858e127c171.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/ded8df3428117081d19999722099d04a8b752151953d51d7e447916a2c805098.png)，点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)分别是![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/30288a1b4f4b7180a4935a0d16ef2d46c65f6d65d49b376aa3a3ffc47b8d6122.png)上的点，且![](https://ali-cdn.actwise.xyz/images/mirrors/69333ea57f7fe1da59e77546c1c5811fca3b79ff7e8b4577007bbe8c9b9dcae5.png)，分别以![](https://ali-cdn.actwise.xyz/images/mirrors/6ed250847de6459802226142fa7ed50ded81a42635c0ba8e43f55a379b38278b.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/15688b1da516da2bc22a9c37ed6164e100b04b425efebaa70645116ef91b9414.png)为边在长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)外侧作正方形![](https://ali-cdn.actwise.xyz/images/mirrors/9f81c7a5f52c33c217997f3e6976e69bf6585a04e6e360aa807da2e3f5fa0793.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/f4cf92a5a191c141ed988b1ab9b2eb0f3e839a6ab28d075d3722932dcd5901fb.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/6b07e388661459cdb9fbf82a549269d70daa8032baa0e5fa8534f3b54a2d3840.png)\n①![](https://ali-cdn.actwise.xyz/images/mirrors/11bae26226997c76225ed8fa937b33a9c845e6adc630e7b889c3e05759345b9d.png)______，![](https://ali-cdn.actwise.xyz/images/mirrors/1be04948d985daa8ccd6691694c2745250a493d3854d30a8cfbe24f13f5fa7b1.png)______；（用含![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的式子表示）\n②若长方形![](https://ali-cdn.actwise.xyz/images/mirrors/df2d614e4c1e45e6a596de5b35f2c34da9e72a4048ccd7dd329fd5e69f161b28.png)的面积为![](https://ali-cdn.actwise.xyz/images/mirrors/4674a6cd30353b247c8503ea534aa9a5bbec201fcb6248aa1a5b7e20b479b0e3.png)，求图中阴影部分的面积和．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用",
+            "求完全平方式中的字母系数",
+            "数学运算能力",
+            "数学推理能力",
+            "问题解决能力"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·全国·单元测试"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_105a775e1ade6f7e23765808",
+        "title": "解答题：负整数指数幂",
+        "display_text": "通过课堂的学习知道，我们把多项式![](https://ali-cdn.actwise.xyz/images/mirrors/5a0fadf8c677ff98acc430086d7366f316f38caba451c6a079fba72fc7ccee5c.png)及![](https://ali-cdn.actwise.xyz/images/mirrors/6d25b3c538551e51fd14fc85b2b914309a5b7cd639e211292b3e076a50f8dfd5.png)叫做完全平方式，如果一个多项式不是完全平方式，我们常做如下变形：例如![](https://ali-cdn.actwise.xyz/images/mirrors/3181537f78523f5ebb56e6142dd5c6e847a755ac309715632ad2255c3e07f102.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/01046325bb801627f34a561840f0de798cc9086320aed4432ca921a6f832e359.png)，像这样先添加一适当项，使式中出现完全平方式，再减去这个项，使整个式子的值不变的方法称之为配方法，配方法是一种重要的解决问题的数学方法，不仅可以将一个看似不能分解的多项式分解因式，还能解决一些与非负数有关的问题或求代数式最大值、最小值等等，如：因为![](https://ali-cdn.actwise.xyz/images/mirrors/cbd8a581890a0028660de2997c3b021e98b88165238a9c3cbadefe567efcd3b0.png)，可知当![](https://ali-cdn.actwise.xyz/images/mirrors/33dcc9a216e5641bb5dff8e38b66c7566e642759588527dc04f2e3d6ccecffe9.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/11e0dcf35eab49dfd9f5b55c1be56725c53eedc6a8533a9f7475d8bc1cd278d4.png)的最小值是![](https://ali-cdn.actwise.xyz/images/mirrors/42a7dfe9b8be196a4ff8ee26c9c4de7a4321d5b5e01b56e98716244ed7ebd246.png)．\n请阅读以上材料，并用配方法解决下列问题：\n(1)填空：因式分解![](https://ali-cdn.actwise.xyz/images/mirrors/bb62381c11d1bc744399e1cde13d1afaa5de58d098edaabbf15e507dda0c6500.png)______；\n(2)若a、b满足![](https://ali-cdn.actwise.xyz/images/mirrors/4d54a1da31710baa88f0cde9017c5b8b6ecd225e491617ea09d6837c129d4aca.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/5dc11a7daf64bfcac98e9970cfe3841bf89554a147245920bac3a047c655cdac.png)的值；\n(3)已知a是任何实数，若![](https://ali-cdn.actwise.xyz/images/mirrors/e924de7714d9dd85474a2b638b4c371efaf4b25659afa97fb5387c248d83d700.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/152dda312821a3e4bf5ddc96fda53a10165b5404801b1a1eeb5d874efddc092e.png)，通过计算判断M、N的大小关系；\n(4)如图，用一段长为20米的篱笆围成一个长方形菜园，菜园的一面靠墙，设与墙壁垂直的一边长为x米．\n①试用x的代数式表示菜园的面积；②求出当x取何值时菜园面积最大，最大面积是多少平方米？![](https://ali-cdn.actwise.xyz/images/mirrors/3f28c201d2571262ca8eba181f7c59605235dae241cdbe70af4ab74fed114a96.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "负整数指数幂",
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用",
+            "因式分解的应用",
+            "完全平方公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·河北秦皇岛·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_63dc49e66f46dc20bebb61b8",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "阅读下列材料：教科书中这样写道：“我们把多项式![](https://ali-cdn.actwise.xyz/images/mirrors/5a0fadf8c677ff98acc430086d7366f316f38caba451c6a079fba72fc7ccee5c.png)及![](https://ali-cdn.actwise.xyz/images/mirrors/6d25b3c538551e51fd14fc85b2b914309a5b7cd639e211292b3e076a50f8dfd5.png)叫做完全平方式”，如果一个多项式不是完全平方式，我们常做如下变形：先添加一个适当的项，使式子中出现完全平方式，再减去这个项，使整个式子的值不变，这种方法叫做配方法．即将多项式![](https://ali-cdn.actwise.xyz/images/mirrors/8b1c96db3da4c0d431e4d7d1c957a216d28af019f41359420e5fbb5587171b1d.png)（![](https://ali-cdn.actwise.xyz/images/mirrors/1f194ea8784f221d631e3b39230941bbbf1f211ccb59ca845140268e6741c803.png)为常数）写成![](https://ali-cdn.actwise.xyz/images/mirrors/9ca63313e48a897a87c7f3154cc79e9de1527c40a0ae27296c5f6f9b4d937494.png)（![](https://ali-cdn.actwise.xyz/images/mirrors/d545748d43f39619dc113827f218104008027739bd38176b6c237dead33cb217.png)为常数）的形式，配方法是一种重要的解决数学问题的方法，能解决一些与非负数有关的问题及求代数式最大、最小值等问题．\n【知识理解】：\n（1）若多项式![](https://ali-cdn.actwise.xyz/images/mirrors/2217b7f9b7c513951696a246cda4873e2ea7e0e4dcdc57a1c2292f39ac57a2e1.png)是一个完全平方式，那么常数k的值为______；\n（2）配方：![](https://ali-cdn.actwise.xyz/images/mirrors/348e8b813077c9c27c6dff7f11e551aedfb77f29bbf8e7e16ac6fcd46ec846e3.png)______﹔\n【知识运用】：\n（3）求多项式![](https://ali-cdn.actwise.xyz/images/mirrors/f4a10f157501dd47a3042802c6112f55954af299600ef5fb545a1f663509f4fa.png)的最小值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "求完全平方式中的字母系数",
+            "完全平方公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·浙江嘉兴·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_6be2f2bf69770df911c55c6d",
+        "title": "解答题：含乘方的有理数混合运算",
+        "display_text": "定义：对于任意四个有理数![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/3ee11db68747e7a85f2518afad197a2758f83f342b909af38d7f757f3a8de552.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/d8cf5c8e9b4c532d11f6052998773c3f5ffac2fb5de0d470e884c869ec31f465.png)，定义一种新运算：![](https://ali-cdn.actwise.xyz/images/mirrors/6cbf528ad11309fcc02ff40d4d1accbe746b1fc92fec7529af43ba5be09e4a3f.png)．\n(1)求![](https://ali-cdn.actwise.xyz/images/mirrors/43a62710d19242e21b356142d7d22d2a94396cdf9a453483b7b9ad021add2285.png)的值；\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/67ad98d36631d74670cf0667174e9aefd7039390142e9a40452c580797e4e814.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/7b747c9a98b966d81b5a99025bfcd0ad214b6ce2e0029ae1bd452773ec5906f7.png)______；\n(3)若有理数![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)满足![](https://ali-cdn.actwise.xyz/images/mirrors/f3b265794102e53293d31406656f709b887b18227806c65984523bf1e0e47478.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/12bfa49c5debfa61477271c258ba397b1325a6c2373c12dae10f20c83ec0656e.png)．\n①求![](https://ali-cdn.actwise.xyz/images/mirrors/c3913d3b0b1130f06a7119b51aad797e1eb2367339015740f0e764322da38875.png)的值；\n②如图，四边形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)是长方形，点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/307873e4ad3b63080bf579aab0479164bfa82cf888c54b603c2bc706734b7db5.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/9ecc186e39c512584db5749cdda30c6735e05576b220674da322ac7e9b89517f.png)分别在边![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/30288a1b4f4b7180a4935a0d16ef2d46c65f6d65d49b376aa3a3ffc47b8d6122.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/60bb5fc35b61690f2419875bb14ce6b03df73ae46ec78563fd6d016781cdca34.png)上，连接![](https://ali-cdn.actwise.xyz/images/mirrors/e19fd03996d1e202d2d172591826d4088bca10d88a2ee8e0f3d528726697ac3c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/8d57f40c60e3cc57bb15b94ecfe052f7abc74f028bb481b2e48068e966e90ac5.png)交于点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/e19fd03996d1e202d2d172591826d4088bca10d88a2ee8e0f3d528726697ac3c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/8d57f40c60e3cc57bb15b94ecfe052f7abc74f028bb481b2e48068e966e90ac5.png)将长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)分割成四个小长方形．若![](https://ali-cdn.actwise.xyz/images/mirrors/596ae0d3c301b57194855234f1f95e3a9f8ecb1cd7fab9b516718c81ec5cbe87.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/b055124b0c9f093afaf4c8066c52fdebfda608dbe23099b3b19a2f3cdfd265c6.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/f6160bfa2b6339c793de18da6e9bc8f5594b31c95d4c03f8c97bc36ff5c30e92.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/5aa28b3c50424adba47ea82c7161a6b9cec7ddc094bddc466f5d816d17546815.png)，在①的条件下，请直接写出由线段![](https://ali-cdn.actwise.xyz/images/mirrors/0259059d57c22353bbc93b0ee3279dee6e54da601b8ac87fc9cdb1b815b9b7de.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/a174d7ac0f47b54cedd08e9bb1835410f5979ed0c3e9847a687ca885f008a469.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/9c4f0f9819fbb35f0cd11f08ce4da7574e968af4ee0f336456fef2b5689d7278.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/15688b1da516da2bc22a9c37ed6164e100b04b425efebaa70645116ef91b9414.png)围成的图形的面积．![](https://ali-cdn.actwise.xyz/images/mirrors/d7b6f3db126a25647689bb9d3a0d86680a4532fea4e4c692566d9cd04094dae2.png)",
+        "fields": {
+          "difficulty_label": "较难",
+          "knowledge": [
+            "含乘方的有理数混合运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用",
+            "求完全平方式中的字母系数",
+            "完全平方公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·辽宁沈阳·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_063b279da3aff8cbdfa6cd13",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "小明同学用四张长为 ![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)，宽为 ![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的矩形卡片，拼出如图所示的包含两个正方形的图形（任意两张相邻的卡片之间没有重叠，没有空隙）．![](https://ali-cdn.actwise.xyz/images/mirrors/f60f7a1be720e395256ba866695503c327f78b304c0ab3f833b0038c1bc3c7f2.png)\n(1)通过计算小正方形面积，可推出![](https://ali-cdn.actwise.xyz/images/mirrors/57a4219532e11ab100b16fa77dd387a6fba99591034fbf72fe6019f9c3845496.png)三者之间的等量关系式为：____________________________．\n(2)利用（1）中的结论，试求：当 ![](https://ali-cdn.actwise.xyz/images/mirrors/da528d0df03747a57e23f83addb9024742f339f2fc0adf2da1b0f23c98b746f8.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/96ab7ab742b5da22e79dc9a19647246b0ee20ab10812b64fa2213e1d77f20111.png)             ．\n(3)利用（1）中的结论，试求：当 ![](https://ali-cdn.actwise.xyz/images/mirrors/bbe63bf3b1f8150fb768bd71b13ea53e17bddc2fb00c746c8c8eb506a3d359ee.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/29704e0b2fd393fe12d2ff19343451cd34773cb25bf260cc5e28a4e6504e8afb.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024·河北秦皇岛·二模"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0834aa2d0f2c47112f838719",
+        "title": "解答题：通过对完全平方公式变形求值",
+        "display_text": "在学习用乘法公式分解因式时，我们知道把多项式![](https://ali-cdn.actwise.xyz/images/mirrors/5a0fadf8c677ff98acc430086d7366f316f38caba451c6a079fba72fc7ccee5c.png)及![](https://ali-cdn.actwise.xyz/images/mirrors/6d25b3c538551e51fd14fc85b2b914309a5b7cd639e211292b3e076a50f8dfd5.png)叫做“完全平方式”．李老师布置了一道思维拓展题：代数式![](https://ali-cdn.actwise.xyz/images/mirrors/3124e1dbd819e0105f0cd2021ebd2bee65e5a20d35a943b00f9350ff81f37188.png)有最大值还是最小值？并求出这个最值．小马的解题步骤如下：![](https://ali-cdn.actwise.xyz/images/mirrors/3124e1dbd819e0105f0cd2021ebd2bee65e5a20d35a943b00f9350ff81f37188.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/26446dde3b1ad32433130660f7cb8b9ee07f2dea5e3c261a52a679798118862d.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/b93c43a6ed3cf96d7ae7afcb4a9d4a6c5b46a06c2ed9518baeb2942fb9d97173.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/91969c19054e0393de354e41a764d64368e88343fcb0b7c318eda6f1c427df60.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/b7f0f61b190b3413c4a6d27d79d7753539855abb313c73a6d6ff24c3e623b735.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/b30d5f62a103c4c5d0989365392dd1be9199f990c2f5afb661696ea31812e11e.png)的最小值为4小马的解法及结果得到了李老师的肯定，请根据上述内容完成以下问题：\n(1)下列多项式中①![](https://ali-cdn.actwise.xyz/images/mirrors/c11a618ac34c06d0248e021e7b83a529fbbc17600a2de79b1c09b32cac3a5d15.png)；②![](https://ali-cdn.actwise.xyz/images/mirrors/4f3e7716086fd8da15de8047da58dd6765468fe1ba1a61ae97df262abf05f79b.png)；③![](https://ali-cdn.actwise.xyz/images/mirrors/d959e9c10072c4c5e8dcf5827c297df11f6c44be2ff4735e3a16b58cd845a461.png)是完全平方式的有______．（请填写序号）\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/545bde270e12041ead094fc32c0ea559967a53638656e37aa60128a8271ea3a7.png)是一个完全平方式，则![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)的值等于______（![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)为常数）．\n(3)代数式![](https://ali-cdn.actwise.xyz/images/mirrors/ce909aac8198b33dfd0a8901286310dbb6cc596a0a22b1d22955967713882be4.png)有最大值还是最小值？并求出这个最值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "通过对完全平方公式变形求值",
+            "求完全平方式中的字母系数",
+            "完全平方公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·吉林长春·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_09ec1bc16f1081e06f69fb8a",
+        "title": "解答题：多项式乘多项式与图形面积",
+        "display_text": "“数缺形时少直观、形缺数时难入微．”数形结合是解决数学问题的重要思想方法．通常情况下，通过用两种不同的方法计算同一个图形的面积，可以得到一个代数恒等式．如图①是个长为![](https://ali-cdn.actwise.xyz/images/mirrors/510a626f82ebfa2b256411430f8d8815db4965bab901ea164e3bb0c2639b505d.png)，宽为![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的长方形，沿图中虚线用剪刀平均分成四个小长方形，然后按图②的方式拼成一个大正方形．![](https://ali-cdn.actwise.xyz/images/mirrors/87b56133974912c12b8743ec4c0cff126dfb9d9634a5ec395200d5f76461431d.png)\n（1）【知识生成】\n请用两种不同的方法表示图②中阴影部分的面积（直接用含![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的代数式表示）：\n方法一：________；\n方法二：________；\n（2）【得出结论】\n根据（1）中的结论，请你写出代数式![](https://ali-cdn.actwise.xyz/images/mirrors/f32a28008a5de99a74da8240d87fc0b7af32c31d24ab5e954f9aac493c5d4246.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/7eb10be1185e087937dead6a01f066024e008010e346e5948dc76fab35ec7dfb.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/c3913d3b0b1130f06a7119b51aad797e1eb2367339015740f0e764322da38875.png)之间的等量关系为________；\n（3）【知识迁移】\n根据（2）中的等量关系，解决如下问题：\n①已知实数![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)满足：![](https://ali-cdn.actwise.xyz/images/mirrors/24414c2ff3d012ddbbe1a4fa76bfafd441df023a09136b3f6fe02c1a66c800e6.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/f1301155b7ade4f1a483b9e69c205c92e20a01957e78a6577564616b23fcc434.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/69d8b945707b277b3f8fcf6458300c9c7b63fdfbe6fa372230d7d7de48fc1e50.png)的值．\n②已知![](https://ali-cdn.actwise.xyz/images/mirrors/53986d8e3d655c8692925d40f947b5e648330c5a3369ac927f1b2ced73b7a9c9.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/b61f41c0b5f0388c3dd7ee4f7f73ff17b545a2dbca5f5a15a592cd684524813e.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "多项式乘多项式与图形面积",
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25六年级下·山东泰安·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0e3159709790823321ed4d0b",
+        "title": "解答题：通过对完全平方公式变形求值",
+        "display_text": "对于任意四个有理数![](https://ali-cdn.actwise.xyz/images/mirrors/4950e9a45c776f4d2cee97dfc4af284641f83e49e05fefa03276d7fe99dfe4d3.png)，可以组成两个有理数对![](https://ali-cdn.actwise.xyz/images/mirrors/378fee19d7a9e086292006d7cbbbb8976c3576bc570b620bfb0d64a369a72ef4.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/767e0066e882c73b5eeb51f4c36b8f7714f0eed8858c4d59871bd432a51fa86a.png)，我们规定：![](https://ali-cdn.actwise.xyz/images/mirrors/2232bc4b118d548db7c5c10664b1b21b7af62e7d359501220253bc7b446cfbf2.png)．例如：![](https://ali-cdn.actwise.xyz/images/mirrors/51e581d6f6f636a88da6482af2391765d9ebd862d53b743d96a211c8bf2d3ffa.png)．   ![](https://ali-cdn.actwise.xyz/images/mirrors/6fca6fc3767cf9cc19ea0e40cd5f4fb5850b37924dbda8571a84b053d7dd3b71.png)\n(1)若![](https://ali-cdn.actwise.xyz/images/mirrors/094b811c7dd4e28ac654a81154063df2c37be595454615ef8f4c1215584315ac.png)是一个完全平方式，求常数![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)的值为        ；\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/4a8a754049dd6398f7c42ca2445e3d423c0c47129d9d284dffa0d139dbf0cda2.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/057df79fecfa10a0815acdf3c48a0bf2befd3c1e88599bc56dc39f6a8e863163.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/5813acbe8fe41b38e5f651ef314e4c34e683b22241892b23bc5d37920e8cccc8.png)的值；\n(3)在（2）的条件下，将长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)及长方形![](https://ali-cdn.actwise.xyz/images/mirrors/c22dcf234d164e6605453e0e046d8d6ce7c7ffc865156bc021781abe0e544d86.png)按照如图方式放置，其中点![](https://ali-cdn.actwise.xyz/images/mirrors/4a16219e08264e54a3e13e24a530dfd2b71fb29f6c9e153be23fff20b153324e.png)分别在边![](https://ali-cdn.actwise.xyz/images/mirrors/a120d68c6f4382844501f890f5d84775d331cbd7ab3dd2fb40309f2591a90d4b.png)上，连接![](https://ali-cdn.actwise.xyz/images/mirrors/5e178c748e83b4dd5f9269f184116e8aa91949e4dbfcdd91d68a02fcf9f15f01.png)，若![](https://ali-cdn.actwise.xyz/images/mirrors/96eb4f8e6c21dfccef4ff7836cfd657dd7ac4fa12ed2d1d4013ebb5f9b8d5511.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/3644f06a032f0b1b17edf916485931f06567a2ea1fe77a5babb0717e3a6ae0b9.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/935eeffca3976fe9e9fa9799b16ec7637f4d8547405d519b1b6dbab601803f80.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/983bbd7ef6389e435c4e7114873a760ecaba2319dbd16bff8414c35f388defa9.png)，求图中阴影部分的面积．",
+        "fields": {
+          "difficulty_label": "较难",
+          "knowledge": [
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用",
+            "求完全平方式中的字母系数"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·辽宁沈阳·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_107d08d8fcc22f210811d3bc",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "问题情境：\n我们已经学过完全平方公式![](https://ali-cdn.actwise.xyz/images/mirrors/9e004aaf4ab1d2acbd752e18bc095bee1544a4d540a37374fd8256d516d19498.png)，通过对![](https://ali-cdn.actwise.xyz/images/mirrors/9eba3afb3261cdbe5a51a192e1df990bf3b800ba9e3afdf962ed5ed16b95c890.png)进行适当的变形，如![](https://ali-cdn.actwise.xyz/images/mirrors/fafaaa5485cc51b13a57bd1ca6d8be54a25077dc0d4ac1170ce65b7814bcbd55.png)或![](https://ali-cdn.actwise.xyz/images/mirrors/d59b676df9be6ae0260fc108f9fd0d76381b6345a3b0636096f543aa2749ff27.png)，可以使某些问题得到解决．\n例如：已知![](https://ali-cdn.actwise.xyz/images/mirrors/aa7126a54f35aa4fd8d8e71c9a3e063aa59ab608a92f8f87391d679fe5a7be00.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/658493741b68600752df4dae550b980e834bef1c604f3f39038c4063401ef2b7.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/9eba3afb3261cdbe5a51a192e1df990bf3b800ba9e3afdf962ed5ed16b95c890.png)的值．\n解：![](https://ali-cdn.actwise.xyz/images/mirrors/c1a3f93bf874f8e995496bed12ac98ccebab5d18bfc629ddef8b12105927a63f.png)\n独立思考：\n（1）已知![](https://ali-cdn.actwise.xyz/images/mirrors/66f235ee5921c97bf1f3dfc95788d8e55663cf5a41db752c5159a4dcdbaf0354.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/7300e944e6481bc88916cd6c626d1838be5b986d640d9b618877753f4c2750da.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/9eba3afb3261cdbe5a51a192e1df990bf3b800ba9e3afdf962ed5ed16b95c890.png)的值；\n（2）若![](https://ali-cdn.actwise.xyz/images/mirrors/c7a9b78c7cf3cca5773463e284c60421b2bdbff004525251694828aae2cf7686.png)，\n①则![](https://ali-cdn.actwise.xyz/images/mirrors/a5c27889e2134db49dd6ce66bbfa9f919d752ad24c2589481e4d71a434118517.png)      ，\n②求![](https://ali-cdn.actwise.xyz/images/mirrors/ae272d0180003885633bdffcf9dfb1a3d75181ecf2ee1468829c60b907f19c45.png)的值；\n解决问题：\n（3）如图，小唯家打算用长为![](https://ali-cdn.actwise.xyz/images/mirrors/f829486cf2b7b24c1663904bfbdc5de2a993c9e7dd0189a24abf84aa6e2180ce.png)的篱笆围一个长方形院子（即长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)）．以![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e9f3ee7d1526e54c9544b19003e2483b0926dc6606c649138ecd1350cde15978.png)为边分别向外作正方形![](https://ali-cdn.actwise.xyz/images/mirrors/c4bf0223512e86396eae450f39b1ce6c2cd20941bbae1eefc63bf97f768b51cd.png)、正方形![](https://ali-cdn.actwise.xyz/images/mirrors/3e5021ff7343491a945120bc1c7bc7e5cc8b8959618da463db78774189860660.png)，并在两块正方形空地上种植不同品种的农作物，其农作物种植面积和为![](https://ali-cdn.actwise.xyz/images/mirrors/84c30e7129c0077526604078512a808d0c28fe78ad7f3c0a525cf641a20f1a83.png)，求长方形院子![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)的面积． ![](https://ali-cdn.actwise.xyz/images/mirrors/8ab88eec38c03024c3eed8ef6ad9163b5041485fb63330763d2ff4cbda4be44b.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·江苏泰州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1b4c7a32ecd3c95296e1957c",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "若![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)满足![](https://ali-cdn.actwise.xyz/images/mirrors/631c163e74b85a4f81c5a475b99947d125195418911b7613911e5cc08ec0b9f0.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/7300e944e6481bc88916cd6c626d1838be5b986d640d9b618877753f4c2750da.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/9eba3afb3261cdbe5a51a192e1df990bf3b800ba9e3afdf962ed5ed16b95c890.png)的值．\n解：因为![](https://ali-cdn.actwise.xyz/images/mirrors/631c163e74b85a4f81c5a475b99947d125195418911b7613911e5cc08ec0b9f0.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/7300e944e6481bc88916cd6c626d1838be5b986d640d9b618877753f4c2750da.png)，\n所以![](https://ali-cdn.actwise.xyz/images/mirrors/9764534d61bf217fe1b322eb385c6a609933b61b7a5cbe618d8fcba0fdd84ea5.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/546d994dd5e955804b161e2c7399f5f97f32fe63597ffec2517712a7dc8c9536.png)．\n所以由![](https://ali-cdn.actwise.xyz/images/mirrors/236d0b2c458af8bc8d53a1d6015234603027ae385f878ece273460d179986ad2.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/546d994dd5e955804b161e2c7399f5f97f32fe63597ffec2517712a7dc8c9536.png)，得![](https://ali-cdn.actwise.xyz/images/mirrors/3d0790a11fdbdf73e1ec8ff70979d31edc3a0b8417bb450ddb010ba6bd36bcef.png)．\n根据上面的解题思路，解决下列问题：\n(1)若![](https://ali-cdn.actwise.xyz/images/mirrors/ec025f7dc2c9ac45077edfee260944dd43855126a30a1437a3d0e71e0213a4d8.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/5ec04b0d7fe595d1ad2725294b9f232beb373f016f3ae8ec6cce51c3675f29e4.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/5813acbe8fe41b38e5f651ef314e4c34e683b22241892b23bc5d37920e8cccc8.png)的值为           ．\n(2)①若![](https://ali-cdn.actwise.xyz/images/mirrors/774f07e92bcda61ecba78038e1e320456f573e10cdf4f6f39adee44957a5f186.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/12b26adc85cb4f19ffcf3dcb5c565ceb49dab5b6282593d53449648519d1a094.png)           ；\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/68e9bf50efb62285958c0d38a8a4b78d08ed367d3dbb5b929650c6ce67491915.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/84d89b13814ec070c66e3525379ccf6492db06afe6419914506b8f1ecae7a9e3.png)           ；\n(3)如图，![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)是线段![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)上的一点，分别以![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)为边向两边作正方形，设![](https://ali-cdn.actwise.xyz/images/mirrors/71935057d1d29051ab45c88d54bbced779f4f1c6a8beb723ae92e858e127c171.png)，两正方形的面积和![](https://ali-cdn.actwise.xyz/images/mirrors/8914e47459ef5d104e387d709b209e2bf8a58fc30fad603c36aadcd0b0de2b35.png)，求图中阴影部分的面积（写出解答过程）．![](https://ali-cdn.actwise.xyz/images/mirrors/dfaa26a080e71701f992b52ebdb753ee8b793f50ee9ccf605395e7b7e2ad671e.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25六年级下·山东泰安·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_299db17319f176a8a0485e5e",
+        "title": "解答题：多项式乘多项式与图形面积",
+        "display_text": "阅读材料并解决问题：\n利用完全平方公式，将多项式![](https://ali-cdn.actwise.xyz/images/mirrors/8b1c96db3da4c0d431e4d7d1c957a216d28af019f41359420e5fbb5587171b1d.png)变形为![](https://ali-cdn.actwise.xyz/images/mirrors/41c2b42f4e1345019d8799acec3d77cc8f427453c0b1540c438c68bd37f78220.png)的形式，然后由![](https://ali-cdn.actwise.xyz/images/mirrors/3976ca31a59eea1df802a3b7ab5eafea7c81accaf9be600d4cbaad36b39cdd46.png)就可以求出多项式![](https://ali-cdn.actwise.xyz/images/mirrors/8b1c96db3da4c0d431e4d7d1c957a216d28af019f41359420e5fbb5587171b1d.png)的最小值．例如，求![](https://ali-cdn.actwise.xyz/images/mirrors/4dded41dd02e51452e0177346f2c280615010c069116a36e249b3381e6ca93b0.png)的最小值．\n解：![](https://ali-cdn.actwise.xyz/images/mirrors/4dded41dd02e51452e0177346f2c280615010c069116a36e249b3381e6ca93b0.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/96e1b72cc619e16541541eedc4a7a4d095678e84ac479751f51a75f85d79b712.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/d7acfca45643c50cea53627a9732b15de5dc7deda76e9cf831868ea47ef944d4.png)．\n无论x取何值，![](https://ali-cdn.actwise.xyz/images/mirrors/12d1bb4f2c3b6c34ebfdbef099c88288e6744e74e29db15cd92ee97aa7eeb6b4.png)总是非负数，\n即![](https://ali-cdn.actwise.xyz/images/mirrors/8ca95919d221c50c87014e051134a09382fd70e2aeb11ae9e9699485027f4606.png)，所以![](https://ali-cdn.actwise.xyz/images/mirrors/f626e1e8b8dff26dd8cffe893fbf75c1ba0da2a033716e3c9c90932cd4b368ea.png)．\n所以当![](https://ali-cdn.actwise.xyz/images/mirrors/9fe98bb2f46e5993b2dff5ecc0009fb3babb65b8335bb84572f4b1adba76f5f2.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/4dded41dd02e51452e0177346f2c280615010c069116a36e249b3381e6ca93b0.png)有最小值，最小值为5．\n根据上述材料，解答下列问题：\n(1)填空：![](https://ali-cdn.actwise.xyz/images/mirrors/4fcfd4d6dea4e0570562493ccc2e532081c838629fa64f36221773eb922d55f8.png)     ![](https://ali-cdn.actwise.xyz/images/mirrors/694896c2ff67b4750ec6ae6f2f5f8ea05e4b75886e506aa1242eabac01c009b8.png)；\n(2)将多项式![](https://ali-cdn.actwise.xyz/images/mirrors/41f2bd5d61c5bcf0c841907264dcc5a1d812f61297abccc9acab481fd8146334.png)变形为![](https://ali-cdn.actwise.xyz/images/mirrors/41c2b42f4e1345019d8799acec3d77cc8f427453c0b1540c438c68bd37f78220.png)的形式，并求出![](https://ali-cdn.actwise.xyz/images/mirrors/41f2bd5d61c5bcf0c841907264dcc5a1d812f61297abccc9acab481fd8146334.png)的最小值；\n(3)如图，比较两个长方形的面积![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)的大小，并说明理由．![](https://ali-cdn.actwise.xyz/images/mirrors/ec1cbbc9ac788d0c53d607fc67ef96d0ca8060ceaa79df8e828a8c66246eb5e7.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "多项式乘多项式与图形面积",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用",
+            "求完全平方式中的字母系数"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·全国·单元测试"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_2e0c69bc53e7869abf16997c",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "【材料阅读】\n小朱遇到一道题：若x满足![](https://ali-cdn.actwise.xyz/images/mirrors/5f23d947bff13916b4bd0a0d729aa3403ccc0a7cad3a9849e0cb14ce9ceeab2c.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/3b32b120c009ac8bbab0c5c804cafdcc12730479aaecfd55f0d9f06cd556c32c.png)的值．经过观察思考，她给出如下解法．\n解：设![](https://ali-cdn.actwise.xyz/images/mirrors/fbea885fc49fe3bc20e2343a218576cc6c20034cd2c5050e06badb8ca10958fc.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/706fc9b3decd0d665d1ef59f1723382396be0203502930e5b9bf6f59b2cbc320.png)，\n则![](https://ali-cdn.actwise.xyz/images/mirrors/0f166ba9281436fe042f8c7fb1bc65be4b1c6ff900cafd6db5fb36f28f5da31d.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/3f8bfc93994ee4bfb4f5e9cae0dc6ac5a76469dca12bc96f83299d5fc0ab7179.png)，\n![](https://ali-cdn.actwise.xyz/images/mirrors/b2c5c2a3eeb1f365310fcccddf11bf9020e47e133ce70debb0d94d210dae1f1b.png)![](https://ali-cdn.actwise.xyz/images/mirrors/2db2da58b098e2724040558e1d9f97e20ba2697d9b882b1e7a3c1702c38a24b8.png)\n请参考上述解法解决下面的问题：\n【初步应用】\n（1）若x满足![](https://ali-cdn.actwise.xyz/images/mirrors/5ca36e9340b2b8b786fb8caf4e68513beb966a6483faba1d4654300ff32f2839.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/89f529951e6a16719f4dbf030801055e33cf444f5a89735396193cdd4df89830.png)的值．\n【类题探究】\n（2）若x满足![](https://ali-cdn.actwise.xyz/images/mirrors/78c28f8f82553bc340e6f56040ed1e1d59671313df34fc4e25e2738be30eafd9.png)．求![](https://ali-cdn.actwise.xyz/images/mirrors/5f44b20360e87fcba5fdeb8815e73b87cdedfadb639fac7ce7430c172f5c81af.png)的值；\n【拓展延伸】\n（3）如图，点E、G在正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)的边上，![](https://ali-cdn.actwise.xyz/images/mirrors/e2c4fbf86c582a3c0998759add7552885beb10c20e034b77cdbb400c08df2d1a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/8b3e25b4cfde582cd052f0fc2d414388ed07efa20a754e183537001d918820f2.png)，长方形![](https://ali-cdn.actwise.xyz/images/mirrors/86dd9df99d3b5dbe02fcbd84550774bdff6d72ffc3abe839ee5a741441b28ab2.png)的面积是10，分别以![](https://ali-cdn.actwise.xyz/images/mirrors/fabb0c6ae4bf4ba03e3de50fefacf3015410dd0f497912c4e4d2b9253a20c2d7.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/0fe752f98c8f8e763e4795226a6873b21504650843f8d406e204a5834e0dd8d9.png)为边长作正方形![](https://ali-cdn.actwise.xyz/images/mirrors/9754e9a247061dcbaf94782caa94e89823a6e0980a254dfafb788144a8d860b9.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/7473c8dd461957761b4d0f1d6bdedeecea0e73f6626b1bf7916a54e302df9ac1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/6c7bb4faee4fdc384a15872e152a50e5bbf2fcf22c36f1aa06693cbf7e9b1ff8.png)，则图中阴影部分的面积为_______．![](https://ali-cdn.actwise.xyz/images/mirrors/8c254411a00eb6d2394b459e532e27bbd1843deb8b49b67cf47b4fdce67f48a6.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·江西赣州·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_2f34edda20e56e3341cad2d7",
+        "title": "解答题：多项式乘多项式与图形面积",
+        "display_text": "图1是一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/ed6448512ece9cb586248feb9ff3bd54bd782478531926dcd2aa0483a8e1b5bb.png)的正方形，从整体来看，它的面积可以表示为![](https://ali-cdn.actwise.xyz/images/mirrors/7e89c00e63970632bb0e346d6d49d405e9e15895598d6527f1254ffc2e41dca6.png)，分块来看，这个正方形有四块，其中面积为![](https://ali-cdn.actwise.xyz/images/mirrors/fc4551e2d4308f573ef70c95a65a71e8dc04a35dedf6ff8c555e26eb284ef125.png)的正方形有1块，面积为![](https://ali-cdn.actwise.xyz/images/mirrors/fd032d339f4a64bbbf2ebb2b39652fced6f7671f404e184d0ef82f1435acead6.png)的正方形有1块，面积为ab的长方形有2块，因此，该正方形的面积还可以表示为![](https://ali-cdn.actwise.xyz/images/mirrors/5a0fadf8c677ff98acc430086d7366f316f38caba451c6a079fba72fc7ccee5c.png)，这两种方法都是求同一个正方形的面积，于是得到![](https://ali-cdn.actwise.xyz/images/mirrors/5ace87bea7b3cdc2aaca9c9cbc9bcce1e229fe8b13e97b3825058d9cb0d4add0.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/0d266d2ff8002138cab6b95976beda28be1ff63dd7f31b5ccfc940eb367c87a2.png)\n【直接应用】\n（1）若![](https://ali-cdn.actwise.xyz/images/mirrors/0ca89d3dacbf6c7ed96410792cdc906cc8515a218092b8df4db4547852441700.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/af864b13f3259ac927e71cbfd44ca234dac21525026ec826fac9cf0c37e04406.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/45799f3543248b91a042ad4b57ec9be2426eedaa3cf914ce3204ed75768f6b08.png)______；\n【解决问题】\n（2）①如图2，由几个面积不等的小正方形和几个小长方形拼成一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/084f1043bbc1b9d3dcdeee44cfe55cc1c4e382cef60ddc08be21340450aef59e.png)的大正方形，不同的方法表示这个大正方形的面积，得到的等式为![](https://ali-cdn.actwise.xyz/images/mirrors/2a1d417643a70ab84c94108f86e32bea5c2d37e69c08de966ce56e66494535f0.png)______．\n②已知![](https://ali-cdn.actwise.xyz/images/mirrors/05e2ddcf203e58f178f307ac3eeb14448466a5f13de5c93e491ec1bb84e7abbf.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/81817763073c4325952e78414440efad29dd59ef1cdc58b1a97d71f9f0618a63.png)，利用①中所得到的等式，求代数式![](https://ali-cdn.actwise.xyz/images/mirrors/abb8b067cf879c0f032a5990e387d9623376f720ebaa44f72a1b4263f7076033.png)的值．\n【方法迁移】\n（3）如图3，已知数轴上点A，B，C表示的数分别是m，6，10．以![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)为边作正方形![](https://ali-cdn.actwise.xyz/images/mirrors/8ea827993045f13bbf321aebb1857f182c12a25d1520b247bff6527cda2fe048.png)，以![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)为边作正方形![](https://ali-cdn.actwise.xyz/images/mirrors/ab539f1397488fb4ff564901e866aa1ae8bd3a31c18fed4c3a98b2ccf8936655.png)，延长![](https://ali-cdn.actwise.xyz/images/mirrors/81c4a4ef66b5be2828b07f344fcca2112c6ac0588fc005ddd0fef7ed7ed771ba.png)交![](https://ali-cdn.actwise.xyz/images/mirrors/6ed250847de6459802226142fa7ed50ded81a42635c0ba8e43f55a379b38278b.png)于点H，若正方形![](https://ali-cdn.actwise.xyz/images/mirrors/ab539f1397488fb4ff564901e866aa1ae8bd3a31c18fed4c3a98b2ccf8936655.png)的面积与正方形![](https://ali-cdn.actwise.xyz/images/mirrors/8ea827993045f13bbf321aebb1857f182c12a25d1520b247bff6527cda2fe048.png)的面积的和为80，则求出长方形![](https://ali-cdn.actwise.xyz/images/mirrors/bccde67a2caafcbb80daf23495c0bc955ab53748b16cf21281f91217cea1c25e.png)的面积．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "多项式乘多项式与图形面积",
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·辽宁丹东·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_3346d24901edef9f8b46ebf1",
+        "title": "解答题：通过对完全平方公式变形求值",
+        "display_text": "某学校数学项目式学习小组在研究“两数和（差）的平方公式”的应用时，发现这两个公式的用处很大，变式应用也很灵活．请你试着帮他们解决以下问题：\n在长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/e9f3ee7d1526e54c9544b19003e2483b0926dc6606c649138ecd1350cde15978.png)长为![](https://ali-cdn.actwise.xyz/images/mirrors/945eb25b6bc008f728a261a20f69c31a5483a13f5ebc75619016a979a1f0a1da.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)长为![](https://ali-cdn.actwise.xyz/images/mirrors/a7cc7eb3d140fa03144307c49378a50ac9cc2e9011f69f4bfb97bc56b518d745.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/fb04333472324a849a388d3cb35867303114753a110492246949f3bfeff5e6a8.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/df0b4531ffc94ad443a2ea8eb7011e8983b231bbaa66c7aa020ed9c292aa8c89.png)\n(1)若该长方形的周长为![](https://ali-cdn.actwise.xyz/images/mirrors/5c77d1209c2622ae87633b62002946da507c6d6cabc26939a4a465f88c008274.png)，面积为![](https://ali-cdn.actwise.xyz/images/mirrors/6aabe01754d8b46ab2b4b30f60b4526938f7c0ad689ff4ad242ae8eb88a460f7.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/9eba3afb3261cdbe5a51a192e1df990bf3b800ba9e3afdf962ed5ed16b95c890.png)的值；\n(2)若a，b满足![](https://ali-cdn.actwise.xyz/images/mirrors/e839bf6f8684742a5852f00ff20727c0421b3c9530a5cab12f5a9e85c585b0bc.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/768107d22590a44db78068d305f3020fe589bb6df688d85c34ad4516e88f9c53.png)的值；\n(3)为美化校园环境，提升校园文化，某学校计划在一块如图所示面积为![](https://ali-cdn.actwise.xyz/images/mirrors/b0ece3fdc9aab976e237aac7945708463dc197145de30cd784f0b67dfeff1513.png)的长方形空地![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)中划出长方形![](https://ali-cdn.actwise.xyz/images/mirrors/3977108377ad1e44083124ffe76c462f86a8f9c2b71879d93c47f3c1004182dd.png)和长方形![](https://ali-cdn.actwise.xyz/images/mirrors/96045167250c4db95110aaf5c5b2a88070640d268faf4a06c7841dadbbce8486.png)，将这两个长方形重叠部分的区域建一个长为![](https://ali-cdn.actwise.xyz/images/mirrors/cb358be8d85f4b2dc88c33aabb86936d2d4b6c210d653df31c2a53d4d8741d97.png)，宽为![](https://ali-cdn.actwise.xyz/images/mirrors/f68bd8eca7eda05c2a0569e6c1504e710c554e65c31147ef57da99280dc8f714.png)的长方形水池![](https://ali-cdn.actwise.xyz/images/mirrors/fc76e0653d1e86c78bdb4598aa9f64d0bf08b245cd7f0e88862a3f34ac4de4b2.png)，将图中阴影部分的区域作为花圃，且花圃总周长为![](https://ali-cdn.actwise.xyz/images/mirrors/192697eef636382fdbd051e82106243b787a3708cd26b3fc103e669781869058.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/e9f3ee7d1526e54c9544b19003e2483b0926dc6606c649138ecd1350cde15978.png)的长．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用",
+            "平方差公式分解因式",
+            "完全平方公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·福建泉州·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_3599e96a6cfcc5809293fb27",
+        "title": "解答题：通过对完全平方公式变形求值",
+        "display_text": "请仔细阅读下列材料，并完成相应的任务．“我们把多项式![](https://ali-cdn.actwise.xyz/images/mirrors/5a0fadf8c677ff98acc430086d7366f316f38caba451c6a079fba72fc7ccee5c.png)及![](https://ali-cdn.actwise.xyz/images/mirrors/6d25b3c538551e51fd14fc85b2b914309a5b7cd639e211292b3e076a50f8dfd5.png)叫做完全平方式”．如果一个多项式不是完全平方式，我们常常做如下变形：先添加一个适当的项，使式子中出现完全平方式，再减去这个项，使整个式子的值不变，这种方法叫做配方法．配方法是一种重要的解决数学问题的方法，不仅可以将一个看似不能分解的多项式分解因式，还能解决一些与非负数有关的问题或求代数式最大值、最小值等问题．\n例如：![](https://ali-cdn.actwise.xyz/images/mirrors/215edc660cc346d36757ba24168b413937bf6d4bc8adb3409e78f91e29584654.png)．任务：\n(1)若多项式![](https://ali-cdn.actwise.xyz/images/mirrors/4993a5226bedc39ba5735a3e147c7defe09fe72ba77695d4977978efd8b3a4d5.png)是一个完全平方式，则常数![](https://ali-cdn.actwise.xyz/images/mirrors/7b747c9a98b966d81b5a99025bfcd0ad214b6ce2e0029ae1bd452773ec5906f7.png)______；\n(2)用配方法分解因式：![](https://ali-cdn.actwise.xyz/images/mirrors/e5447a363782b8aa1d6dbaabfa210a2bdceb026ce4cdcb7424db226b5ddcad84.png)；\n(3)当![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)为何值时，多项式![](https://ali-cdn.actwise.xyz/images/mirrors/974096fb38c10bf64ed3fcb81329335a4aea70841d67235932fc6d2edf3ae537.png)有最大值？并求出这个最大值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "通过对完全平方公式变形求值",
+            "求完全平方式中的字母系数",
+            "平方差公式分解因式",
+            "完全平方公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·河南郑州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_3752d8ac4304de9f13de035d",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "所谓完全平方式，就是对于一个整式A，如果存在另一个整式B，使![](https://ali-cdn.actwise.xyz/images/mirrors/b6f3165a2cc307404aa0b84a6755c98437e688cbc4e8aec2a23a6b5eb15ac73f.png)，则称A是完全平方式，例如：![](https://ali-cdn.actwise.xyz/images/mirrors/afaea14e86f1654e885bfa92f7e6cd1fe40a08fa584741a592637121d4302ab1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/46fe679e1bf0a9635a727d6711725c930e5aa41de875e380ccea6ce69a83bbd0.png)，所以![](https://ali-cdn.actwise.xyz/images/mirrors/5a0fadf8c677ff98acc430086d7366f316f38caba451c6a079fba72fc7ccee5c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/6d25b3c538551e51fd14fc85b2b914309a5b7cd639e211292b3e076a50f8dfd5.png)就是完全平方式．请解决下列问题：\n(1)已知![](https://ali-cdn.actwise.xyz/images/mirrors/597279afca31ef305f171bf6382019e1b940ffe035913369287c674bc285db90.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/a9e83087b3a2d706c54e5b6f463d6915efeb98a8851bf513f7f4d8684cd560e0.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/45799f3543248b91a042ad4b57ec9be2426eedaa3cf914ce3204ed75768f6b08.png)_______；\n(2)如果![](https://ali-cdn.actwise.xyz/images/mirrors/2b5766ddf99c83e589dfcf872e5dadbd9841dbfe9a6c70ed01b1d4d2520c769a.png)是一个完全平方式，则k的值为_______；\n(3)若x满足![](https://ali-cdn.actwise.xyz/images/mirrors/bdd5be318cb9fa5ed0b7287a34ddfd291048758d09de8fb3030e91424f9bb29a.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/58718e3a7289b836831d0d096438c19128cb1c441eebbc8e6f0adb68a08c1f03.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "求完全平方式中的字母系数"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·四川雅安·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_382656d35a936292efe4159c",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "定义：将多项式![](https://ali-cdn.actwise.xyz/images/mirrors/8b1c96db3da4c0d431e4d7d1c957a216d28af019f41359420e5fbb5587171b1d.png)变形为![](https://ali-cdn.actwise.xyz/images/mirrors/cfe1e17a5037902ffda067204243a1b1e3ca81cb9c5ad6bcb47ff449c8a026c5.png)的形式，我们称为配方．其本质是完全平方公式的逆用，即：![](https://ali-cdn.actwise.xyz/images/mirrors/71aebfdff1be6b8e0c948949f0c024054c447c18548c0d90efd1e0db266f2f3e.png)．\n例如：若将多项式![](https://ali-cdn.actwise.xyz/images/mirrors/3124e1dbd819e0105f0cd2021ebd2bee65e5a20d35a943b00f9350ff81f37188.png)进行配方，则![](https://ali-cdn.actwise.xyz/images/mirrors/5af54cb57aaf85c7ccc6f37ee7a7ab26341da4b8f5ceb42a14743476eca01847.png)．\n配方法在解决最值问题、代数式求值问题等均有广泛应用．\n(1)将多项式![](https://ali-cdn.actwise.xyz/images/mirrors/96bca1ea73f9228d40393336bcc583977554ef53adff1143eb58559c67b0d297.png)配方为![](https://ali-cdn.actwise.xyz/images/mirrors/cfe1e17a5037902ffda067204243a1b1e3ca81cb9c5ad6bcb47ff449c8a026c5.png)的形式，则![](https://ali-cdn.actwise.xyz/images/mirrors/c086769f1b27ce1b5b93ef877387490b837bd5eabeb4a6a705d7666c4b67fe20.png)__________，![](https://ali-cdn.actwise.xyz/images/mirrors/42ee152ec179fb676e8756a5b424f501a4206a1c323d5cdcd006e2b52318aea7.png) __________；\n(2)若多项式![](https://ali-cdn.actwise.xyz/images/mirrors/b4485fb1e26fbd2a780d03c9ac578b53c84741fce897f03f79bae4e6805d555c.png)，证明：无论![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)取何值，![](https://ali-cdn.actwise.xyz/images/mirrors/434735f85b2f79f4111e1e79ee66f056c11fd8e2db3c7be0ba8faf2a4d6b5de8.png)均成立；\n(3)已知![](https://ali-cdn.actwise.xyz/images/mirrors/bdeb1495c5fc52c2fff34df330947ffbcc094751c10541dc69e5d9d0638b48c6.png)为直角三角形的两条直角边的长，斜边长为![](https://ali-cdn.actwise.xyz/images/mirrors/ba219ae295f3c515c7c67497e59c07e83921141d507211780ea1860a27168a90.png)，关于![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的代数式![](https://ali-cdn.actwise.xyz/images/mirrors/2647a88fed7df578093931f98aa0164578399fee743790b38e868fb4f575e5f2.png)可变形为![](https://ali-cdn.actwise.xyz/images/mirrors/7adf8f9e187c47f51f2bee663c1a3154d8d609622564676b73e145772476bc18.png)（![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)为常数），求![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "求完全平方式中的字母系数"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·重庆沙坪坝·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_3924d0a0cbaaa0e9be2469f5",
+        "title": "解答题：已知式子的值，求代数式的值",
+        "display_text": "我们在学习《从面积到乘法公式》时，曾用两种不同的方法计算同一个图的面积，探索了单项式乘多项式的运算法则：![](https://ali-cdn.actwise.xyz/images/mirrors/7fa545ac450861a63323f60bb2839b585393862b2fae142203d4015a57bfcada.png)（如图1），多项式乘多项式的运算法则：![](https://ali-cdn.actwise.xyz/images/mirrors/4bc4d13875a43aff2dde5b10f0c299cc6f7e2583bee5fcd012ccd74a38bf69a5.png)（如图2）以及完全平方公式：![](https://ali-cdn.actwise.xyz/images/mirrors/5ace87bea7b3cdc2aaca9c9cbc9bcce1e229fe8b13e97b3825058d9cb0d4add0.png)（如图3）．![](https://ali-cdn.actwise.xyz/images/mirrors/559dafb5c3fe57458c20bc83b2f41d77ddc078fbe6d055dfb6c85aa7a4621bda.png)\n把几个图形拼成一个新的图形，通过图形面积的计算，常常可以得到一些等式，这是研究数学问题的一种常用方法．\n(1)观察图4请你写出![](https://ali-cdn.actwise.xyz/images/mirrors/7e89c00e63970632bb0e346d6d49d405e9e15895598d6527f1254ffc2e41dca6.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/e88aea5df75f3381de1de448134bf50b4469448ed5f3c84b9b7155a1adfd98f8.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/68c3635f6337239ff72c7729a254c329de5dc2d206e5dc7fe58ce7faee2d45f6.png)之间的等量关系是_____；\n(2)根据（1）中的结论，若![](https://ali-cdn.actwise.xyz/images/mirrors/ee5b6fe2d842f7700741e47ae7418e6dc0d284289f354e29f3d858c8b91a6898.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/d5fd857ad7128dd5e6938e0175bd3d08d5018f564efa890a6fffcb6e372a7785.png)，求出![](https://ali-cdn.actwise.xyz/images/mirrors/867f2c639b33b2baec5778bd61d196a332df7243eab2ec688ca015fdb665e25f.png)的值；\n(3)拓展应用：若![](https://ali-cdn.actwise.xyz/images/mirrors/834156d3818a4ef6aac607506756c602677ccda6de2f9e68aff5fa8d94bf0108.png)，求出![](https://ali-cdn.actwise.xyz/images/mirrors/0545194c72824247aad5db4d75e1e2e297f21772ccd9820613c76b0194bc89d7.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "已知式子的值，求代数式的值",
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·河南郑州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_3a58381ba10015b86eaecc0c",
+        "title": "解答题：运用完全平方公式进行运算",
+        "display_text": "乘法公式的探究及应用：数学活动课上，老师准备了若干张如图1所示的三种纸片，A种纸片是边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的正方形，![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)种纸片是边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的正方形，![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)种纸片是长为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)，宽为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的长方形．并用![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)种纸片一张、![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)种纸片一张、![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)种纸片两张拼成如图2所示的大正方形．![](https://ali-cdn.actwise.xyz/images/mirrors/32bcce0b8df92f2afebb57ed5ea39ecbc4c9e215ac2457c871a4e951fcfee255.png)\n(1)请用两种不同的方法表示图2大正方形的面积．\n方法1：___________；\n方法2：___________；\n(2)请你写出三个整式：![](https://ali-cdn.actwise.xyz/images/mirrors/722456f756f385188203c224ee2fbef93e748459ed1b3670bf8560aaf1bb9249.png)之间的数量关系；\n(3)根据(2)中的等量关系，解答下列问题：\n①已知![](https://ali-cdn.actwise.xyz/images/mirrors/aa7126a54f35aa4fd8d8e71c9a3e063aa59ab608a92f8f87391d679fe5a7be00.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/99eb88c10195eebac6545806e9c76fe13c95df386b72a8b72d00a5fed9368021.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/68c3635f6337239ff72c7729a254c329de5dc2d206e5dc7fe58ce7faee2d45f6.png)的值；\n②已知![](https://ali-cdn.actwise.xyz/images/mirrors/19212811a85619ed6e92a30549d72a465e8f5f44ae23789d1acedb0497af0846.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/576224b6977d3e56df7fbae16c42089e42eba6f737d1dcdcc76b763e1bc5f794.png)的值；\n(4)若用图1中的纸片拼成一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/015798353d981d353c7c73530be4895ca040914e3ebd3521adc99d4e0b83b0ef.png)的正方形，则需要A类纸片________张，B类纸片________张，C类纸片_______张．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·广东河源·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_454b81d34b15780ae5a4943b",
+        "title": "解答题：单项式乘多项式的应用",
+        "display_text": "我们已经知道，通过计算几何图形的面积可以表示一些代数恒等式．![](https://ali-cdn.actwise.xyz/images/mirrors/545dde242b15be90c12cc62977d0dca874c296c84498a167117fc4a11d2feea7.png)\n(1)由图1可以根据面积相等得到等式：_________．![](https://ali-cdn.actwise.xyz/images/mirrors/f23229c02df3b17b20bc1179b880e7b47a553a6ec9b63883be847df374276e51.png)\n(2)利用上面的等式解答下列两个问题：\n①若![](https://ali-cdn.actwise.xyz/images/mirrors/7de038c50327ac1aea86f6d85ad273ea30bd9dece1023bd0de20aeebb875012d.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/87ea0504ba6d6a7b55d7bf155a117345a9d7fea6acf00a2257cffbf48d924dcc.png)的值；\n②若图2中阴影部分的面积为58平方厘米，大长方形纸板的周长为42厘米，求小长方形的长与宽之差．![](https://ali-cdn.actwise.xyz/images/mirrors/f23229c02df3b17b20bc1179b880e7b47a553a6ec9b63883be847df374276e51.png)\n(3)请用图形直观解释![](https://ali-cdn.actwise.xyz/images/mirrors/63e450a7e274c372f7b08e77bb7b1ba91fcf2a8d31e68180fc10af2966b2a767.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/f23229c02df3b17b20bc1179b880e7b47a553a6ec9b63883be847df374276e51.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "单项式乘多项式的应用",
+            "运用完全平方公式进行运算",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·河南郑州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2024,
+      "mode": "rds",
+      "normalized_terms": [
+        "完全平方公式",
+        "完全平方公式分解因式",
+        "完全平方公式在几何图形中的应用",
+        "完全平方式",
+        "完全平方式在几何图形中的应用",
+        "完全平方数",
+        "已知分式恒等式，确定分子或分母",
+        "恒等式的证明",
+        "恒等式，恒等变形",
+        "求完全平方式中的字母系数",
+        "运用完全平方公式进行运算",
+        "通过对完全平方公式变形求值"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "(a+b)²",
+        "(a-b)²",
+        "完全平方",
+        "面积拼图",
+        "恒等式",
+        "求(a-b)²"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

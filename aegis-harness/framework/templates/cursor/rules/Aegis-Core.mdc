@@ -1,0 +1,63 @@
+---
+description: Aegis 核心步步流 — stamp 垂直链与四 Agent 总纲
+globs:
+alwaysApply: true
+---
+
+# Aegis Harness · 步步流总纲
+
+**真源**：`docs/GATES.md` · `docs/SH-STEP-FLOW.md` · `docs/GOVERNANCE-ESSENCE.md` · `.aegis/config.yaml` · `aegisctl gate status`
+
+## 公式
+
+关键词闸门 + 落盘反黑盒 + contracts（可选）+ 每 Step Test→Verify→`gate step` + 终轮 `gate delivery`
+
+## 前后端自治
+
+同一 monorepo 可双轨并行（两套 pipeline / stamp / harness）：
+
+| 轨 | `--lane` | pipeline | 黄金题 |
+|----|----------|----------|--------|
+| 后端 | `backend` | `_aegis_pipeline` | HE-01..10 |
+| 前端 | `frontend` | `_web_pipeline` | WHE-01..11 |
+
+禁止用一轨验收阻塞另一轨。见 `templates/aegis/config.dual-lane.yaml`。
+
+## 垂直链（不可跳）
+
+```text
+材料已齐 → gate materials → materials.ok
+  → 可以继续 → PLANNING → plan
+  → 确认规划 → gate plan → plan.ok
+  → Test test-plan → gate test → test.ok
+  → 可以开始 → gate start --step N → code.ok
+  → 实现 → step-stop → Test·Step N → Verify → gate step
+  → … → summary → 终轮 Test → gate delivery → 可以提交
+```
+
+## 绝对门禁
+
+- 无 stamp 禁止写业务码（hook + CLI）
+- Agent **禁止**写 `.gates/*` 或伪造 workflow_state phase
+- 每 Step：Dev step-stop → Test regression → Verify → `gate step`
+- 无终轮回归落盘 → 禁止 delivery / 提示 commit
+
+## 四 Agent 口令
+
+| Agent | 口令 | 细则 |
+|-------|------|------|
+| PM | `【PM模式启动】` | `docs/PM-GATES.md` · `Aegis-PM.mdc` |
+| Dev | `【Dev模式启动】` | `docs/DEV-GATES.md` · `docs/STEP0.md` · `Aegis-Dev.mdc` |
+| Test | `【Test模式启动】` / `【Test·Step N 验收】` / `【Test·终轮回归】` | `docs/TEST-GATES.md` |
+| Verify | `【Verify回合】Step N` | `docs/VERIFY-GATES.md` |
+
+## 整轮结束顺序
+
+summary → phase=DELIVERY → 【Test·终轮回归】→ `gate delivery` → `gate pr` → `可以提交`
+
+## 改门禁后必跑
+
+```bash
+aegisctl gate conformance
+aegisctl taxonomy validate
+```

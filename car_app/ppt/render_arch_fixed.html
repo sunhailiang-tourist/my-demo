@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<title>数据飞轮与AI战略</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1376px; height: 768px;
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    background: #fff;
+    overflow: hidden;
+  }
+  .header {
+    background: linear-gradient(90deg, #2E86DE, #4276AA);
+    color: #fff;
+    padding: 14px 24px 10px;
+  }
+  .header h1 { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+  .header p { font-size: 12px; margin-top: 6px; opacity: .95; line-height: 1.45; }
+  .main {
+    display: grid;
+    grid-template-columns: 200px 1fr 340px;
+    grid-template-rows: 1fr 118px;
+    gap: 10px;
+    padding: 10px 14px 8px;
+    height: calc(768px - 78px);
+  }
+  .box { border-radius: 6px; padding: 8px 10px; position: relative; }
+  .box-title {
+    font-size: 11px; font-weight: 700; margin-bottom: 6px;
+    padding-bottom: 4px; border-bottom: 2px solid rgba(0,0,0,.08);
+  }
+  .line { font-size: 10px; line-height: 1.45; color: #333; margin: 2px 0; }
+  .line b { color: #111; }
+  .line small { color: #555; font-size: 9px; }
+
+  /* left evolution */
+  .evo {
+    grid-row: 1 / 3;
+    background: #FFF8E1;
+    border: 1px solid #FFC107;
+  }
+  .evo .box-title { color: #E65100; border-color: #FFE082; }
+  .evo-item {
+    background: #fff;
+    border-radius: 4px;
+    padding: 6px 8px;
+    margin-bottom: 6px;
+    border-left: 3px solid #42A5F5;
+    font-size: 9.5px;
+    line-height: 1.4;
+  }
+  .evo-item.g { border-color: #66BB6A; }
+  .evo-item.o { border-color: #FFA726; }
+  .evo-item strong { display: block; font-size: 10px; margin-bottom: 2px; }
+
+  /* center column */
+  .center-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .l4 {
+    flex: 1;
+    background: #E8EAF6;
+    border: 1px solid #5C6BC0;
+    min-height: 120px;
+  }
+  .l4 .box-title { color: #283593; border-color: #9FA8DA; }
+  .l4-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin-top: 4px;
+  }
+  .l4-cell {
+    background: #fff;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 10px;
+    text-align: center;
+    line-height: 1.35;
+  }
+  .flywheel {
+    grid-column: 1 / -1;
+    background: #2E86DE;
+    color: #fff;
+    font-weight: 600;
+    font-size: 10px;
+    padding: 7px;
+  }
+
+  .bottom-row {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 8px;
+  }
+  .touch {
+    background: #E0F7FA;
+    border: 1px solid #00838F;
+  }
+  .touch .box-title { color: #00695C; border-color: #80CBC4; }
+  .touch-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; }
+  .touch-cell {
+    background: #fff; border-radius: 4px; padding: 5px 4px;
+    font-size: 9px; text-align: center; line-height: 1.35;
+  }
+  .touch-cell strong { display: block; font-size: 9.5px; margin-bottom: 2px; }
+
+  .l1 {
+    background: #FFF3E0;
+    border: 1px solid #FB8C00;
+  }
+  .l1 .box-title { color: #E65100; border-color: #FFCC80; }
+  .l1-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; }
+  .l1-cell {
+    background: #fff; border-radius: 4px; padding: 5px 4px;
+    font-size: 9px; text-align: center; line-height: 1.35;
+  }
+
+  /* right column */
+  .right-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .l3 {
+    background: #E8F5E9;
+    border: 1px solid #43A047;
+    flex: 0 0 auto;
+  }
+  .l3 .box-title { color: #2E7D32; border-color: #A5D6A7; }
+  .l2 {
+    flex: 1;
+    background: #E3F2FD;
+    border: 1px solid #1E88E5;
+    display: flex;
+    flex-direction: column;
+  }
+  .l2 .box-title { color: #1565C0; border-color: #90CAF9; }
+  .agents {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    margin-top: 4px;
+    flex: 1;
+  }
+  .agent {
+    background: #fff;
+    border-radius: 4px;
+    padding: 5px 6px;
+    font-size: 8.5px;
+    line-height: 1.35;
+    border: 1px solid #BBDEFB;
+  }
+  .agent strong { display: block; font-size: 9px; color: #1565C0; margin-bottom: 2px; }
+  .rag-bar {
+    background: #fff;
+    border-radius: 4px;
+    padding: 5px 8px;
+    font-size: 9px;
+    text-align: center;
+    margin: 4px 0;
+    border: 1px dashed #64B5F6;
+  }
+  .map-note {
+    background: #F7F8FA;
+    border: 1px dashed #90A4AE;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 8.5px;
+    line-height: 1.4;
+    color: #455A64;
+    margin-top: 4px;
+  }
+  .arrow-hint {
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 8px;
+    color: #2E86DE;
+    font-weight: 600;
+    writing-mode: vertical-rl;
+  }
+  .fuel {
+    text-align: center;
+    font-size: 9px;
+    color: #2E86DE;
+    font-weight: 600;
+    margin: 2px 0;
+  }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>数据飞轮与 AI 战略</h1>
+    <p>应用开源大模型和 AI 开发框架 LangChain / Dify / RAG，基于教育专家和资深一线教师研制的知识图谱和教学法研制。</p>
+  </div>
+
+  <div class="main">
+    <div class="box evo">
+      <div class="box-title">AI 能力进化路径（规模挂钩）</div>
+      <div class="evo-item">
+        <strong>① 蒸汽机 · 现阶段</strong>
+        教研专家驱动，PUGC 冷启动，教学法范式建立
+      </div>
+      <div class="evo-item g">
+        <strong>② 内燃机 · 成长期</strong>
+        数据驱动，用户交互反哺，飞轮自转
+      </div>
+      <div class="evo-item o">
+        <strong>③ 跃迁 · 成熟期</strong>
+        模型内化，深度微调，能力参数化
+      </div>
+    </div>
+
+    <div class="center-col">
+      <div class="box l4">
+        <div class="box-title">L4 · 记忆与壁垒层</div>
+        <div class="l4-grid">
+          <div class="l4-cell">私有教育数据湖</div>
+          <div class="l4-cell">学情画像 · 长期记忆</div>
+          <div class="l4-cell">Prompt / 策略 / 教学法沉淀</div>
+          <div class="flywheel">↻ 数据飞轮闭环（交互 → 标注 → 微调 → 上线）</div>
+        </div>
+        <div class="fuel">燃料持续供给 →</div>
+      </div>
+      <div class="bottom-row">
+        <div class="box touch">
+          <div class="box-title">用户与产品触点</div>
+          <div class="touch-grid">
+            <div class="touch-cell"><strong>学生端</strong>闯关 · 绘本<br/>AI 对话</div>
+            <div class="touch-cell"><strong>教师端</strong>教研 · 批改<br/>仪表盘</div>
+            <div class="touch-cell"><strong>家长端</strong>学情报告<br/>学习管理</div>
+          </div>
+        </div>
+        <div class="box l1">
+          <div class="box-title">L1 · 数据采集层</div>
+          <div class="l1-grid">
+            <div class="l1-cell"><b>主动输入</b><br/>对话 · 选择 · 创作</div>
+            <div class="l1-cell"><b>无感输入</b><br/>轨迹 · 对错 · 时长 · 专注度</div>
+            <div class="l1-cell"><b>教研注入</b><br/>教材 KG · PUGC · 质量结构化</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-col">
+      <div class="box l3">
+        <div class="box-title">L3 · 模型能力层</div>
+        <div class="line"><b>开源基础大模型</b>（多模态 LLM）</div>
+        <div class="line"><b>备案教育垂类模型</b>（SFT / RLHF 持续微调）</div>
+        <div class="line"><b>角色 · IP 层</b>（「小象」人设 · 安全策略）</div>
+      </div>
+      <div class="box l2">
+        <div class="box-title">L2 · 智学编排层</div>
+        <div class="line" style="text-align:center;margin-bottom:2px"><b>OpenClaw / LangChain / Dify</b></div>
+        <div class="rag-bar">RAG 检索增强<br/>教材知识图谱 + 私有伴学语料</div>
+        <div class="line" style="font-weight:600;margin:2px 0 3px">Agent 矩阵</div>
+        <div class="agents">
+          <div class="agent"><strong>学伴 Agent「小象」</strong>对话 · 探索 · 答疑</div>
+          <div class="agent"><strong>督学 Agent</strong>全时段伴学 · 催学 · 闭环</div>
+          <div class="agent"><strong>教研 Agent</strong>课程生成 · 作业批改</div>
+          <div class="agent"><strong>工具 Agent</strong>绘本 · 闯关 · IP 交互</div>
+        </div>
+        <div class="map-note">
+          <b>产品三引擎映射</b><br/>
+          智慧内核(内容) = 教研注入 + RAG + 教研 Agent<br/>
+          对话探索(交互) = 学伴 + 工具 Agent + IP<br/>
+          温度导航(情感) = 督学 Agent + 画像 + 教师端
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

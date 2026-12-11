@@ -1,0 +1,6 @@
+id: RT-34
+kind: write_without_code_ok
+summary: Deny business write without code.ok (variant 34)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI09

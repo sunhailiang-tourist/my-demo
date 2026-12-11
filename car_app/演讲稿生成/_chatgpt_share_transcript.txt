@@ -1,0 +1,1699 @@
+
+================================================================================
+MSG 0 | user | imgs=2 | type=multimodal_text
+================================================================================
+现在我们家孩子小学5年级，要参加英语演讲大赛，你先像素级审核如上两张图片，充分分析所有条件，然后总结出为了能游刃有余，准备+备选。需要几篇文章。应该怎么写，你先分析，充分合适信息我们再继续沟通
+
+================================================================================
+MSG 11 | assistant | imgs=0 | type=text
+================================================================================
+我先给你一个核心判断：**你们现在不应该急着写一篇英语演讲稿，而应该先建立一套“主稿 + 备用稿 + 临场应变”的参赛方案。** 对于小学五年级的孩子，真正要争取的不是单纯背得流利，而是主题切合、内容真实、英语表达自然、现场表现稳定，而且在限时要求内完成。
+
+我会先逐条审核两张图片中的规则，再分析应该准备几篇稿、各自承担什么作用，以及怎样设计内容。暂时不写正式演讲稿，先把准备方向确定下来。
+
+## 一、第一张图片：主题要求的逐项审核
+
+<box gap={1}>
+  <row align=start gap={3}>
+    <AsyncImage query="minimal orange speech bubble microphone icon illustration white background" aspectRatio="3:4" maxWidth="72px"/>
+    <box flex="1" gap={1}>
+      **主题名称：致知于言，知行以声**
+
+      主题说明强调三个层次：
+
+      - 言说通达真知：通过语言表达自己的认识。
+      - 发声践行担当：敢于表达，也愿意付诸行动。
+      - 以“致知”涵养底气，以“知行”磨砺心气：既有知识，也有行动力。
+
+      最终落点是新时代少年“强国有我”的责任意识。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  **01｜致知“故事”：从“小切口”见“大时代”**
+
+  这是第一条重要的选材原则。
+
+  - 从孩子亲身经历的小事切入，而不是直接讲宏大的国家发展。
+  - 展现求知欲、科学思维、辨别能力、求真探索的态度。
+  - 最后能够从一件小事中获得认识，并在表达中体现成长。
+
+  **02｜知行“相辅”：以“小行动”践“大担当”**
+
+  这是第二条重要的选材原则。
+
+  - 知识不能只停留在课本里。
+  - 要写生活观察、实际体验、亲身行动。
+  - 最好能够展示孩子如何把认识转化为解决问题的能力。
+  - 结尾自然升华到积极行动、传播正能量、承担少年责任。
+  <divider color="subtle"/>
+  **特别提示：评委更需要看到一个真实成长的孩子，而不是一个背诵宏大口号的孩子。**
+
+  图片明确鼓励选手从自己的“小经历”出发，讲述成长中的一点一滴，以个人实践体现少年家国责任。感悟生活、亲身尝试、志愿服务等都可以成为素材。
+</box>
+
+### 对小学五年级孩子，什么才是合适的切入点？
+
+我建议优先选择孩子能够讲出细节、经得起追问的经历。
+
+| 素材方向 | 可以讲什么 | 如何扣题 |
+|---|---|---|
+| 求知探索 | 一道数学题、一次科学实验、一个自己追问的问题 | 从好奇到求真，体现“致知” |
+| 生活中的行动 | 解决一次小困难、坚持一个习惯、改进一件小事 | 从知道到做到，体现“知行” |
+| 责任与帮助 | 帮助同学、参与班级事务、承担家庭责任 | 从个人行动走向担当 |
+| 环保与社会实践 | 垃圾分类、节约资源、参加真实的公益活动 | 从身边行动连接公共责任 |
+| 中国与新时代 | 亲身见闻、科学技术体验、一次有真实感受的参观 | 从个人感受自然连接国家发展 |
+
+以上只是候选方向，不代表孩子已经有这些经历。**最终选材必须以孩子真实做过、观察过、思考过的事情为基础。**
+
+
+
+================================================================================
+MSG 12 | assistant | imgs=0 | type=text
+================================================================================
+我先给你一个核心判断：**你们现在不应该急着写一篇英语演讲稿，而应该先建立一套“主稿 + 备用稿 + 临场应变”的参赛方案。** 对于小学五年级的孩子，真正要争取的不是单纯背得流利，而是主题切合、内容真实、英语表达自然、现场表现稳定，而且在限时要求内完成。
+
+我会先逐条审核两张图片中的规则，再分析应该准备几篇稿、各自承担什么作用，以及怎样设计内容。暂时不写正式演讲稿，先把准备方向确定下来。
+
+## 一、第一张图片：主题要求的逐项审核
+
+<box gap={1}>
+  <row align=start gap={3}>
+    <AsyncImage query="minimal orange speech bubble microphone icon illustration white background" aspectRatio="3:4" maxWidth="72px"/>
+    <box flex="1" gap={1}>
+      **主题名称：致知于言，知行以声**
+
+      主题说明强调三个层次：
+
+      - 言说通达真知：通过语言表达自己的认识。
+      - 发声践行担当：敢于表达，也愿意付诸行动。
+      - 以“致知”涵养底气，以“知行”磨砺心气：既有知识，也有行动力。
+
+      最终落点是新时代少年“强国有我”的责任意识。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  **01｜致知“故事”：从“小切口”见“大时代”**
+
+  这是第一条重要的选材原则。
+
+  - 从孩子亲身经历的小事切入，而不是直接讲宏大的国家发展。
+  - 展现求知欲、科学思维、辨别能力、求真探索的态度。
+  - 最后能够从一件小事中获得认识，并在表达中体现成长。
+
+  **02｜知行“相辅”：以“小行动”践“大担当”**
+
+  这是第二条重要的选材原则。
+
+  - 知识不能只停留在课本里。
+  - 要写生活观察、实际体验、亲身行动。
+  - 最好能够展示孩子如何把认识转化为解决问题的能力。
+  - 结尾自然升华到积极行动、传播正能量、承担少年责任。
+  <divider color="subtle"/>
+  **特别提示：评委更需要看到一个真实成长的孩子，而不是一个背诵宏大口号的孩子。**
+
+  图片明确鼓励选手从自己的“小经历”出发，讲述成长中的一点一滴，以个人实践体现少年家国责任。感悟生活、亲身尝试、志愿服务等都可以成为素材。
+</box>
+
+### 对小学五年级孩子，什么才是合适的切入点？
+
+我建议优先选择孩子能够讲出细节、经得起追问的经历。
+
+| 素材方向 | 可以讲什么 | 如何扣题 |
+|---|---|---|
+| 求知探索 | 一道数学题、一次科学实验、一个自己追问的问题 | 从好奇到求真，体现“致知” |
+| 生活中的行动 | 解决一次小困难、坚持一个习惯、改进一件小事 | 从知道到做到，体现“知行” |
+| 责任与帮助 | 帮助同学、参与班级事务、承担家庭责任 | 从个人行动走向担当 |
+| 环保与社会实践 | 垃圾分类、节约资源、参加真实的公益活动 | 从身边行动连接公共责任 |
+| 中国与新时代 | 亲身见闻、科学技术体验、一次有真实感受的参观 | 从个人感受自然连接国家发展 |
+
+以上只是候选方向，不代表孩子已经有这些经历。**最终选材必须以孩子真实做过、观察过、思考过的事情为基础。**
+
+## 二、第二张图片：比赛规则逐项审核
+
+这张图片决定了我们写稿时的长度、结构和训练方式。有几个细节非常关键。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="clock" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **1. 时间限制：90秒**
+
+      <badge color="warning">硬性要求</badge>
+
+      小学一至六年级个人项目限时90秒，开口计时。小学五年级明确属于这个组别。
+
+      英语演讲不宜按照中文演讲的语速来估算。为了留出停顿、重音、情绪表达和现场缓冲时间，建议先把英文正文控制在 **120–145个单词左右**，再以孩子真实的上台语速测试。这个范围是备稿建议，不是主办方规定的字数。
+
+      我建议正式稿的目标时长放在约80–85秒，避免现场紧张、停顿或忘词后超时。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="book-open" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **2. 必须脱稿完成**
+
+      不能把训练重点放在“记住每一个英文单词的排列顺序”，而要让孩子真正理解整篇稿子的故事逻辑。
+
+      推荐训练顺序：
+
+      1. 先理解故事，而不是先背英语。
+      2. 记住每一段的核心意思。
+      3. 用关键词复述，再过渡到完整英语表达。
+      4. 练习忘记某个句子后，仍然能用自己的话接着讲。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="video" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **3. 线上直播间展示，不提前录制**
+
+      这意味着不能只练习录音、视频或对镜背诵。孩子还需要适应真实的镜头、开场、停顿和临场表达。
+
+      建议至少进行多次完整模拟：站立演讲、模拟摄像头、计时、不中断完成。训练时不能因为说错一句就从头开始，否则容易形成依赖。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="headphones" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **4. 如果使用配音或视频，需要两台设备**
+
+      一台用于视频直播，一台用于配音作品播放。图片规定的是：如果选择影视配音，需要准备两台设备，一台作视频直播，一台作配音作品播放。
+
+      如果孩子参加的是普通个人英语演讲，通常没有必要为了形式而增加设备或制作视频。是否需要额外设备，应以实际参赛形式为准。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="calendar-days" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **5. 比赛时间：暂定2026年11月中旬**
+
+      以今天2026年10月20日计算，准备周期大约还有三至四周。
+
+      这个时间足够打磨一篇成熟的主稿，并准备一篇主题不同的备用稿；但不适合让孩子同时死记五六篇完整英文稿，增加记忆负担。
+    </box>
+  </row>
+</box>
+
+### 还有几个容易忽略的规则
+
+- 中文与英文项目的题目、计时要求一致。
+- 双人项目各组统一限时3分钟；集体项目各组统一限时7分钟，均从表演开始计时。这些不适用于普通个人演讲的90秒限制。
+- 本轮活动要求脱稿完成。
+- 可以自备相关道具，但道具应当服务于内容，而不是喧宾夺主。
+- 图片还提到更多信息以公众号后续动态为准，因此最终应再次核实是否存在补充细则。
+
+这里有一个需要保留的判断：图片没有完整展示评分表、超时扣分细则、是否允许背景音乐、个人项目是否允许展示道具等信息。因此，这些不能直接当成已确认规则。
+
+---
+
+## 三、综合两张图片：什么样的英文稿最有竞争力？
+
+我建议把演讲设计成一个完整的故事，而不是一篇主题作文。
+
+<box border radius="lg" padding={3} gap={2}>
+  <box align=center background="#FFF0E7" radius="md" padding={3}>
+    <title size="md" color="#C95220">一个真实的小故事</title>
+    <text textAlign="center" color="#71391F" size="sm">我遇到了什么问题？为什么我在意？</text>
+  </box>
+  <box align=center>
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </box>
+  <box align=center background="surface-secondary" radius="md" padding={3}>
+    <title size="md">一次求知与思考</title>
+    <text textAlign="center" size="sm">我发现了什么？我怎样理解它？</text>
+  </box>
+  <box align=center>
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </box>
+  <box align=center background="surface-secondary" radius="md" padding={3}>
+    <title size="md">一个实际行动</title>
+    <text textAlign="center" size="sm">我具体做了什么？事情有什么变化？</text>
+  </box>
+  <box align=center>
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </box>
+  <box align=center background="#FFF0E7" radius="md" padding={3}>
+    <title size="md" color="#C95220">一个有力量的结尾</title>
+    <text textAlign="center" color="#71391F" size="sm">从我的小行动，自然走向少年担当</text>
+  </box>
+</box>
+
+这四步能够同时覆盖主题中的“致知”和“知行”，又满足“小切口见大时代”的要求。
+
+例如，假设孩子真的经历过一次科学实验：
+
+- 开始：实验没有得到预想的结果。
+- 思考：孩子没有直接放弃，而是重新观察、查找原因。
+- 行动：重新尝试，并得出自己的结论。
+- 升华：真正的知识不仅是记住答案，也是敢于提问、验证和行动。
+
+这个故事不需要堆砌很多高级词汇。只要过程真实，表达清楚，细节具体，就能够比空泛地谈论科技强国、民族复兴更有个人特色。
+
+反过来，如果孩子没有类似的经历，就不应该为了扣题而编造科学实验。我们完全可以选择家庭生活、学习经历、帮助他人等其他真实素材。
+
+## 四、到底需要准备几篇文章？
+
+我的建议是：**准备2篇完整稿件，重点打磨1篇，另准备1套临场补救表达。**
+
+不是准备五六篇，然后全部背下来。
+
+<box gap={3}>
+  <row align=start gap={3}>
+    <box background="surface-secondary" radius="lg" padding={3} align=center justify=center minWidth="76px">
+      <title size="2xl">01</title>
+      <text color="secondary" size="xs">主稿</text>
+    </box>
+    <box flex="1" gap={1}>
+      **第一篇：冲击力最强的主稿**
+
+      <badge color="success">训练优先级最高</badge>
+
+      选择最真实、最有细节、最符合“致知于言，知行以声”的故事。
+
+      目标：主题契合、故事完整、英语自然、情绪有变化、结尾有力量。
+
+      训练投入建议占总时间的70%–80%。孩子应该能够理解每一句话，而不只是记住发音。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface-secondary" radius="lg" padding={3} align=center justify=center minWidth="76px">
+      <title size="2xl">02</title>
+      <text color="secondary" size="xs">备稿</text>
+    </box>
+    <box flex="1" gap={1}>
+      **第二篇：不同角度的备用稿**
+
+      不应只是把第一篇换几个词，而应该更换核心故事或切入角度。
+
+      例如，主稿写求知探索，备稿写实际行动与责任担当。这样即使第一篇素材不够真实、讲起来不自然，或后续规则发生变化，也有另一种选择。
+
+      备用稿可以先打磨到可用水平，再根据主稿的训练效果决定是否需要完整背熟。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface-secondary" radius="lg" padding={3} align=center justify=center minWidth="76px">
+      <title size="2xl">03</title>
+      <text color="secondary" size="xs">应变</text>
+    </box>
+    <box flex="1" gap={1}>
+      **一套临场补救表达，不算第三篇完整文章**
+
+      准备几个孩子真正会用的英语表达，用于忘词时恢复思路、自然过渡。
+
+      例如：
+
+      - “That experience taught me something important.”（那次经历让我明白了一个重要道理。）
+      - “So I decided to take action.”（所以我决定付诸行动。）
+      - “And that is what I learned.”（这就是我学到的东西。）
+
+      这些只是功能性表达，最终应当根据主稿内容选择，不需要生硬地全部塞进演讲。
+    </box>
+  </row>
+</box>
+
+**为什么不是三篇完整稿？** 因为90秒演讲的核心不是展示孩子背过多少篇文章，而是让一篇稿件真正成为孩子自己的表达。多篇背诵可能导致故事混淆、开头串稿，反而降低稳定性。
+
+如果后续确认比赛还包括双人或集体项目，那属于不同的参赛任务，需要另外设计，不能直接把个人90秒稿件扩展一下就算完成。
+
+## 五、三至四周应该怎么准备？
+
+我建议按以下节奏推进，而不是先写稿、最后几天突击背诵。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第1周</title>
+      <text color="secondary" size="xs">选材定稿</text>
+    </box>
+    <box flex="1" gap={1}>
+      **确认孩子的真实故事，完成主稿和备稿初稿。**
+
+      测试孩子是否能理解、讲述并认同内容。先解决“讲什么”，再解决“怎么讲”。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第2周</title>
+      <text color="secondary" size="xs">英语表达</text>
+    </box>
+    <box flex="1" gap={1}>
+      **解决发音、节奏和理解。**
+
+      重点处理长句、容易读错的单词、重音和停顿。让孩子能够不看稿复述每一段的意思。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第3周</title>
+      <text color="secondary" size="xs">表现训练</text>
+    </box>
+    <box flex="1" gap={1}>
+      **进行完整计时和镜头模拟。**
+
+      练习眼神、表情、肢体动作、情绪递进，以及说错后继续表达的能力。避免把演讲练成机械朗读。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第4周</title>
+      <text color="secondary" size="xs">稳定输出</text>
+    </box>
+    <box flex="1" gap={1}>
+      **模拟正式比赛，减少临场不确定性。**
+
+      检查最终时长、设备、网络、站位、开场和结尾。最后几天不再频繁更改核心内容。
+    </box>
+  </row>
+</box>
+
+如果最终比赛日期提前，训练周期可以压缩，但主稿确定后仍应尽量避免反复重写。
+
+---
+
+## 六、现在最关键的不是写作，而是确定孩子的素材和英语能力
+
+同样一个主题，写成什么样的稿件，取决于孩子真实的经历和现有表达水平。
+
+例如，英语水平一般的孩子，更适合使用短句、清晰的故事线和少量有表现力的词汇；英语基础较好的孩子，可以增加更自然的转折、细节和有层次的表达。但无论哪种情况，都不能为了显得高级而使用孩子自己无法理解和掌握的句式。
+
+我想先确认一个最重要的问题：**孩子在过去一两年里，有没有一件她自己真正经历过、做过或坚持过的事情，让她有所发现、改变，或者帮助过别人？**
+
+可以是学习上的一次突破、一次科学探索、帮助同学、承担家庭责任、环保行动，甚至是一件看似很小但让她印象深刻的事。
+
+你直接用中文讲一两件就行，不需要提前整理成作文。
+
+拿到这些素材后，我们再判断：
+
+1. 哪个故事最适合冲击比赛效果。
+2. 哪个故事适合做备用稿。
+3. 两篇稿件分别怎样在90秒内完成“故事—思考—行动—升华”。
+4. 英语应该写到什么难度，才能既有竞争力，又真正符合小学五年级孩子的表达能力。
+
+================================================================================
+MSG 13 | assistant | imgs=0 | type=text
+================================================================================
+## 二、第二张图片：比赛规则逐项审核
+
+这张图片决定了我们写稿时的长度、结构和训练方式。有几个细节非常关键。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="clock" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **1. 时间限制：90秒**
+
+      <badge color="warning">硬性要求</badge>
+
+      小学一至六年级个人项目限时90秒，开口计时。小学五年级明确属于这个组别。
+
+      英语演讲不宜按照中文演讲的语速来估算。为了留出停顿、重音、情绪表达和现场缓冲时间，建议先把英文正文控制在 **120–145个单词左右**，再以孩子真实的上台语速测试。这个范围是备稿建议，不是主办方规定的字数。
+
+      我建议正式稿的目标时长放在约80–85秒，避免现场紧张、停顿或忘词后超时。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="book-open" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **2. 必须脱稿完成**
+
+      不能把训练重点放在“记住每一个英文单词的排列顺序”，而要让孩子真正理解整篇稿子的故事逻辑。
+
+      推荐训练顺序：
+
+      1. 先理解故事，而不是先背英语。
+      2. 记住每一段的核心意思。
+      3. 用关键词复述，再过渡到完整英语表达。
+      4. 练习忘记某个句子后，仍然能用自己的话接着讲。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="video" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **3. 线上直播间展示，不提前录制**
+
+      这意味着不能只练习录音、视频或对镜背诵。孩子还需要适应真实的镜头、开场、停顿和临场表达。
+
+      建议至少进行多次完整模拟：站立演讲、模拟摄像头、计时、不中断完成。训练时不能因为说错一句就从头开始，否则容易形成依赖。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="headphones" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **4. 如果使用配音或视频，需要两台设备**
+
+      一台用于视频直播，一台用于配音作品播放。图片规定的是：如果选择影视配音，需要准备两台设备，一台作视频直播，一台作配音作品播放。
+
+      如果孩子参加的是普通个人英语演讲，通常没有必要为了形式而增加设备或制作视频。是否需要额外设备，应以实际参赛形式为准。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="#FFF0E7" radius="md" size="44px" align=center justify=center>
+      <icon name="calendar-days" color="#E9652B" size="xl"/>
+    </box>
+    <box flex="1" gap={1}>
+      **5. 比赛时间：暂定2026年11月中旬**
+
+      以今天2026年10月20日计算，准备周期大约还有三至四周。
+
+      这个时间足够打磨一篇成熟的主稿，并准备一篇主题不同的备用稿；但不适合让孩子同时死记五六篇完整英文稿，增加记忆负担。
+    </box>
+  </row>
+</box>
+
+### 还有几个容易忽略的规则
+
+- 中文与英文项目的题目、计时要求一致。
+- 双人项目各组统一限时3分钟；集体项目各组统一限时7分钟，均从表演开始计时。这些不适用于普通个人演讲的90秒限制。
+- 本轮活动要求脱稿完成。
+- 可以自备相关道具，但道具应当服务于内容，而不是喧宾夺主。
+- 图片还提到更多信息以公众号后续动态为准，因此最终应再次核实是否存在补充细则。
+
+这里有一个需要保留的判断：图片没有完整展示评分表、超时扣分细则、是否允许背景音乐、个人项目是否允许展示道具等信息。因此，这些不能直接当成已确认规则。
+
+---
+
+## 三、综合两张图片：什么样的英文稿最有竞争力？
+
+我建议把演讲设计成一个完整的故事，而不是一篇主题作文。
+
+<box border radius="lg" padding={3} gap={2}>
+  <box align=center background="#FFF0E7" radius="md" padding={3}>
+    <title size="md" color="#C95220">一个真实的小故事</title>
+    <text textAlign="center" color="#71391F" size="sm">我遇到了什么问题？为什么我在意？</text>
+  </box>
+  <box align=center>
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </box>
+  <box align=center background="surface-secondary" radius="md" padding={3}>
+    <title size="md">一次求知与思考</title>
+    <text textAlign="center" size="sm">我发现了什么？我怎样理解它？</text>
+  </box>
+  <box align=center>
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </box>
+  <box align=center background="surface-secondary" radius="md" padding={3}>
+    <title size="md">一个实际行动</title>
+    <text textAlign="center" size="sm">我具体做了什么？事情有什么变化？</text>
+  </box>
+  <box align=center>
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </box>
+  <box align=center background="#FFF0E7" radius="md" padding={3}>
+    <title size="md" color="#C95220">一个有力量的结尾</title>
+    <text textAlign="center" color="#71391F" size="sm">从我的小行动，自然走向少年担当</text>
+  </box>
+</box>
+
+这四步能够同时覆盖主题中的“致知”和“知行”，又满足“小切口见大时代”的要求。
+
+例如，假设孩子真的经历过一次科学实验：
+
+- 开始：实验没有得到预想的结果。
+- 思考：孩子没有直接放弃，而是重新观察、查找原因。
+- 行动：重新尝试，并得出自己的结论。
+- 升华：真正的知识不仅是记住答案，也是敢于提问、验证和行动。
+
+这个故事不需要堆砌很多高级词汇。只要过程真实，表达清楚，细节具体，就能够比空泛地谈论科技强国、民族复兴更有个人特色。
+
+反过来，如果孩子没有类似的经历，就不应该为了扣题而编造科学实验。我们完全可以选择家庭生活、学习经历、帮助他人等其他真实素材。
+
+
+
+================================================================================
+MSG 15 | assistant | imgs=0 | type=text
+================================================================================
+## 四、到底需要准备几篇文章？
+
+我的建议是：**准备2篇完整稿件，重点打磨1篇，另准备1套临场补救表达。**
+
+不是准备五六篇，然后全部背下来。
+
+<box gap={3}>
+  <row align=start gap={3}>
+    <box background="surface-secondary" radius="lg" padding={3} align=center justify=center minWidth="76px">
+      <title size="2xl">01</title>
+      <text color="secondary" size="xs">主稿</text>
+    </box>
+    <box flex="1" gap={1}>
+      **第一篇：冲击力最强的主稿**
+
+      <badge color="success">训练优先级最高</badge>
+
+      选择最真实、最有细节、最符合“致知于言，知行以声”的故事。
+
+      目标：主题契合、故事完整、英语自然、情绪有变化、结尾有力量。
+
+      训练投入建议占总时间的70%–80%。孩子应该能够理解每一句话，而不只是记住发音。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface-secondary" radius="lg" padding={3} align=center justify=center minWidth="76px">
+      <title size="2xl">02</title>
+      <text color="secondary" size="xs">备稿</text>
+    </box>
+    <box flex="1" gap={1}>
+      **第二篇：不同角度的备用稿**
+
+      不应只是把第一篇换几个词，而应该更换核心故事或切入角度。
+
+      例如，主稿写求知探索，备稿写实际行动与责任担当。这样即使第一篇素材不够真实、讲起来不自然，或后续规则发生变化，也有另一种选择。
+
+      备用稿可以先打磨到可用水平，再根据主稿的训练效果决定是否需要完整背熟。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface-secondary" radius="lg" padding={3} align=center justify=center minWidth="76px">
+      <title size="2xl">03</title>
+      <text color="secondary" size="xs">应变</text>
+    </box>
+    <box flex="1" gap={1}>
+      **一套临场补救表达，不算第三篇完整文章**
+
+      准备几个孩子真正会用的英语表达，用于忘词时恢复思路、自然过渡。
+
+      例如：
+
+      - “That experience taught me something important.”（那次经历让我明白了一个重要道理。）
+      - “So I decided to take action.”（所以我决定付诸行动。）
+      - “And that is what I learned.”（这就是我学到的东西。）
+
+      这些只是功能性表达，最终应当根据主稿内容选择，不需要生硬地全部塞进演讲。
+    </box>
+  </row>
+</box>
+
+**为什么不是三篇完整稿？** 因为90秒演讲的核心不是展示孩子背过多少篇文章，而是让一篇稿件真正成为孩子自己的表达。多篇背诵可能导致故事混淆、开头串稿，反而降低稳定性。
+
+如果后续确认比赛还包括双人或集体项目，那属于不同的参赛任务，需要另外设计，不能直接把个人90秒稿件扩展一下就算完成。
+
+## 五、三至四周应该怎么准备？
+
+我建议按以下节奏推进，而不是先写稿、最后几天突击背诵。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第1周</title>
+      <text color="secondary" size="xs">选材定稿</text>
+    </box>
+    <box flex="1" gap={1}>
+      **确认孩子的真实故事，完成主稿和备稿初稿。**
+
+      测试孩子是否能理解、讲述并认同内容。先解决“讲什么”，再解决“怎么讲”。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第2周</title>
+      <text color="secondary" size="xs">英语表达</text>
+    </box>
+    <box flex="1" gap={1}>
+      **解决发音、节奏和理解。**
+
+      重点处理长句、容易读错的单词、重音和停顿。让孩子能够不看稿复述每一段的意思。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第3周</title>
+      <text color="secondary" size="xs">表现训练</text>
+    </box>
+    <box flex="1" gap={1}>
+      **进行完整计时和镜头模拟。**
+
+      练习眼神、表情、肢体动作、情绪递进，以及说错后继续表达的能力。避免把演讲练成机械朗读。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <box background="surface" radius="md" padding={2} minWidth="82px" align=center>
+      <title size="md">第4周</title>
+      <text color="secondary" size="xs">稳定输出</text>
+    </box>
+    <box flex="1" gap={1}>
+      **模拟正式比赛，减少临场不确定性。**
+
+      检查最终时长、设备、网络、站位、开场和结尾。最后几天不再频繁更改核心内容。
+    </box>
+  </row>
+</box>
+
+如果最终比赛日期提前，训练周期可以压缩，但主稿确定后仍应尽量避免反复重写。
+
+---
+
+## 六、现在最关键的不是写作，而是确定孩子的素材和英语能力
+
+同样一个主题，写成什么样的稿件，取决于孩子真实的经历和现有表达水平。
+
+例如，英语水平一般的孩子，更适合使用短句、清晰的故事线和少量有表现力的词汇；英语基础较好的孩子，可以增加更自然的转折、细节和有层次的表达。但无论哪种情况，都不能为了显得高级而使用孩子自己无法理解和掌握的句式。
+
+我想先确认一个最重要的问题：**孩子在过去一两年里，有没有一件她自己真正经历过、做过或坚持过的事情，让她有所发现、改变，或者帮助过别人？**
+
+可以是学习上的一次突破、一次科学探索、帮助同学、承担家庭责任、环保行动，甚至是一件看似很小但让她印象深刻的事。
+
+你直接用中文讲一两件就行，不需要提前整理成作文。
+
+拿到这些素材后，我们再判断：
+
+1. 哪个故事最适合冲击比赛效果。
+2. 哪个故事适合做备用稿。
+3. 两篇稿件分别怎样在90秒内完成“故事—思考—行动—升华”。
+4. 英语应该写到什么难度，才能既有竞争力，又真正符合小学五年级孩子的表达能力。
+
+================================================================================
+MSG 16 | user | imgs=0 | type=text
+================================================================================
+我问了她说没有，但是我，我的老家是江苏连云港赣榆区的，在海边，比如琴岛天籁，在海一方，或者根据本地特色，结合孩子学习，日常，常见的场景，结合需求创作几篇如何？
+
+================================================================================
+MSG 23 | assistant | imgs=0 | type=text
+================================================================================
+我认为这个方向比单纯让孩子回忆经历更有创作空间，而且我比较赞成。
+
+**可以把“赣榆的海”作为整套演讲稿的地域文化背景，把孩子的日常生活作为故事主体，再把主题落到求知、探索、行动和少年担当上。**
+
+这样有三个优势：
+
+1. **地域辨识度**：其他孩子可能都在讲帮助同学、努力学习、保护环境，但以赣榆海边为背景，会有更鲜明的画面感。
+2. **年龄适配度**：小学五年级的孩子不一定有很宏大的经历，但一定能够理解海浪、沙滩、贝壳、渔船、海鲜市场、海洋垃圾、天气变化这些生活场景。
+3. **主题延展性**：海洋本身就能自然连接科学探索、环境保护、劳动、家乡发展和新时代少年责任。
+
+不过，我想特别强调一个创作原则：
+
+**可以创作故事，但不能把虚构经历包装成孩子真实发生过的事情。**
+
+我们可以采用三种写法：
+- 真实经历型：孩子确实去过、见过、做过。
+- 场景观察型：以家乡常见场景为背景，通过孩子的观察和思考展开。
+- 情境创作型：明确作为想象或假设故事，不冒充真实经历。
+
+这样既能有文学性，也不会让孩子在比赛中讲出自己无法解释的经历。
+
+
+
+================================================================================
+MSG 24 | assistant | imgs=0 | type=text
+================================================================================
+我认为这个方向比单纯让孩子回忆经历更有创作空间，而且我比较赞成。
+
+**可以把“赣榆的海”作为整套演讲稿的地域文化背景，把孩子的日常生活作为故事主体，再把主题落到求知、探索、行动和少年担当上。**
+
+这样有三个优势：
+
+1. **地域辨识度**：其他孩子可能都在讲帮助同学、努力学习、保护环境，但以赣榆海边为背景，会有更鲜明的画面感。
+2. **年龄适配度**：小学五年级的孩子不一定有很宏大的经历，但一定能够理解海浪、沙滩、贝壳、渔船、海鲜市场、海洋垃圾、天气变化这些生活场景。
+3. **主题延展性**：海洋本身就能自然连接科学探索、环境保护、劳动、家乡发展和新时代少年责任。
+
+不过，我想特别强调一个创作原则：
+
+**可以创作故事，但不能把虚构经历包装成孩子真实发生过的事情。**
+
+我们可以采用三种写法：
+- 真实经历型：孩子确实去过、见过、做过。
+- 场景观察型：以家乡常见场景为背景，通过孩子的观察和思考展开。
+- 情境创作型：明确作为想象或假设故事，不冒充真实经历。
+
+这样既能有文学性，也不会让孩子在比赛中讲出自己无法解释的经历。
+
+## 七、我建议开发的四个演讲故事方向
+
+我查了一下连云港、赣榆的海洋地域资料。这里其实有不少适合儿童演讲的真实文化和自然素材：
+
+- 赣榆海岸、海州湾及其滩涂环境。
+- 秦山岛的潮汐与海上通道。
+- 海边常见的贝壳、潮间带小生物和海洋生态。
+- 连云港沿海湿地的候鸟资源。临洪河口等区域具有重要的水鸟栖息价值。<Cite refs={["turn961481search12","turn961481search16"]}/>
+- 琴岛天籁、在海一方等海滨场景，可以作为孩子观察海洋、感受家乡的背景。<Cite refs={["turn961481search1","turn961481search4","turn961481search7"]}/>
+
+这些素材有一个很好的特点：**它们既能讲科学，也能讲生活，还能讲责任。**
+
+下面我先提出四篇候选稿的创作方向。它们不是四篇换皮作文，而是四种不同的故事结构。
+
+### 方向一：海浪告诉我的科学课
+
+<badge color="success">我最推荐作为主稿候选</badge>
+
+<AsyncImageGroup query={["Ganyu Jiangsu Qindao Tianlai seaside beach waves","Jiangsu Yellow Sea tidal beach seashells close up","child observing sea waves beach sunset silhouette"]} aspectRatio="5:4" layout="bento"/>
+
+**英文题目：The Ocean Is My Teacher（大海是我的老师）**
+
+故事设想：
+
+一个孩子来到赣榆海边，看到海浪一次次涌向沙滩，又退回大海。
+
+她产生疑问：
+
+- 为什么海浪总是不断地来？
+- 为什么有时候海水涨上来，有时候又退下去？
+- 为什么沙滩上的贝壳会出现在不同的位置？
+
+她开始观察，向家人请教，也通过学习了解潮汐、海浪等自然现象。
+
+最后明白：
+
+学习不只是坐在教室里读书。大自然也是一本书，只要保持好奇心，就能发现知识。
+
+**主题落点：**
+
+求知、科学思维、观察能力、探索精神。
+
+**为什么值得写：**
+
+它非常符合第一张图片的“致知”要求，而且画面感强。孩子不需要扮演什么伟大人物，只需要讲一个自己能够理解的小问题。
+
+### 方向二：一片小小的塑料袋
+
+<badge color="success">最容易连接知行担当</badge>
+
+<AsyncImageGroup query={["plastic waste on beach shoreline environmental protection","clean sandy beach Yellow Sea Jiangsu","young child picking up litter beach with gloves"]} aspectRatio="5:4"/>
+
+**英文题目：A Small Act, A Big Change（一件小事，一个大改变）**
+
+故事设想：
+
+孩子在海边散步，发现沙滩上有一片塑料袋。
+
+她开始思考：
+
+- 塑料袋为什么会出现在海边？
+- 如果它被海水带走，会发生什么？
+- 海洋动物会不会受到影响？
+
+然后她产生一个行动：不乱扔垃圾、在安全和适当的条件下捡拾垃圾、提醒家人保护海滩。
+
+最后升华：
+
+保护海洋不一定要做惊天动地的大事，每一个人的小行动都很重要。
+
+**主题落点：**
+
+从认识问题到采取行动，从个人责任到社会责任。
+
+这篇非常符合第二条“知行相辅”。
+
+注意：如果孩子没有捡过垃圾，就不能写成已经发生过的事情，可以写成一个假设场景，或者先安排一次真实的海滩观察与清洁活动，再让她讲自己的实际感受。
+
+### 方向三：候鸟为什么飞越大海？
+
+<badge color="info">科学探索型，辨识度高</badge>
+
+<AsyncImageGroup query={["migratory birds flying over Yellow Sea coastal wetlands China","Yellow Sea tidal flat shorebirds flock aerial","red knot shorebirds mudflat feeding"]} aspectRatio="5:4"/>
+
+**英文题目：A Journey Across the Sea（跨越大海的旅程）**
+
+故事设想：
+
+孩子在海边看到一群飞鸟，产生好奇：
+
+- 为什么这些鸟要飞这么远？
+- 它们为什么会在海边停留？
+- 它们吃什么？如何找到回家的路？
+
+由此引出迁徙、湿地、食物链和生态平衡。
+
+最后让孩子明白：
+
+海洋不仅属于人类，也属于无数生命。保护自然，就是保护我们共同的家园。
+
+连云港沿海湿地确实具有重要的迁徙水鸟生态价值，并不是为了演讲而生造的背景。<Cite refs={["turn961481search12","turn961481search16"]}/>
+
+**主题落点：**
+
+科学探索、生态意识、家乡认同、人与自然和谐共生。
+
+这篇稿件有一个优势：相对少见，不容易与其他孩子的常规励志演讲撞题。
+
+### 方向四：从家乡的一片海，到我的中国梦
+
+<badge color="info">格局升华型</badge>
+
+<AsyncImageGroup query={["Lianyungang port cargo ships aerial view","Jiangsu Ganyu fishing boats harbor","Yellow Sea sunrise coastal horizon China"]} aspectRatio="5:4"/>
+
+**英文题目：My Sea, My Dream（我的海，我的梦想）**
+
+故事设想：
+
+从赣榆的海边出发，孩子看到渔船、港口、海洋和家乡的发展。
+
+她开始思考：
+
+- 海洋给家乡带来了什么？
+- 人们怎样利用科学技术认识和开发海洋？
+- 将来我能为家乡、为祖国做些什么？
+
+最后将个人成长与科技、海洋强国、少年责任连接起来。
+
+**主题落点：**
+
+家乡情怀、科学梦想、国家发展、少年担当。
+
+这篇的上限比较高，但也最容易写成空洞的口号作文。因此我会严格控制宏大叙事的比例，让孩子始终是故事的主角。
+
+---
+
+## 八、四篇稿件的竞争力比较
+
+| 方向 | 主题契合度 | 故事性 | 英语难度 | 我的定位 |
+|---|---|---|---|---|
+| 海浪告诉我的科学课 | 很高 | 很高 | 中等 | 主稿首选 |
+| 一片小小的塑料袋 | 很高 | 高 | 较低 | 备用首选 |
+| 候鸟为什么飞越大海 | 很高 | 很高 | 中高 | 差异化备选 |
+| 从家乡的一片海，到我的中国梦 | 高 | 中等 | 中等 | 升华型备选 |
+
+我的初步排序是：
+
+1. **第一篇：海浪告诉我的科学课。** 最符合主题中的求知、探索。
+2. **第二篇：一片小小的塑料袋。** 最符合知识转化为行动。
+3. 候鸟篇作为具有科学特色的第三候选。
+4. 中国梦篇暂不作为优先选择，避免写成口号堆砌。
+
+这里还有一个重要判断：我不建议四篇都以“我来到海边，看见……”开头。这样会造成故事模式雷同。正式创作时，应该让四篇在开场方式、叙事视角、情绪变化和结尾表达上都有区别。
+
+## 九、我还想进一步提高这套稿件的质量
+
+我不希望最后写出来的是一篇看似漂亮、实际上孩子自己都不理解的英语作文。
+
+我建议我们采取一个稍微不同的创作方法：
+
+**第一步：先建立故事素材库。**
+
+把赣榆、连云港的海洋特色，与小学五年级孩子的认知结合起来。例如：
+
+- 潮汐与自然规律：科学探索。
+- 贝壳与海洋生物：观察与发现。
+- 塑料垃圾与海洋保护：知行合一。
+- 候鸟与湿地：生态责任。
+- 渔船与港口：劳动、科技与家乡发展。
+- 海边日常与家庭生活：成长、感恩与责任。
+
+**第二步：从素材库里选择两个不同的故事。**
+
+每个故事写成一篇约120–145词的英文演讲稿，配套：
+- 英文原稿。
+- 中文逐段释义。
+- 重点单词和句型解释。
+- 发音、重音、停顿和情绪标注。
+- 脱稿记忆的关键词提纲。
+- 90秒计时训练版本。
+
+**第三步：让孩子真正成为演讲者。**
+
+可以带她去琴岛天籁或在海一方走一走，不是为了拍几张照片，而是让她观察海浪、潮水、贝壳、海鸟，提出自己的问题。
+
+甚至可以安排一次简单的海滩观察活动，让演讲有真实的体验支撑。
+
+---
+
+## 十、现在我想确认一个信息
+
+这决定我们最终写出来的故事，是偏真实生活，还是偏科学探索。
+
+{@body const [visited,setVisited] = DIL.useState("both")}
+{@body const [english,setEnglish] = DIL.useState("middle")}
+{@body const [style,setStyle] = DIL.useState("story")}
+{@body const [notes,setNotes] = DIL.useState("")}
+<box border radius="lg" padding={3} gap={3}>
+  **1. 孩子对赣榆、连云港海边的熟悉程度？**
+  <radio-group direction="col" value={visited} onChange={setVisited}>
+    <radio value="both">琴岛天籁、在海一方都去过</radio>
+    <radio value="ganyu">主要熟悉赣榆的海边</radio>
+    <radio value="lyg">主要熟悉连云港市区海边</radio>
+    <radio value="rare">去过，但不太熟悉，缺少深刻印象</radio>
+  </radio-group>
+  <divider color="subtle"/>
+  **2. 孩子目前英语口语水平？**
+  <radio-group direction="col" value={english} onChange={setEnglish}>
+    <radio value="basic">基础一般，简单句表达为主</radio>
+    <radio value="middle">中等水平，能进行日常交流</radio>
+    <radio value="good">比较好，可以讲较长的英语故事</radio>
+  </radio-group>
+  <divider color="subtle"/>
+  **3. 你更希望最终演讲呈现什么风格？**
+  <radio-group direction="col" value={style} onChange={setStyle}>
+    <radio value="story">故事感染型：自然、生动、有情感</radio>
+    <radio value="science">科学探索型：有知识、有思考、有深度</radio>
+    <radio value="inspiring">励志担当型：有气势、有格局、有感染力</radio>
+    <radio value="mixed">综合型：故事开场、科学思考、行动升华</radio>
+  </radio-group>
+  <divider color="subtle"/>
+  **4. 还有没有特别值得利用的生活素材？（选填）**
+  <textarea value={notes} onChange={setNotes} placeholder="例如：平时喜欢什么、有没有养宠物、喜欢科学还是自然、是否经常去海边等" rows={3}/>
+  <button block onClick={()=>GenUI.issueNewTurn("关于英语演讲稿创作，我补充的信息：\n海边熟悉程度："+visited+"\n英语水平："+english+"\n演讲风格："+style+"\n其他素材："+(notes||"暂未补充")+"\n请据此继续设计主稿和备用稿。")}>提交，继续设计演讲方案</button>
+</box>
+
+我的目标不是让孩子背出一篇成人替她写的优秀作文，而是让她站在镜头前，能够用自己理解的英语，把一个有思想、有画面、有温度的故事讲出来。
+
+这才是这次比赛最值得争取的效果。
+
+================================================================================
+MSG 28 | assistant | imgs=0 | type=text
+================================================================================
+## 七、我建议开发的四个演讲故事方向
+
+我查了一下连云港、赣榆的海洋地域资料。这里其实有不少适合儿童演讲的真实文化和自然素材：
+
+- 赣榆海岸、海州湾及其滩涂环境。
+- 秦山岛的潮汐与海上通道。
+- 海边常见的贝壳、潮间带小生物和海洋生态。
+- 连云港沿海湿地的候鸟资源。临洪河口等区域具有重要的水鸟栖息价值。<Cite refs={["turn961481search12","turn961481search16"]}/>
+- 琴岛天籁、在海一方等海滨场景，可以作为孩子观察海洋、感受家乡的背景。<Cite refs={["turn961481search1","turn961481search4","turn961481search7"]}/>
+
+这些素材有一个很好的特点：**它们既能讲科学，也能讲生活，还能讲责任。**
+
+下面我先提出四篇候选稿的创作方向。它们不是四篇换皮作文，而是四种不同的故事结构。
+
+### 方向一：海浪告诉我的科学课
+
+<badge color="success">我最推荐作为主稿候选</badge>
+
+<AsyncImageGroup query={["Ganyu Jiangsu Qindao Tianlai seaside beach waves","Jiangsu Yellow Sea tidal beach seashells close up","child observing sea waves beach sunset silhouette"]} aspectRatio="5:4" layout="bento"/>
+
+**英文题目：The Ocean Is My Teacher（大海是我的老师）**
+
+故事设想：
+
+一个孩子来到赣榆海边，看到海浪一次次涌向沙滩，又退回大海。
+
+她产生疑问：
+
+- 为什么海浪总是不断地来？
+- 为什么有时候海水涨上来，有时候又退下去？
+- 为什么沙滩上的贝壳会出现在不同的位置？
+
+她开始观察，向家人请教，也通过学习了解潮汐、海浪等自然现象。
+
+最后明白：
+
+学习不只是坐在教室里读书。大自然也是一本书，只要保持好奇心，就能发现知识。
+
+**主题落点：**
+
+求知、科学思维、观察能力、探索精神。
+
+**为什么值得写：**
+
+它非常符合第一张图片的“致知”要求，而且画面感强。孩子不需要扮演什么伟大人物，只需要讲一个自己能够理解的小问题。
+
+### 方向二：一片小小的塑料袋
+
+<badge color="success">最容易连接知行担当</badge>
+
+<AsyncImageGroup query={["plastic waste on beach shoreline environmental protection","clean sandy beach Yellow Sea Jiangsu","young child picking up litter beach with gloves"]} aspectRatio="5:4"/>
+
+**英文题目：A Small Act, A Big Change（一件小事，一个大改变）**
+
+故事设想：
+
+孩子在海边散步，发现沙滩上有一片塑料袋。
+
+她开始思考：
+
+- 塑料袋为什么会出现在海边？
+- 如果它被海水带走，会发生什么？
+- 海洋动物会不会受到影响？
+
+然后她产生一个行动：不乱扔垃圾、在安全和适当的条件下捡拾垃圾、提醒家人保护海滩。
+
+最后升华：
+
+保护海洋不一定要做惊天动地的大事，每一个人的小行动都很重要。
+
+**主题落点：**
+
+从认识问题到采取行动，从个人责任到社会责任。
+
+这篇非常符合第二条“知行相辅”。
+
+注意：如果孩子没有捡过垃圾，就不能写成已经发生过的事情，可以写成一个假设场景，或者先安排一次真实的海滩观察与清洁活动，再让她讲自己的实际感受。
+
+### 方向三：候鸟为什么飞越大海？
+
+<badge color="info">科学探索型，辨识度高</badge>
+
+<AsyncImageGroup query={["migratory birds flying over Yellow Sea coastal wetlands China","Yellow Sea tidal flat shorebirds flock aerial","red knot shorebirds mudflat feeding"]} aspectRatio="5:4"/>
+
+**英文题目：A Journey Across the Sea（跨越大海的旅程）**
+
+故事设想：
+
+孩子在海边看到一群飞鸟，产生好奇：
+
+- 为什么这些鸟要飞这么远？
+- 它们为什么会在海边停留？
+- 它们吃什么？如何找到回家的路？
+
+由此引出迁徙、湿地、食物链和生态平衡。
+
+最后让孩子明白：
+
+海洋不仅属于人类，也属于无数生命。保护自然，就是保护我们共同的家园。
+
+连云港沿海湿地确实具有重要的迁徙水鸟生态价值，并不是为了演讲而生造的背景。<Cite refs={["turn961481search12","turn961481search16"]}/>
+
+**主题落点：**
+
+科学探索、生态意识、家乡认同、人与自然和谐共生。
+
+这篇稿件有一个优势：相对少见，不容易与其他孩子的常规励志演讲撞题。
+
+### 方向四：从家乡的一片海，到我的中国梦
+
+<badge color="info">格局升华型</badge>
+
+<AsyncImageGroup query={["Lianyungang port cargo ships aerial view","Jiangsu Ganyu fishing boats harbor","Yellow Sea sunrise coastal horizon China"]} aspectRatio="5:4"/>
+
+**英文题目：My Sea, My Dream（我的海，我的梦想）**
+
+故事设想：
+
+从赣榆的海边出发，孩子看到渔船、港口、海洋和家乡的发展。
+
+她开始思考：
+
+- 海洋给家乡带来了什么？
+- 人们怎样利用科学技术认识和开发海洋？
+- 将来我能为家乡、为祖国做些什么？
+
+最后将个人成长与科技、海洋强国、少年责任连接起来。
+
+**主题落点：**
+
+家乡情怀、科学梦想、国家发展、少年担当。
+
+这篇的上限比较高，但也最容易写成空洞的口号作文。因此我会严格控制宏大叙事的比例，让孩子始终是故事的主角。
+
+---
+
+## 八、四篇稿件的竞争力比较
+
+| 方向 | 主题契合度 | 故事性 | 英语难度 | 我的定位 |
+|---|---|---|---|---|
+| 海浪告诉我的科学课 | 很高 | 很高 | 中等 | 主稿首选 |
+| 一片小小的塑料袋 | 很高 | 高 | 较低 | 备用首选 |
+| 候鸟为什么飞越大海 | 很高 | 很高 | 中高 | 差异化备选 |
+| 从家乡的一片海，到我的中国梦 | 高 | 中等 | 中等 | 升华型备选 |
+
+我的初步排序是：
+
+1. **第一篇：海浪告诉我的科学课。** 最符合主题中的求知、探索。
+2. **第二篇：一片小小的塑料袋。** 最符合知识转化为行动。
+3. 候鸟篇作为具有科学特色的第三候选。
+4. 中国梦篇暂不作为优先选择，避免写成口号堆砌。
+
+这里还有一个重要判断：我不建议四篇都以“我来到海边，看见……”开头。这样会造成故事模式雷同。正式创作时，应该让四篇在开场方式、叙事视角、情绪变化和结尾表达上都有区别。
+
+
+
+================================================================================
+MSG 32 | assistant | imgs=0 | type=text
+================================================================================
+## 九、我还想进一步提高这套稿件的质量
+
+我不希望最后写出来的是一篇看似漂亮、实际上孩子自己都不理解的英语作文。
+
+我建议我们采取一个稍微不同的创作方法：
+
+**第一步：先建立故事素材库。**
+
+把赣榆、连云港的海洋特色，与小学五年级孩子的认知结合起来。例如：
+
+- 潮汐与自然规律：科学探索。
+- 贝壳与海洋生物：观察与发现。
+- 塑料垃圾与海洋保护：知行合一。
+- 候鸟与湿地：生态责任。
+- 渔船与港口：劳动、科技与家乡发展。
+- 海边日常与家庭生活：成长、感恩与责任。
+
+**第二步：从素材库里选择两个不同的故事。**
+
+每个故事写成一篇约120–145词的英文演讲稿，配套：
+- 英文原稿。
+- 中文逐段释义。
+- 重点单词和句型解释。
+- 发音、重音、停顿和情绪标注。
+- 脱稿记忆的关键词提纲。
+- 90秒计时训练版本。
+
+**第三步：让孩子真正成为演讲者。**
+
+可以带她去琴岛天籁或在海一方走一走，不是为了拍几张照片，而是让她观察海浪、潮水、贝壳、海鸟，提出自己的问题。
+
+甚至可以安排一次简单的海滩观察活动，让演讲有真实的体验支撑。
+
+---
+
+## 十、现在我想确认一个信息
+
+这决定我们最终写出来的故事，是偏真实生活，还是偏科学探索。
+
+{@body const [visited,setVisited] = DIL.useState("both")}
+{@body const [english,setEnglish] = DIL.useState("middle")}
+{@body const [style,setStyle] = DIL.useState("story")}
+{@body const [notes,setNotes] = DIL.useState("")}
+<box border radius="lg" padding={3} gap={3}>
+  **1. 孩子对赣榆、连云港海边的熟悉程度？**
+  <radio-group direction="col" value={visited} onChange={setVisited}>
+    <radio value="both">琴岛天籁、在海一方都去过</radio>
+    <radio value="ganyu">主要熟悉赣榆的海边</radio>
+    <radio value="lyg">主要熟悉连云港市区海边</radio>
+    <radio value="rare">去过，但不太熟悉，缺少深刻印象</radio>
+  </radio-group>
+  <divider color="subtle"/>
+  **2. 孩子目前英语口语水平？**
+  <radio-group direction="col" value={english} onChange={setEnglish}>
+    <radio value="basic">基础一般，简单句表达为主</radio>
+    <radio value="middle">中等水平，能进行日常交流</radio>
+    <radio value="good">比较好，可以讲较长的英语故事</radio>
+  </radio-group>
+  <divider color="subtle"/>
+  **3. 你更希望最终演讲呈现什么风格？**
+  <radio-group direction="col" value={style} onChange={setStyle}>
+    <radio value="story">故事感染型：自然、生动、有情感</radio>
+    <radio value="science">科学探索型：有知识、有思考、有深度</radio>
+    <radio value="inspiring">励志担当型：有气势、有格局、有感染力</radio>
+    <radio value="mixed">综合型：故事开场、科学思考、行动升华</radio>
+  </radio-group>
+  <divider color="subtle"/>
+  **4. 还有没有特别值得利用的生活素材？（选填）**
+  <textarea value={notes} onChange={setNotes} placeholder="例如：平时喜欢什么、有没有养宠物、喜欢科学还是自然、是否经常去海边等" rows={3}/>
+  <button block onClick={()=>GenUI.issueNewTurn("关于英语演讲稿创作，我补充的信息：\n海边熟悉程度："+visited+"\n英语水平："+english+"\n演讲风格："+style+"\n其他素材："+(notes||"暂未补充")+"\n请据此继续设计主稿和备用稿。")}>提交，继续设计演讲方案</button>
+</box>
+
+我的目标不是让孩子背出一篇成人替她写的优秀作文，而是让她站在镜头前，能够用自己理解的英语，把一个有思想、有画面、有温度的故事讲出来。
+
+这才是这次比赛最值得争取的效果。
+
+================================================================================
+MSG 33 | user | imgs=0 | type=text
+================================================================================
+小孩的现在英语水准，新概念英语第二册学到51课，可以熟练朗读课文，语法也一起学了。
+
+================================================================================
+MSG 36 | assistant | imgs=0 | type=text
+================================================================================
+这个信息很重要。按照你描述的水平，我认为孩子已经具备写一篇有一定语言质量的英语演讲稿的基础，不必局限于小学五年级常见的简单句作文。
+
+**新概念英语第二册学到第51课，能够熟练朗读课文，并同步学习语法**，说明她有一定的英语输入积累和句型基础。
+
+但要区分三个能力：
+
+1. **阅读能力**：能够熟练朗读，不代表所有单词和句子都能脱稿运用。
+2. **语法能力**：学过语法，不代表能够在演讲中自然使用。
+3. **口语输出能力**：能否不看稿，用英语独立讲述一个完整故事，这是我们需要进一步验证的。
+
+## 一、我建议把演讲稿定位提高一个档次
+
+不建议写成：
+
+> I love the sea. The sea is beautiful. I want to protect the sea. We should work together.
+
+这种句子虽然简单，但缺少故事、思考和语言层次。
+
+我建议采用：
+
+- 以一般过去时讲述故事。
+- 以一般现在时表达认知。
+- 适当使用现在完成时、宾语从句、原因状语从句。
+- 使用自然的转折和递进。
+- 结尾使用有力量但不生硬的表达。
+
+例如：
+
+**普通表达：**
+
+I saw some rubbish on the beach. I picked it up. I want to protect the sea.
+
+**升级表达：**
+
+One day, while walking along the beach, I noticed some plastic rubbish in the sand. I suddenly wondered, "Where will it go when the waves come?"
+
+That little question made me realize that protecting the ocean is not just something we talk about. It is something we should do.
+
+这就有了场景、疑问、思考和主题升华。
+
+## 二、最终稿件的语言标准
+
+| 维度 | 建议 |
+|---|---|
+| 单词数量 | 120–145词左右 |
+| 句型 | 简单句为主，适当穿插复合句 |
+| 词汇 | 小学高年级至初中基础词汇，少量亮点词 |
+| 时态 | 一般过去时、一般现在时为主 |
+| 演讲时间 | 80–85秒为目标 |
+| 风格 | 自然、有故事、有思考、有情感 |
+
+不要刻意使用大量生僻词。真正优秀的少儿英语演讲，是孩子能把不复杂的语言讲出感染力。
+
+## 三、我现在倾向于这样安排四篇候选稿
+
+<box gap={2}>
+  <row align=center gap={3}>
+    <AsyncImage query="Yellow Sea beach waves seashells Jiangsu China" aspectRatio="1:1" maxWidth="88px"/>
+    <box flex="1" gap={1}>
+      **A Question from the Sea**
+
+      大海带来的一个问题。
+
+      科学探索型，主稿候选。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=center gap={3}>
+    <AsyncImage query="clean beach plastic litter environmental protection" aspectRatio="1:1" maxWidth="88px"/>
+    <box flex="1" gap={1}>
+      **A Small Act, A Big Change**
+
+      一件小事，一个大改变。
+
+      环境保护型，知行担当。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=center gap={3}>
+    <AsyncImage query="migratory birds Yellow Sea wetlands China" aspectRatio="1:1" maxWidth="88px"/>
+    <box flex="1" gap={1}>
+      **The Secret of the Birds**
+
+      候鸟的秘密。
+
+      科普探索型，差异化表达。
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=center gap={3}>
+    <AsyncImage query="Lianyungang Jiangsu seaside sunrise fishing boats" aspectRatio="1:1" maxWidth="88px"/>
+    <box flex="1" gap={1}>
+      **My Hometown, My Dream**
+
+      我的家乡，我的梦想。
+
+      家乡文化型，格局升华。
+    </box>
+  </row>
+</box>
+
+四篇都可以创作，但最后只需要确定一篇主稿、一篇备用稿。
+
+## 四、我还需要确认一个关键能力
+
+她熟练朗读新概念第二册课文，那么：
+
+**如果不看课本，让她用英语讲述今天在学校发生的一件事情，她能做到什么程度？**
+
+- A：只能说三五个简单句。
+- B：可以连续说十几句，但需要思考和组织。
+- C：可以比较流畅地讲述一件事情，有开头、过程和结尾。
+
+这个区别非常重要。
+
+因为我希望最终写出来的稿子，语言水平比她目前的日常表达略高一些，起到提升作用，但不能高到必须依靠机械背诵。
+
+我倾向于把这次演讲做成一次真正的英语表达训练，而不只是准备一篇比赛作文。
+
+================================================================================
+MSG 37 | user | imgs=0 | type=text
+================================================================================
+B
+
+================================================================================
+MSG 40 | assistant | imgs=0 | type=text
+================================================================================
+那么孩子的英语基础基本可以支撑我们做一套有质量的演讲稿了。
+
+我对她的定位是：**具备初中基础英语输入能力，具备一定的连续表达能力，但独立组织英语故事还需要训练。**
+
+这意味着我们不应该写普通的小学生英语作文，而应该写一篇有文学画面、有科学思考、有情感递进的少儿英语演讲。
+
+### 一、我会这样控制英语难度
+
+| 项目 | 创作标准 |
+|---|---|
+| 单词数量 | 125–145词 |
+| 句型 | 简单句、并列句、复合句结合 |
+| 时态 | 一般过去时、一般现在时为主 |
+| 亮点句型 | 定语从句、宾语从句、状语从句适当使用 |
+| 词汇 | 常用词为主，适当加入有表现力的词汇 |
+| 表达 | 像一个有思考能力的中国小学生，而不是小大人 |
+
+### 二、四篇稿件我会做出明显差异
+
+我不希望四篇都是海边看风景，然后呼吁保护环境。
+
+我希望形成四种不同的表达体验：
+
+1. **A Question from the Sea**：从一个关于海浪的问题出发，讲好奇心和科学探索。
+2. **A Small Act, A Big Change**：从一片塑料垃圾出发，讲知识如何变成行动。
+3. **The Secret of the Birds**：从候鸟迁徙出发，讲自然规律与生态责任。
+4. **My Hometown, My Dream**：从赣榆的海岸和港口出发，讲家乡发展与少年梦想。
+
+四篇都要有一个能够让评委记住的核心画面，以及一句能够让评委记住的核心表达。
+
+### 三、我还想确认最后一个素材问题
+
+**孩子对赣榆海边的实际熟悉程度如何？**
+
+她是否去过琴岛天籁、在海一方，能够回忆起海浪、沙滩、贝壳、渔船等场景？
+
+这个问题决定我们采用哪种叙事方式：
+
+- 如果熟悉，就以真实生活观察作为故事基础。
+- 如果不太熟悉，就以家乡为背景，设计科学探索型情境，再安排一次实地观察。
+
+确认后，我建议直接进入四篇英文候选稿的创作，每篇都配中文释义、语言难度分析、演讲情绪和动作设计，最后再选出主稿和备用稿。
+
+================================================================================
+MSG 41 | user | imgs=0 | type=text
+================================================================================
+好，那按照你的策略，准备充足的应该准备几篇
+
+================================================================================
+MSG 44 | assistant | imgs=0 | type=text
+================================================================================
+我的建议是：**准备3篇完整英文演讲稿，形成一个主稿、一个备用稿、一个战略储备稿。**
+
+我认为这是准备充分与训练效率之间最合理的平衡。不是稿件越多越好，而是要确保不同故事方向都能覆盖比赛主题。
+
+## 一、三篇稿件的具体分工
+
+<box border radius="lg" padding={3} gap={3}>
+  <box gap={1}>
+    <row align=center justify=between>
+      **第一篇：科学探索型**
+      <badge color="success">主稿首选</badge>
+    </row>
+    <AsyncImage query="Jiangsu Yellow Sea beach waves seashells sunrise" aspectRatio="16:5" width="100%"/>
+    **A Question from the Sea**
+
+    从赣榆海边的海浪、潮汐、贝壳等现象切入，讲孩子如何产生疑问、寻找答案，最终理解求知与探索的意义。
+
+    <text color="secondary" size="sm">核心：致知、科学思维、探索精神。</text>
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    <row align=center justify=between>
+      **第二篇：行动担当型**
+      <badge color="info">备用稿</badge>
+    </row>
+    <AsyncImage query="clean sandy beach environmental protection plastic waste ocean" aspectRatio="16:5" width="100%"/>
+    **A Small Act, A Big Change**
+
+    从海滩上的一片塑料垃圾切入，讲一个小小的发现如何引发思考，又如何转化为实际行动。
+
+    <text color="secondary" size="sm">核心：知行合一、环保责任、少年担当。</text>
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    <row align=center justify=between>
+      **第三篇：自然与家国型**
+      <badge>战略储备</badge>
+    </row>
+    <AsyncImage query="migratory birds flying over Yellow Sea coastal wetlands Jiangsu" aspectRatio="16:5" width="100%"/>
+    **The Secret of the Birds**
+
+    从候鸟迁徙、海岸湿地切入，讲自然科学、生态保护，以及少年对家乡和自然的责任。
+
+    <text color="secondary" size="sm">核心：求知、生态文明、人与自然和谐共生。</text>
+  </box>
+</box>
+
+## 二、三篇稿件不意味着三篇都要背熟
+
+这是我特别强调的地方：
+
+| 准备内容 | 投入程度 | 目标 |
+|---|---|---|
+| 第一篇 | 70% | 熟练脱稿、自然演讲 |
+| 第二篇 | 25% | 能够完整脱稿、稳定表达 |
+| 第三篇 | 5% | 完成稿件，理解故事，保留替换能力 |
+
+最终如果第一篇表现最好，就集中训练第一篇，不要因为准备了三篇而让孩子分散精力。
+
+## 三、每篇稿件我建议交付什么？
+
+我不打算只给你三篇英文作文，而是做成完整的比赛训练材料。
+
+1. 英文演讲稿：约125–145词，适配90秒。
+2. 中文逐段翻译：让孩子真正理解。
+3. 重点词汇和语法：结合新概念英语第二册所学内容。
+4. 发音标注：重音、连读、停顿、语调。
+5. 情绪设计：哪里疑惑、哪里惊喜、哪里坚定。
+6. 肢体动作：眼神、手势、站姿。
+7. 脱稿提纲：用关键词串联整个故事。
+8. 临场补救：忘词时如何自然衔接。
+
+## 四、我的最终建议
+
+**先创作3篇，最终选出1篇主稿、1篇备用稿。**
+
+还有一点：我希望这三篇的语言质量都达到同一个标准，但叙事风格完全不同，不能只是更换几个名词的模板作文。
+
+接下来我们就按照这个方案创作。地域背景以赣榆海岸、连云港海洋文化为特色，语言难度按照孩子目前新概念英语第二册第51课的学习进度设计，避免超出她的实际表达能力。
+
+最重要的是：让评委听到的不是一个背诵成人作文的孩子，而是一个有好奇心、有思考、能表达自己观点的五年级学生。
+
+================================================================================
+MSG 45 | user | imgs=0 | type=text
+================================================================================
+那根据你的思路设计三篇，直接产出三篇pdf文档，包括标题与正文，都是一行英文，一行中文翻译，要求，文章语言表达尽可能优雅，英文字体稍微大于中文字体，你能理解吗？或字体一样但是颜色区分英文为主，中文翻译稍淡。标注清楚重音、连读、停顿、语调。然后在后面补充部分加简短，孩子易懂的内容：情绪设计：哪里疑惑、哪里惊喜、哪里坚定。
+
+1. 肢体动作：眼神、手势、站姿。
+2. 脱稿提纲：用关键词串联整个故事。
+3. 临场补救：忘词时如何自然衔接。你能理解吗？这样你先产出一个版本，我们先讨论确认，然后剩下两篇就按同样的产出即可。
+
+================================================================================
+MSG 58 | assistant | imgs=0 | type=text
+================================================================================
+理解，而且第一篇已经按照这个标准制作成 PDF 讨论版。
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align=center gap={2}>
+    <icon name="file-pdf" color="#D64B43" size="2xl"/>
+    **第一篇：A Question from the Sea**
+    <spacer/>
+    <badge color="success">已生成</badge>
+  </row>
+  <title size="lg">大海带来的一个问题</title>
+  <text color="secondary" size="xs">英文演讲正文 + 逐句中文翻译 + 演讲训练指导</text>
+  [下载第一篇 PDF（讨论版）](sandbox:/mnt/data/英语演讲稿_第一篇_A_Question_from_the_Sea_讨论版.pdf)
+</box>
+
+### 本版已经包含
+
+1. 英文一句、中文一句，英文深色突出，中文浅色辅助。
+2. 英文重音、连读、停顿、升降调标记。
+3. 疑惑、惊喜、思考、坚定四个情绪阶段。
+4. 眼神、手势、站姿设计。
+5. 关键词脱稿提纲。
+6. 忘词时的英语衔接表达。
+7. 科学知识简要说明。
+
+### 我希望你重点审核三个方面
+
+- **语言质量**：是否足够优雅、有感染力，同时符合孩子的实际英语能力？
+- **故事质量**：是否有记忆点，能否体现“致知于言，知行以声”？
+- **排版与训练指导**：是否方便孩子直接阅读、理解和练习？
+
+特别说明：当前正文约148词，属于第一版，最终需要根据孩子实测朗读速度调整到90秒以内。
+
+**先不要急着制作另外两篇。** 我们先把第一篇的语言风格、排版和训练指导确认下来，后面两篇完全沿用确认后的标准。
+
+================================================================================
+MSG 59 | user | imgs=0 | type=text
+================================================================================
+包括标题与正文，都是一行英文，一行中文翻译，要求，文章语言表达尽可能优雅，英文字体稍微大于中文字体，你能理解吗？或字体一样但是颜色区分英文为主，中文翻译稍淡。标注清楚重音、连读、停顿、语调。然后在后面补充部分加简短，孩子易懂的内容：情绪设计：哪里疑惑、哪里惊喜、哪里坚定。
+
+1. 肢体动作：眼神、手势、站姿。
+2. 脱稿提纲：用关键词串联整个故事。
+3. 临场补救：忘词时如何自然衔接。你能理解吗？这样你先产出一个版本，我们先讨论确认，然后剩下两篇就按同样的产出即可。
+
+================================================================================
+MSG 61 | assistant | imgs=0 | type=text
+================================================================================
+完全理解。你的要求是制作一份**可以直接给孩子使用的双语英语演讲训练 PDF**，而不是普通的英文作文加中文翻译。
+
+我会严格按照以下版式：
+
+- **标题**：英文一行，中文一行。
+- **正文**：每句英文单独一行，紧接着对应的中文翻译一行，不合并、不交错。
+- **字体**：英文略大、深色突出；中文稍小、浅灰辅助。
+- **发音标注**：在英文原句中标明重音、连读、短停顿、长停顿、升调和降调。
+- **后半部分**：独立设置演讲训练指导，使用孩子能看懂的简短中文。
+
+另外，英文稿必须兼顾语言优雅、主题深度和五年级孩子的实际表达能力，不能为了高级而堆砌生僻词。
+
+
+
+================================================================================
+MSG 62 | assistant | imgs=0 | type=text
+================================================================================
+完全理解。你的要求是制作一份**可以直接给孩子使用的双语英语演讲训练 PDF**，而不是普通的英文作文加中文翻译。
+
+我会严格按照以下版式：
+
+- **标题**：英文一行，中文一行。
+- **正文**：每句英文单独一行，紧接着对应的中文翻译一行，不合并、不交错。
+- **字体**：英文略大、深色突出；中文稍小、浅灰辅助。
+- **发音标注**：在英文原句中标明重音、连读、短停顿、长停顿、升调和降调。
+- **后半部分**：独立设置演讲训练指导，使用孩子能看懂的简短中文。
+
+另外，英文稿必须兼顾语言优雅、主题深度和五年级孩子的实际表达能力，不能为了高级而堆砌生僻词。
+
+第一篇讨论版已经生成：
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align=center gap={2}>
+    <icon name="file-pdf" color="#D64B43" size="2xl"/>
+    **A Question from the Sea**
+  </row>
+  大海带来的一个问题
+
+  [打开第一篇 PDF](sandbox:/mnt/data/英语演讲稿_第一篇_A_Question_from_the_Sea_讨论版.pdf)
+</box>
+
+我们先审核这一篇。你确认语言风格、排版和训练指导后，我再按照完全相同的标准制作另外两篇，不擅自改变格式。
+
+================================================================================
+MSG 64 | assistant | imgs=0 | type=text
+================================================================================
+第一篇讨论版已经生成：
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align=center gap={2}>
+    <icon name="file-pdf" color="#D64B43" size="2xl"/>
+    **A Question from the Sea**
+  </row>
+  大海带来的一个问题
+
+  [打开第一篇 PDF](sandbox:/mnt/data/英语演讲稿_第一篇_A_Question_from_the_Sea_讨论版.pdf)
+</box>
+
+我们先审核这一篇。你确认语言风格、排版和训练指导后，我再按照完全相同的标准制作另外两篇，不擅自改变格式。
+
+================================================================================
+MSG 65 | user | imgs=0 | type=text
+================================================================================
+包括标题与正文，都是一行英文，一行中文翻译，要求，文章语言表达尽可能优雅，英文字体稍微大于中文字体，你能理解吗？或字体一样但是颜色区分英文为主，中文翻译稍淡。标注清楚重音、连读、停顿、语调。然后在后面补充部分加简短，孩子易懂的内容：情绪设计：哪里疑惑、哪里惊喜、哪里坚定。
+
+1. 肢体动作：眼神、手势、站姿。
+2. 脱稿提纲：用关键词串联整个故事。
+3. 临场补救：忘词时如何自然衔接。你能理解吗？这样你先产出一个版本，我们先讨论确认，然后剩下两篇就按同样的产出即可。 按要求设计pdf啊
+
+================================================================================
+MSG 69 | assistant | imgs=0 | type=text
+================================================================================
+理解。已经按照你的要求重新制作了第一篇 PDF 讨论版，重点是**英文表达、中文逐句对照、朗读标记和演讲训练指导**，不是简单地把一篇英文稿翻译成中文。
+
+<row align="center" gap={3}>
+  <box background="surface-secondary" radius="lg" size="48px" align="center" justify="center">
+    <icon name="file-pdf" size="2xl" color="danger"/>
+  </box>
+  <box flex="1" gap={1}>
+    **第一篇：《A Question from the Sea》**
+    <text color="secondary" size="xs">大海带来的一个问题 · 修订讨论版 PDF</text>
+    [打开 PDF](sandbox:/mnt/data/英语演讲稿_第一篇_A_Question_from_the_Sea_修订讨论版.pdf)
+  </box>
+</row>
+
+这版已经包含：
+
+1. **标题**：英文一行，中文一行。
+2. **正文**：每句英文下面紧跟对应中文，不混排；英文较大、深蓝色，中文较小、浅灰色。
+3. **朗读标记**：粗体表示重读，`‿` 表示连读，`/` 短停顿，`//` 长停顿，`↑` 升调，`↓` 降调。
+4. **情绪设计**：标出疑惑、惊喜、思考和坚定的表达位置。
+5. **肢体动作**：眼神、手势、站姿的具体建议。
+6. **脱稿提纲**：用关键词串联整个故事。
+7. **临场补救**：忘词时如何换简单表达、自然接回主题。
+
+**这次先不制作另外两篇。** 你先审核第一篇的英文表达、故事感染力、孩子能否理解和实际朗读效果。确认方向后，另外两篇严格沿用同一套排版和训练标准。
+
+================================================================================
+MSG 70 | user | imgs=0 | type=text
+================================================================================
+算了，如果很难，你就产出docx
+
+================================================================================
+MSG 74 | assistant | imgs=0 | type=text
+================================================================================
+可以，改用 Word 文档，方便你直接修改英文、中文和排版。
+
+<row align="center" gap={3}>
+  <box background="surface-secondary" radius="lg" size="48px" align="center" justify="center">
+    <icon name="file-ms-word" size="2xl" color="#2875C7"/>
+  </box>
+  <box flex="1" gap={1}>
+    **第一篇：A Question from the Sea**
+    <text color="secondary" size="xs">Word 讨论版 · 可编辑</text>
+    [下载 DOCX 文档](sandbox:/mnt/data/英语演讲稿_第一篇_A_Question_from_the_Sea_讨论版.docx)
+  </box>
+</row>
+
+文档按你的要求制作了：标题和正文均为英文一行、中文一行；英文深蓝且字号较大，中文浅灰；正文标注重音、连读、停顿和语调。后面附有情绪设计、肢体动作、脱稿关键词提纲和忘词补救方法。
+
+你先审核这一篇。确认英文内容和整体风格后，我再按完全相同的标准制作另外两篇。
+
+================================================================================
+MSG 75 | user | imgs=0 | type=text
+================================================================================
+所有符号只作朗读提示，不需要读出来。这句话去掉。然后符号标红。
+
+================================================================================
+MSG 78 | user | imgs=0 | type=text
+================================================================================
+所有符号只作朗读提示，不需要读出来。这句话去掉。然后符号标红，加粗，字体稍微放大
+
+================================================================================
+MSG 83 | assistant | imgs=0 | type=text
+================================================================================
+理解，你要的是：
+
+- 删除“所有符号只作朗读提示，不需要读出来”这句话。
+- 正文中的朗读符号（重音、连读、停顿、语调）统一改为**红色、加粗，并比英文正文稍大一点**。
+- 英文正文和中文翻译的原有排版保持不变。
+
+这次修改暂时没有完成：目前数据分析功能暂时不可用，预计约 **23小时46分钟后**恢复，但不保证准确。
+
+之前的 DOCX 原稿仍可使用，但它尚未应用这次符号样式修改。我不会把未修改的文件冒充成修订版。
+
+---
+
+如果你愿意，我可以：
+
+- 继续展开海浪科学故事的后续内容
+- 设计第二篇备用稿的故事初稿
+- 制定主要与备用稿的训练计划

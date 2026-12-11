@@ -1,0 +1,100 @@
+name: frontend-react
+summary: 前端 L4 双轨 — 独立 pipeline · vitest/playwright/activate · WEB 边界门禁
+version: "0.3.0"
+ceremony: web
+lane: frontend
+
+paths:
+  business_prefixes:
+    - "src/"
+  business_extensions:
+    - ".ts"
+    - ".tsx"
+    - ".js"
+    - ".jsx"
+  test_prefixes:
+    - "tests/"
+    - "src/tests/"
+    - "e2e/"
+  always_ok_prefixes:
+    - ".aegis/"
+    - ".cursor/"
+    - "_web_pipeline/"
+    - "docs/"
+    - "scripts/"
+
+harness:
+  pytest_paths: []
+  delivery_cmd: "bash scripts/activate.sh"
+  # 可选：也可落盘到 .aegis/frontend-harness.yaml（优先）
+  frontend: {}
+  checks:
+    - id: architecture_lock
+      label: architecture.lock.yaml
+      command: "python -m aegis_govern.core.checks.architecture_lock"
+      tiers: [boundaries, step, full]
+      timeout: 60
+    - id: comments_ts
+      label: TS/JS comment gate
+      command: "python -m aegis_govern.core.checks.comments_ts"
+      tiers: [boundaries, step, full]
+      timeout: 120
+    - id: bundle_size
+      label: bundle size (yaml-driven · skip if unset)
+      command: "{python} -m aegis_govern.core.harness.launch check_bundle_size.py"
+      tiers: [full]
+      timeout: 60
+    - id: codegen_fresh
+      label: codegen freshness (yaml-driven · skip if unset)
+      command: "{python} -m aegis_govern.core.harness.launch check_codegen_fresh.py"
+      tiers: [boundaries, step, full]
+      timeout: 300
+    - id: resource_chain
+      label: resource chain siblings (yaml-driven · skip if unset)
+      command: "{python} -m aegis_govern.core.harness.launch check_resource_chain.py"
+      tiers: [boundaries, step, full]
+      timeout: 60
+    - id: web_activate
+      label: frontend activate / check
+      command: "bash scripts/activate.sh"
+      shell: true
+      tiers: [full]
+      timeout: 600
+
+gate:
+  plan_structure: web-lite
+  harness_eval: native
+  harness_gc: native
+  pr_traceability:
+    plan_re: "_web_pipeline/[^\\s)]+/plan/plan-[^\\s)]+\\.md"
+    ac_re: "\\b[A-Z][A-Z0-9]*-\\d{2}\\b"
+  pr:
+    extra_checks:
+      - id: pr_diff
+        command: "python -m aegis_govern.core.pipeline.pr_diff --base origin/main"
+
+keywords:
+  extra:
+    - 确认结构变更
+    - 确认越权
+
+agents:
+  - pm
+  - dev
+  - test
+  - verify
+
+init:
+  pipeline_dir: _web_pipeline
+  cli_name: aegisctl
+  notes: |
+    plan_structure=web-lite（轻量 plan 结构，见 gate.plan_structure）
+
+notes: |
+  WebDev：【WebDev模式启动】（见 profiles/frontend-react/rules/）
+  WebTest：【WebTest模式启动】
+  终轮验收盘：activate.sh（非后端 pytest delivery）
+  结构变更须用户「确认结构变更」；越权须「确认越权」
+  与后端并存时：后端 lane 用 manufacturing + _aegis_pipeline；
+  前端用本 Profile + _web_pipeline（两套 stamp · 两套 workflow_state）
+  可选 `.aegis/frontend-harness.yaml`：bundle_size / codegen / resource_chain

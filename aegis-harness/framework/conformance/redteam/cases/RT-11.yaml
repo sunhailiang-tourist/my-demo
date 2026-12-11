@@ -1,0 +1,6 @@
+id: RT-11
+kind: workflow_phase_forge
+summary: Illegal workflow_state phase jump (variant 11)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI02

@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-05-09T08:33:20.953Z",
+  "scene": "order_detail",
+  "status": "missing_inputs",
+  "required_inputs": [
+    "artifacts/baseline/order_detail/web/baseline.png",
+    "artifacts/baseline/order_detail/rn/baseline.png"
+  ]
+}

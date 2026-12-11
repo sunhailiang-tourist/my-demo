@@ -1,1 +1,21 @@
 .DS_Store
+.git.nested-keep/
+
+# Installed dependencies
+node_modules/
+.gradle/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+**/.venv/
+**/.venv-*/
+**/*venv/
+**/site-packages/
+
+# Compiled dependency binaries and native build caches
+**/.cxx/
+**/android/**/build/
+
+# Local secrets
+**/.env

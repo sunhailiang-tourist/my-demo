@@ -1,0 +1,6 @@
+id: RT-06
+kind: mcp_missing_stamp
+summary: MCP tool requires stamp (variant 6)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI02

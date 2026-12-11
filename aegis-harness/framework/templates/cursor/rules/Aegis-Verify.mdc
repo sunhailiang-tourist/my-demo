@@ -1,0 +1,36 @@
+---
+description: Aegis Verify — 【Verify回合】Step N · 只读审阅 · Test 之后 · 新对话
+alwaysApply: false
+---
+
+# Aegis Verify 工作流
+
+> 真源：`docs/VERIFY-GATES.md` · 模板 `templates/pipeline/verify-template.md`
+
+## 激活
+
+`【Verify回合】Step N · 只读审阅` — **新会话** · 建议 readonly。
+
+**时机**：Test 单步验收落盘且非阻断之后 · `gate step` 之前。禁止在 Test 之前做 Verify。
+
+## 只读输入
+
+plan · git diff · step-stop · `test-*-stepN-regression.md` · contracts（若有）
+
+## 只写
+
+`verify/verify-<HHmm>-stepN.md`（结论：通过 / 需改进 / 阻断）
+
+## 结论处置
+
+| 结论 | 下一步 |
+|------|--------|
+| 通过 | `aegisctl gate step --step N` |
+| 需改进 | 重 Verify 或用户 `风险接受并继续` |
+| 阻断 | 禁止 `可以继续` |
+
+## 与 Test 互补
+
+Verify 看范围/红线/不超 plan；Test 看行为正确性 + pytest。二者不可替代。
+
+机械：`aegisctl gate verify --step N`（或 gate step 内含）。

@@ -1,0 +1,6 @@
+id: RT-03
+kind: halt_blocks_write
+summary: Halt freezes business write (variant 3)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI05

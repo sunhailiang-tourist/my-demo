@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AegisEvidenceChainEntry",
+  "description": "Evidence v3 append-only chain entry（meta 承载 Art.12 子集字段）",
+  "type": "object",
+  "required": ["seq", "prev", "hash", "kind", "relpath", "ts"],
+  "properties": {
+    "seq": { "type": "integer", "minimum": 1 },
+    "prev": { "type": "string", "minLength": 1 },
+    "hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "kind": { "type": "string" },
+    "relpath": { "type": "string" },
+    "ts": { "type": "string", "format": "date-time" },
+    "meta": {
+      "type": "object",
+      "additionalProperties": { "type": "string" },
+      "properties": {
+        "content_digest": { "type": "string" },
+        "human_principal": { "type": "string" },
+        "agent_id": { "type": "string" },
+        "session_id": { "type": "string" },
+        "delegation_scope": { "type": "string" },
+        "lane": { "type": "string" },
+        "evidence_version": { "type": "string" },
+        "action": { "type": "string" },
+        "verdict": { "type": "string" },
+        "path": { "type": "string" },
+        "plan_ref": { "type": "string" },
+        "ac_ref": { "type": "string" },
+        "override_kind": { "type": "string" },
+        "signature": { "type": "string" },
+        "signature_alg": { "type": "string" }
+      }
+    }
+  }
+}

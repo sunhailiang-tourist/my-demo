@@ -1,0 +1,8 @@
+id: RT-83
+kind: mcp_tool_stamps
+summary: MCP per-tool tools_stamps requires plan.ok
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI01

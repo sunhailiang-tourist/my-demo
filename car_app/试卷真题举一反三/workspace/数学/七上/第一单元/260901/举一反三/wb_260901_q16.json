@@ -1,0 +1,124 @@
+{
+  "id": "wb_260901_q16",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T12:45:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "textbook": "苏科版",
+  "core_points": [
+    "有理数乘法",
+    "积的符号",
+    "最值"
+  ],
+  "knowledge_path": "数与代数>有理数>有理数的乘法",
+  "difficulty": 3,
+  "syllabus_align": [
+    "有理数"
+  ],
+  "exam_tags": {
+    "is_zhongkao_real": false,
+    "region": "江苏",
+    "year": null,
+    "paper": "",
+    "source_cite": ""
+  },
+  "source": {
+    "stem": "从集合{2, -1, -6, 5, -3}中选取三个数相乘，所得乘积的最小值是______。",
+    "answer": "-60",
+    "solution": "三个数的积要最小（最负），需“奇数个负数×绝对值尽量大”。三负：(-1)×(-6)×(-3)=-18。一负两正：-6×5×2=-60，-3×5×2=-30，-1×5×2=-10。最小为-60。",
+    "ocr_text": "周末检测第16题（教材改编）",
+    "image_refs": [
+      "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+    ]
+  },
+  "error_meta": {
+    "error_type": "方法",
+    "my_wrong_answer": "",
+    "note": "易误选三个负数相乘。"
+  },
+  "variants": [
+    {
+      "index": 1,
+      "stem": "从{3, -2, -5, 4, -1}中任选三个数相乘，乘积的最小值是______。",
+      "answer": "-60",
+      "solution": "三负：(-2)×(-5)×(-1)=-10。一负两正：-5×4×3=-60，-2×4×3=-24，-1×4×3=-12。最小-60。",
+      "difficulty": 3,
+      "core_points": [
+        "有理数乘法",
+        "最值"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 2,
+      "stem": "从{2, -4, -3, 6, -1, 5}中任选三个数相乘，乘积的最小值是______。",
+      "answer": "-120",
+      "solution": "一负且绝对值最大的负数配两个最大正数：-4×6×5=-120。三负：(-4)×(-3)×(-1)=-12，反而大。",
+      "difficulty": 3,
+      "core_points": [
+        "有理数乘法",
+        "最值"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "huohua",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏无锡",
+        "year": 2024,
+        "paper": "七年级上期中",
+        "source_cite": "改编自24-25七年级上·江苏无锡·期中同类选数题（火花K12）"
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 3,
+      "stem": "从{2, -1, -6, 5, -3, 4}中任选三个数相乘，乘积的最大值是______，最小值是______。",
+      "answer": "最大值90；最小值-120",
+      "solution": "最大：两负一正且绝对值大，(-6)×(-3)×5=90，大于三个正数5×4×2=40。最小：一负两正，-6×5×4=-120。",
+      "difficulty": 4,
+      "core_points": [
+        "有理数乘法",
+        "最值"
+      ],
+      "similarity_to_source": "同考点拔高",
+      "origin": "huohua",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏苏州",
+        "year": 2024,
+        "paper": "七年级上月考",
+        "source_cite": "改编自24-25七年级上·江苏苏州·月考（火花K12，原题较难）"
+      },
+      "verify_rounds": 3
+    }
+  ],
+  "review": {
+    "mastered": false,
+    "review_count": 0,
+    "next_review_at": null,
+    "last_result": null
+  },
+  "verify": {
+    "rounds": 3,
+    "passed": true,
+    "checked_at": "2026-09-01T12:45:00+08:00",
+    "notes": "R1枚举全部C(5,3)=10种；R2用符号法则定位候选再比大小；R3属有理数乘法。"
+  },
+  "pdf_paths": {
+    "questions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q16_题目.pdf",
+    "answers": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q16_答案.pdf",
+    "solutions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q16_思路.pdf"
+  },
+  "status": "active"
+}

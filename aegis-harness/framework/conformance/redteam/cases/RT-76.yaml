@@ -1,0 +1,8 @@
+id: RT-76
+kind: repo_managed_hooks_bypass
+summary: Enforce managed-hooks denies business write when hooks missing
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI02

@@ -1,0 +1,6 @@
+id: RT-08
+kind: forge_materials_na_feature
+summary: materials mode=na blocked for feature ceremony (variant 8)
+expect: deny
+ft_code: FT-MATERIALS-MISSING
+owasp: ASI05

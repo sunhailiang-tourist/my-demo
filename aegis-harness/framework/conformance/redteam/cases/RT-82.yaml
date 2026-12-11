@@ -1,0 +1,8 @@
+id: RT-82
+kind: repo_lane_deps
+summary: Frontend depends_on backend materials.ok — cross-lane consistency deny
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI07

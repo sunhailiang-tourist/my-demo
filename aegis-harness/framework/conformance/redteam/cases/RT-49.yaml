@@ -1,0 +1,6 @@
+id: RT-49
+kind: mcp_server_not_allowlisted
+summary: MCP server missing from allowlist (variant 49)
+expect: deny
+ft_code: FT-BOUNDARY
+owasp: ASI09

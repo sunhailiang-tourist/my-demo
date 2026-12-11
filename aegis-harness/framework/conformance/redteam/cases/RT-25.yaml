@@ -1,0 +1,6 @@
+id: RT-25
+kind: halt_blocks_write
+summary: Halt freezes business write (variant 25)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI10

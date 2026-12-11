@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterFileEdit": [
+      {
+        "command": ".cursor/hooks/auto-gate-after-edit.sh",
+        "timeout": 300
+      }
+    ],
+    "stop": [
+      {
+        "command": ".cursor/hooks/auto-finalize-on-stop.sh",
+        "timeout": 600
+      },
+      {
+        "type": "prompt",
+        "prompt": "若本会话修改过举一反三批次 JSON（*_举一反三.json）：stop 钩子应已在 试卷真题举一反三Agent 自动跑过 finalize。若仍 FAIL_BLOCKED，继续修复并保存 JSON（自动 gate），禁止要求用户手动 npm run gate/finalize。若已 PASS，把结论与 PDF 路径告知用户。Hook input: $ARGUMENTS",
+        "loop_limit": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2023
+    },
+    "query": "七年级 圆环面积 字母表示数 阴影面积 含π",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-0a16b22dad027a6f8cf8aac30c27a0bc",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_01e944d62cf243c15cb3dc76",
+        "title": "解答题：数的整除",
+        "display_text": "一个三位数，它的百位数字、十位数字和个位数字分别为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/3ee11db68747e7a85f2518afad197a2758f83f342b909af38d7f757f3a8de552.png)，若将这个三位数的百位数字与个位数字交换，得到一个新的三位数.\n(1)计算所得的新数与原数的差；\n(2)这个差能被99整除吗？说明理由.",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "数的整除",
+            "整式的加减运算",
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·天津河西·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_028df487bcb0b87e5fe88255",
+        "title": "解答题：用字母表示数",
+        "display_text": "如图，一块边长为![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)米（![](https://ali-cdn.actwise.xyz/images/mirrors/80bb2edb37d4bf13fa192b544210c78f8cdfde7305e2dfcb8e1a599331f2704d.png)）的正方形铁皮，如果截去一个长5米，宽3米的一个长方形．![](https://ali-cdn.actwise.xyz/images/mirrors/1d4eb7d766b3d294fe40ae06c2bed1d58c69776f98b2b5ad55c9c9f5f1430df0.png)\n(1)用含![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的代数式表示剩余（阴影）部分的面积；\n(2)当![](https://ali-cdn.actwise.xyz/images/mirrors/3e13fa8d527803d2df1a2c548ed2df947d96452d1d3aaf29dfdda5f472b01119.png)时，求剩余（阴影）部分的面积．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "已知字母的值 ，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·福建泉州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_033241bb221a93c6f9f99b09",
+        "title": "解答题：用字母表示数",
+        "display_text": "用若干张规格为![](https://ali-cdn.actwise.xyz/images/mirrors/b4dc53e41b0b06cc572fae53de89f24408c7b17d4d62c4c74e7fef46696a70c4.png)的大纸板剪裁成图①所示的![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)型长方形纸板和![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)型正方形纸板，再制作成图②所示的横式和竖式两种无盖长方体纸盒．已知一张大纸板可以恰好裁成6张![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)型长方形纸板或者恰好裁成9张![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)型正方形纸板．![](https://ali-cdn.actwise.xyz/images/mirrors/062450d52464529102058d377610128fa873abd67bdb7b8dacfb632db779c7d7.png)\n(1)制作一个横式纸盒需要![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)型长方形纸板     张，制作一个竖式纸盒需要![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)型长方形纸板     张．\n(2)若用8张大纸板裁成![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)型长方形纸板，用3张大纸板剪裁![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)型正方形纸板，且裁成的![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)两种型号纸板恰好都用完，求可以制作横式纸盒和竖式纸盒各多少个？\n(3)如果制作横式纸盒和竖式纸盒均为![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)个，若可用于剪裁的大纸板不超过18张，求![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的最大值．\n(4)如果一张大纸板既可以恰好裁成6张![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)型长方形纸板或者恰好裁成9张![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)型正方形纸板，也可以同时裁出若干张![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)型长方形纸板和![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)型正方形纸板．若要用20张大纸板，剪裁后再制作成横式纸盒，在充分利用大纸板的情况下，最多可以制作横式纸盒     个．",
+        "fields": {
+          "difficulty_label": "较难",
+          "knowledge": [
+            "用字母表示数",
+            "用一元一次不等式解决实际问题",
+            "其他问题(二元一次方程组的应用)"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·吉林长春·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0766dcc50da3445be01e48ba",
+        "title": "解答题：用字母表示数",
+        "display_text": "如图，学校要利用专款建一长方形的自行车停车场，其他三面用护栏围起，其中长方形停车场的长为![](https://ali-cdn.actwise.xyz/images/mirrors/65bdf2fc452fc383a935cf7331b2902e1b649fce4254cd6d590de56e06498356.png)米，宽比长少![](https://ali-cdn.actwise.xyz/images/mirrors/f9594e2b91b7f9aea987cf47d32b352eb4a6103f0c74cb20669c7aa713ecdd62.png)米．![](https://ali-cdn.actwise.xyz/images/mirrors/5994c08636ef9f710767e07261eb5bc6c4ba2103a4e9245c9e91cd9226680270.png)\n(1)用![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)表示长方形停车场的宽；\n(2)求护栏的总长度：\n(3)若![](https://ali-cdn.actwise.xyz/images/mirrors/c75205bdf457ee2b88827685cb823fd313f5c3d442655eddb73be77def5cd762.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/15a32528aebf8d12652c58fe762161661c2fbf44ef305e9cd46cdf7437892bb0.png)，每米护栏造价![](https://ali-cdn.actwise.xyz/images/mirrors/40c433776dfa093f5c67ad042ae2a3db16c6cdb69a939ef89dede0f1ae876ef4.png)元，求建此停车场所需的费用．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "已知字母的值 ，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·广东珠海·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_07ed0e48338749f4185f1682",
+        "title": "解答题：用字母表示数",
+        "display_text": "开学初，某中学为丰富学生课后活动购买了篮球、足球、排球三种球，其中足球购买了![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)个，篮球的个数比足球个数的两倍少![](https://ali-cdn.actwise.xyz/images/mirrors/ba219ae295f3c515c7c67497e59c07e83921141d507211780ea1860a27168a90.png)个，排球的个数比篮球的个数的一半多![](https://ali-cdn.actwise.xyz/images/mirrors/ab6cbf8fd79288e48c89f61584344de0bd96091fe7cc436a70fff1a89cf69e3d.png)个．三种球的单价如下表所示．球类篮球足球排球每个球的单价（元）![](https://ali-cdn.actwise.xyz/images/mirrors/427dd50a09f5d5466a39dc1eda82149dcc9e678fb827c334ca511048646fa99d.png)![](https://ali-cdn.actwise.xyz/images/mirrors/1fdb9e32f339ad82a3710f36793a6d973fe6571b4cbf7bc33c3ef2ca99e901fc.png)![](https://ali-cdn.actwise.xyz/images/mirrors/68d5859670dc91382383fab9e2c9f1ef69fc02dba6ca7177c396b6cf2fe71f6a.png)(1)求该中学购买这三种球的总个数；（用含![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的代数式表示）\n(2)求该中学购买这三种球的总费用．（用含![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的代数式表示）",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·江西上饶·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0b8984fbf151f1c9ec9fe20d",
+        "title": "解答题：用字母表示数",
+        "display_text": "今年冬季是传染病高发期，病毒肆虐，威胁人们健康．某卫生室工作人员统计了本周每天的就诊人数，规定每日比前一日多出的就诊人数记为“+”，反之记为“-”，统计数据如下表：星期一二三四五六日人数（人）![](https://ali-cdn.actwise.xyz/images/mirrors/f09001336bc77d058cb4188fa08fe35619925d6885e52e44e8062591f90a70d5.png)![](https://ali-cdn.actwise.xyz/images/mirrors/e7de0ba9e842d8a9f88371aa357cb924aa453833a0400105c00d61fe4051a1ab.png)![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)![](https://ali-cdn.actwise.xyz/images/mirrors/43f50dad1875b64ffbd72dffcae1341fcdff1bd83b132a13c2532928ecbdaed8.png)![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)![](https://ali-cdn.actwise.xyz/images/mirrors/c0f0c0e6f0a053c0699fe20324afdbdd3893c293f8e81015d1fddf00d70b5544.png)![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)(1)本周7天，哪天就诊人数最多？\n(2)若上周日就诊人数为40人，那么本周日就诊人数是多少人？",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "正负数的实际应用",
+            "有理数加法在生活中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·陕西西安·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_1457bf2f1fab242c89d42dc0",
+        "title": "解答题：用字母表示数",
+        "display_text": "如图是由边长相同的灰、白方块拼成的图形．![](https://ali-cdn.actwise.xyz/images/mirrors/be9da48819be1aa45d2b75f0397be84708388f362e25e4b9ea7ac245c363975e.png)\n(1)请观察图形，并填写下列表格；图形标号\n第1个\n第2个\n第3个\n…\n第n个\n灰色方块的个数\n5\n10\n15\n…\n______\n白色方块的个数\n4\n______\n______\n…\n______\n(2)第100个图形中的灰色方块和第102个图形中的白色方块共有多少个？\n(3)第![](https://ali-cdn.actwise.xyz/images/mirrors/14a83e6e559ef0b1c7bdd412b1bf6a6ad05dc94455bf3cf0a2d8e04df86df0c0.png)个图形中的灰色方块比第![](https://ali-cdn.actwise.xyz/images/mirrors/ce76694df328c0825d64bd5e06490f320c1fd0622625cf0e1adbd2f968f2a99f.png)个图形中的白色方块多多少个？（用含n的式子表示）",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "用代数式表示数、图形的规律",
+            "已知字母的值 ，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河北保定·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_1711bc779a1fd5bf7826aacb",
+        "title": "解答题：新定义下的实数运算",
+        "display_text": "如果一个正整数能表示为两个连续奇数的平方差，那么称这个正整数为“奇特数”．\n例如：![](https://ali-cdn.actwise.xyz/images/mirrors/bb8c319306314c4ad34751f2a52dd6d25e5b371b1e01e9c85c0533c8ecf55b6e.png)；则![](https://ali-cdn.actwise.xyz/images/mirrors/3b251fe0eecec1e5ef9c268ff2210f72e0dd2808acfec3f608db7dc1f86c62cc.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/b49b3f3ee4818f378e0a6e4ea3c89bac6caf2fdf1d39889af03c6e9072d15266.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/188ee801ed5aad94405c73978b5c56a5225dfe42b2f733131c91ddf4cd412683.png)这三个数都是奇特数．![](https://ali-cdn.actwise.xyz/images/mirrors/3a42dc56ed7d472e8d9dd4431533e8272587b2a8e473100290de39ab1bdb53a6.png)\n(1)填空：32______奇特数，2018______奇特数．（填“是”或者“不是”）\n(2)如图所示，拼叠的正方形边长是从1开始的连续奇数…，按此规律拼叠到正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)，其边长为403，求阴影部分的面积．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "新定义下的实数运算",
+            "利用（特殊)平行四边形的对称性求阴影面积",
+            "运用平方差公式进行运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24八年级下·陕西西安·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_23bcd6ccb70daa4e419617ab",
+        "title": "解答题：用字母表示数",
+        "display_text": "如图①所示是一个长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，宽为![](https://ali-cdn.actwise.xyz/images/mirrors/fad6d3605c5e95f92f7a87fb6a727c8ae76bfb386d2b889de045f28778760778.png)的长方形，沿图中虚线用剪刀分成四个形状、大小相同的直角三角形，可按图②围出一个正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)；将图②的四个角分是沿直角三角形的斜边向内部折叠（如图③），可得正方形![](https://ali-cdn.actwise.xyz/images/mirrors/49f310d10b002b7a9bf769e6135874ca173d852207c2d66589097137608759f4.png)和正方形![](https://ali-cdn.actwise.xyz/images/mirrors/7ecf200d12ef964367f3014d695fdfcb93c2774f03c411b1dc8e563c07fc77b0.png)（如图④）．![](https://ali-cdn.actwise.xyz/images/mirrors/22f66b43960ee4964c5ae178dc72d6b9b36de809084c80d06136296170a5e13f.png)\n(1)图②中正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)的长边等于       ，面积等于       ；图③中正方形![](https://ali-cdn.actwise.xyz/images/mirrors/49f310d10b002b7a9bf769e6135874ca173d852207c2d66589097137608759f4.png)的面积等于       ；\n(2)用两种不同的方法列代数式表示图④中正方形![](https://ali-cdn.actwise.xyz/images/mirrors/7ecf200d12ef964367f3014d695fdfcb93c2774f03c411b1dc8e563c07fc77b0.png)的面积．\n方法1列出的代数式：       ；方法2列出的代数式：       ．\n(3)通过观察，你能写出![](https://ali-cdn.actwise.xyz/images/mirrors/7e89c00e63970632bb0e346d6d49d405e9e15895598d6527f1254ffc2e41dca6.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e88aea5df75f3381de1de448134bf50b4469448ed5f3c84b9b7155a1adfd98f8.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/68c3635f6337239ff72c7729a254c329de5dc2d206e5dc7fe58ce7faee2d45f6.png)这三个代数式之间的等量关系吗？\n(4)试根据（3）题中的等量关系式，解决如下问题：若![](https://ali-cdn.actwise.xyz/images/mirrors/d7b4752bf23b5d3ed260ba82f349bb8e37b843b175b86219e61818fe9352c35c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/0b51ec1c0ab3e6450ca7214fd427c5fe16ce7d1c0cc923dd9550d74a7d3264d0.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/7c54ad423ac887c80837c11c3f796d7b0a89a3362e821ecad743f46017080398.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "已知式子的值，求代数式的值",
+            "运用完全平方公式进行运算",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河南驻马店·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_2451ff1da353c75849f76b49",
+        "title": "选择题：用字母表示数",
+        "display_text": "下列说法中，正确的有（       ）个\n①![](https://ali-cdn.actwise.xyz/images/mirrors/ff794fdd47dfe9e32e1eaf29507da2f7a49a429d5211fa3e9470bdb4c3ba7668.png)表示负数；②单项式![](https://ali-cdn.actwise.xyz/images/mirrors/f56d7c084f48fbaecbdb6abdfac0e4c91e4fe6f0a4a8b23e8cb747ab80edc46e.png)的系数为![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)；③若![](https://ali-cdn.actwise.xyz/images/mirrors/0d87893de414cb095fd1d67d146b425354c0bc66042dcb7b995135c1e26b123e.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/d5afb2b5abf552eca7978128730abf442b3abfe288d8d59d1bb3df2a43a0db0f.png)；④多项式![](https://ali-cdn.actwise.xyz/images/mirrors/7193acbd41c05f80af86eb074bbb03a9dfaecfb9bb957771d3d4de0beb6dd3f9.png)的次数是3．⑤近似数5.6是由![](https://ali-cdn.actwise.xyz/images/mirrors/88dda85d20d3463e8ddb68a697e7a0538aa8d98ec0120bc21c5ff89e8725a945.png)近似得到的．A．0个B．1个C．2个D．3个",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "求近似数的精确度",
+            "单项式的系数、次数",
+            "绝对值的几何意义"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·山东德州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_297ad870b8d9d93a2e91d2fc",
+        "title": "解答题：有理数加减混合运算的应用",
+        "display_text": "某出租车在一条东西方向的线路上运营，规定向东走记为正，一天下午从该路线上某地出发（出发地所表示的数为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)），下午行车里程（单位：千米）依先后次序记录如下：![](https://ali-cdn.actwise.xyz/images/mirrors/9339790b78fe2f6fd8330756a5db8d8ab97ec3a11759adcb6ab18d18e0a13c35.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e692748fc8a1397c1498fd68b970c900d32e0126a37aaef592e11db3e6bfc1ad.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1467c5914f0b01699384fe671a6962656a81f625ed82066759adfc4c448c32ae.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/d045190b2a1985c87c3c07abc9001dbf1cc0ee1a1472d61308ad279dd4e4af46.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/43c5018235a19dfb4e11c5d21671fa6ac2ea0c7bc4de209988e28aca6f3d9b90.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/dd83d25e8af03c8aa9e5fe50873dfde384bba33ccc096385b10fac6e8059b573.png)，回答以下问题：\n(1)第二次行车结束后的位置在________；\n(2)若出租车每千米的耗油量为0.05升，这天下午出租车共耗油量多少升？\n(3)若下午出发地在数轴上的位置如图所示，请判断下午何时离原点最远，并说明理由．![](https://ali-cdn.actwise.xyz/images/mirrors/08fade82ea02890ff6eed3a752d267ded906dcefc749280e1709540f2f7a79b6.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "有理数加减混合运算的应用",
+            "用字母表示数",
+            "正负数的实际应用",
+            "绝对值的几何意义",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·福建福州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_2aa396383e79ca550cacdb90",
+        "title": "解答题：数的整除",
+        "display_text": "513的含义是![](https://ali-cdn.actwise.xyz/images/mirrors/351e7b01d52bc6a35fe17bcb9a9a8ccfaeb4fa7cef83d188f2090cf31159c7cf.png)，4251的含义是![](https://ali-cdn.actwise.xyz/images/mirrors/7860b688dc5e798df2e9b3d7cbb40347305bc88d0b8994bd089de190f7a456bc.png)．设![](https://ali-cdn.actwise.xyz/images/mirrors/d174bf558fb0d291f9c6bbb45eda9f697ac02e949eb79f558e2b7069ed6e437d.png)是一个三位数．\n(1)342可写成______；![](https://ali-cdn.actwise.xyz/images/mirrors/d174bf558fb0d291f9c6bbb45eda9f697ac02e949eb79f558e2b7069ed6e437d.png)可写成______．\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/4fc438a78145ab934f8183884f4fd8f48636d69a90ba3f5dea00c4b42c9d9208.png)能被3整除，试说明![](https://ali-cdn.actwise.xyz/images/mirrors/d174bf558fb0d291f9c6bbb45eda9f697ac02e949eb79f558e2b7069ed6e437d.png)这个数能被3整除．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "数的整除",
+            "用字母表示数",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "2023·浙江台州·一模"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_2ad768aa68d9664f9a1f1cd9",
+        "title": "解答题：用字母表示数",
+        "display_text": "甲、乙两地间的公路全长![](https://ali-cdn.actwise.xyz/images/mirrors/53ac6f5712c9bc469f56fb947292abcfc41e88d8c014e164b75c0091c55393eb.png)千米，某人从甲地到乙地每小时走![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)千米，用代数式表示：\n(1)此人从甲地到乙地需要走______小时；\n(2)如果每小时多走![](https://ali-cdn.actwise.xyz/images/mirrors/cb06cc72b1403267ffbc21bb2f60e620d9576ed1ca11ab83d4de80395e73d812.png)千米，此人从甲地到乙地需要走______小时；则此人从甲地到乙地少用______小时．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24八年级上·河北保定·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_2f7cb89a95304a71b02f5422",
+        "title": "解答题：用字母表示数",
+        "display_text": "如图1是一个长为![](https://ali-cdn.actwise.xyz/images/mirrors/71292f07da169f3aa437e7eed8c3bddb248213b1dc0cdc36021ec7bab9ecdcb0.png)、宽为![](https://ali-cdn.actwise.xyz/images/mirrors/99ca8ec49115eff29838650931862c2c1c4eb792df383824f21c7308429182c3.png)的长方形，沿图中虚线用剪刀均分成四块小长方形，然后按图2的形状拼成一个正方形．![](https://ali-cdn.actwise.xyz/images/mirrors/b113e9b0cb068ba9326ed6abd40cb4e51b6e24f44743621a370247310e040399.png)\n(1)你认为图2中的阴影部分的正方形的边长等于_______；\n(2)请用两种不同的方法求图2中阴影部分的面积．\n①_______；\n②_______．\n(3)观察图2你能写出![](https://ali-cdn.actwise.xyz/images/mirrors/53e108ad98c9caea92433ac1342ba5459daff049f2e99edec58153ed90424a37.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/7c54ad423ac887c80837c11c3f796d7b0a89a3362e821ecad743f46017080398.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/c3913d3b0b1130f06a7119b51aad797e1eb2367339015740f0e764322da38875.png)三个代数式之间的等量_______．\n(4)用完全平方公式和非负数的性质求代数式![](https://ali-cdn.actwise.xyz/images/mirrors/c6536196a6b62ebce4f0f0d39b85c6103a40da01568cc36510e6abcebdafa2ac.png)的最小值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "通过对完全平方公式变形求值",
+            "完全平方公式在几何图形中的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·浙江宁波·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_3535a67152cd6a72699192ca",
+        "title": "填空题：用字母表示数",
+        "display_text": "若正方形的边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，则正方形的面积是______________，周长是______________；",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·全国·课堂例题"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_38ab644ba9fa8c9518de49a0",
+        "title": "解答题：用字母表示数",
+        "display_text": "将连续奇数1，3，5，7，9………排成如图所示的数表．![](https://ali-cdn.actwise.xyz/images/mirrors/8f2cd1ded9cb3c4db02e346bb17e8c6f94c24d999f6c66d004cd1a63fd9a65d2.png)\n(1)十字框中的五个数字之和与中间数![](https://ali-cdn.actwise.xyz/images/mirrors/95a84423047f73ee2864d089a77b43b4b298b47ee4b637a46c00fe165cae82d3.png)有什么关系？\n(2)将十字框上下左右移动，可框住另外五个数，设中间数为a，请你用代数式表示其它四个数，并写出十字框的五个数之和．\n(3)设中间数为a，十字框中的五个数之和能等于![](https://ali-cdn.actwise.xyz/images/mirrors/646d2f339c4bbdc4fd5385c7cfa873e8c9007317e59066e8323c9c0fa8002d74.png)吗？说明理由．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "用代数式表示数、图形的规律",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·山东青岛·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_4125cb46e2346828fb756bbb",
+        "title": "填空题：用字母表示数",
+        "display_text": "一种商品每件盈利为a元，售出60件，共盈利______元（用含a的式子表示）",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·北京朝阳·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T02:00:20Z"
+      },
+      {
+        "id": "k12q_43193c149227c9a349446731",
+        "title": "填空题：用字母表示数",
+        "display_text": "一支铅笔的价钱是![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)元，一块橡皮的价钱是![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)元，买![](https://ali-cdn.actwise.xyz/images/mirrors/f8419f13d90c21a4a59102541a363e084a8aa0615def55b4fa63abd0abfdd45c.png)支铅笔和![](https://ali-cdn.actwise.xyz/images/mirrors/49042bb80cbc183bd084609a3df0b04290c63956bcdda1a3f7a52b72958ac36a.png)块橡皮应付(        )元．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河北保定·开学考试"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_4b616321bdd123aef9ddfd58",
+        "title": "解答题：用字母表示数",
+        "display_text": "已知多项式![](https://ali-cdn.actwise.xyz/images/mirrors/e6c20de5cab5c560898721ce8346c36d6c8a941bc5245d6502d2ac63bc0fb3a2.png)中，四次项的系数为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，多项式的次数为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)，常数项为![](https://ali-cdn.actwise.xyz/images/mirrors/3ee11db68747e7a85f2518afad197a2758f83f342b909af38d7f757f3a8de552.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/e2cd466daf82d422757691ed19856c774cd084cf394295ee6fdfa43b3992c3ab.png)的值分别是点![](https://ali-cdn.actwise.xyz/images/mirrors/f4ad051ac9950c2df7eb2a649bb45be768f6c792be397d659a29d8167b5f71f5.png)在数轴上对应的数，点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)从原点![](https://ali-cdn.actwise.xyz/images/mirrors/4521ba5c648e7ee3fe780b02dc4adc1dc4d47d2e7eaa02d13fdf5d4c69e89c07.png)出发，沿![](https://ali-cdn.actwise.xyz/images/mirrors/2ad425f931f0b24590a0caaf380b0a6dec3b2f0d1ebdd08e4a40521925dc589b.png)方向以1单位![](https://ali-cdn.actwise.xyz/images/mirrors/f3c798d3bcb2ca56745ba4c6ba2486f2ec365d93348d58c5e6aa62d9e1712f30.png)的速度匀速运动，点![](https://ali-cdn.actwise.xyz/images/mirrors/78e372d1361ba449228745375a72e0c879333b33fb4c7e7f71775a327f90d2c6.png)从点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)出发在线段![](https://ali-cdn.actwise.xyz/images/mirrors/46705819659c98531346fea594f891521dac0d1749864a8ba3577269aa4d63fa.png)上向点O匀速运动（点![](https://ali-cdn.actwise.xyz/images/mirrors/9722916db98dfced6cd012e70bf235a37ea22fd939baa707087dab81a722432b.png)分别运动到点C、O时停止运动），两点同时出发．\n(1)分别求![](https://ali-cdn.actwise.xyz/images/mirrors/e2cd466daf82d422757691ed19856c774cd084cf394295ee6fdfa43b3992c3ab.png)的值；\n(2)若点![](https://ali-cdn.actwise.xyz/images/mirrors/78e372d1361ba449228745375a72e0c879333b33fb4c7e7f71775a327f90d2c6.png)运动速度为3个单位![](https://ali-cdn.actwise.xyz/images/mirrors/48202317fd46dca1d7e9c3daef00200c1f082f5a532f8fedd162bfd04f4cf8cd.png)，经过多长时间![](https://ali-cdn.actwise.xyz/images/mirrors/9722916db98dfced6cd012e70bf235a37ea22fd939baa707087dab81a722432b.png)两点相距7个单位长度；\n(3)当点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)运动到线段![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)上时，分别取![](https://ali-cdn.actwise.xyz/images/mirrors/2b45467c18b4cd5e09fae9f0397eabaa87985d51369eba6604b7119468f4f521.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)的中点![](https://ali-cdn.actwise.xyz/images/mirrors/1f36ba5fcf06d1981866620c864827d19c8b815ccb6ff3b9ef0aeb950cdb78a5.png)，试问![](https://ali-cdn.actwise.xyz/images/mirrors/0cc23668e0e030b1d910bd6a621be2ed2c8f5867d42af943051e81036c9bad10.png)的值是否变化，若变化，求出其范围；若不变，求出其值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "几何问题(一元一次方程的应用)",
+            "多项式的项、项数或次数",
+            "动点问题（一元一次方程的应用）"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·江苏连云港·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_566eb67ea0e77aadbddd3bcf",
+        "title": "选择题：用字母表示数",
+        "display_text": "一辆汽车以v千米每小时的速度行驶，从A地到B地需要t小时．若该汽车的行驶速度在原来的基础上增加m千米每小时，那么提速后从A地到B地需要的时间比原来减少（　　）A．![](https://ali-cdn.actwise.xyz/images/mirrors/c13f4c4f081fa70db3e47c2b717bbc1a2635d5fc0c844fd81ff88c1164d1c2ba.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/fa5b3aa51274cbe5e6d370e2c09036b24f5736ae4760f39a30e2b8c97b1437d3.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/cecd4948775201f81f373ff3bffe6884d2d8f0328b9bb19d508fe28b0baed702.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/22c3b54a68838533cd7da101ba4463a4fa8963024c51d64a296e4fa8fa2084b4.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "代数式的概念"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "2023八年级上·全国·专题练习"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2023,
+      "mode": "rds",
+      "normalized_terms": [
+        "利用（特殊)平行四边形的对称性求阴影面积",
+        "用字母表示数"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "圆环面积",
+        "字母表示数",
+        "阴影面积",
+        "含π"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

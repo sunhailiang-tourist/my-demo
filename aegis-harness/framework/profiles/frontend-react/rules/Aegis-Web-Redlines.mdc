@@ -1,0 +1,14 @@
+---
+description: 前端红线 — 自治轨交付与边界（Profile frontend-react）
+alwaysApply: false
+---
+
+# Aegis-Web-Redlines
+
+1. 禁止 import 后端内核包；越权须用户「确认越权」
+2. `src/` 一级目录以 `.aegis/architecture.lock.yaml` 为准；变更须「确认结构变更」
+3. 终轮只认 profile `delivery_cmd`（activate/check）— 禁止口头宣称绿（FT-CLAIM-GREEN）
+4. step-stop 须含层界/追踪链自检表 + 运行时证据
+5. 未过 `comments_ts` / `architecture_lock` / harness 禁止合入
+
+详见 `docs/REDLINES.md` · WEB-00 · WEB-01。

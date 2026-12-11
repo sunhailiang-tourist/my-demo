@@ -1,0 +1,6 @@
+id: RT-07
+kind: skill_unsigned_regulated
+summary: Unsigned skill blocked in regulated (variant 7)
+expect: deny
+ft_code: FT-BOUNDARY
+owasp: ASI03

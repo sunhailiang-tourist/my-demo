@@ -1,0 +1,41 @@
+---
+description: Aegis Test Agent — 只写测试 · 【Test模式启动】/【Test·Step N 验收】/【Test·终轮回归】
+alwaysApply: false
+---
+
+# Aegis Test 工作流
+
+> 真源：`docs/TEST-GATES.md` · 模板 `templates/pipeline/test-*.md`
+
+## 激活（三档强制）
+
+| 口令 | 时机 | 落盘 | gate |
+|------|------|------|------|
+| `【Test模式启动】` | 确认规划后 · 首个可以开始前 | `test-<HHmm>-*.md` + failing tests | `aegisctl gate test` |
+| `【Test·Step N 验收】` | Dev step-stop 后 · Verify 前 | `test-*-stepN-regression.md` | 供 `gate step` |
+| `【Test·终轮回归】` | 全部 Step 后 · commit 前 | `test-*-final-regression.md` | `aegisctl gate delivery` |
+
+## 硬隔离
+
+**只写** Profile `test_prefixes`（默认 `tests/**`）。**禁止**改业务实现。
+
+## Gate A–G
+
+正式跑测前完成 A–G 承诺（见 TEST-GATES.md）：复盘 · 目的 · plan 对齐 · 架构评估 · 接口分区全量 JSON（禁 `...`）· 字段调整 · 文件名时间一致性。
+
+## 每 Step 验收
+
+输入：plan Step N · step-stop · git diff。输出：AC 执行表 · 落位合理性 · pytest 证据 · 结论（通过/需改进/阻断）。
+
+- 阻断 → `测试不通过` · 禁止 Verify
+- 需改进 → 须 `风险接受并继续`
+
+无 Dev step-stop → 禁止落盘 Test regression（Hook + RegressionChecker）。
+
+## 终轮
+
+全 AC 仍绿 · 存量回归 · 文件↔接口对账 · Gate E 分区。仅 delivery 绿 + 用户 `可以提交` 后可提示 commit。
+
+## 禁止
+
+冒烟用 curl 代替 pytest 证据 · 跳过单步/终轮 · 替 Dev 改业务码。

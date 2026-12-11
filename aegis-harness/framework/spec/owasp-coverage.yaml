@@ -1,0 +1,57 @@
+# OWASP Top 10 for Agentic Applications 2026 — 诚实覆盖（Full / Partial / Delegated）
+# 与 owasp-asi-matrix.yaml 互补：matrix=控制映射；本表=承诺强度（禁止虚假 Full）
+version: 1
+updated: "2026-08-03"
+standard: "OWASP Top 10 for Agentic Applications 2026"
+coverage:
+  ASI01:
+    name: Agent Goal Hijack
+    level: Partial
+    aegis: [stamp_vertical_chain, plan_spec, ceremony_tiers]
+    notes: SDLC 目标锁死；运行时 prompt 注入需 Runtime Port / IDE 沙箱配合
+  ASI02:
+    name: Tool Misuse & Exploitation
+    level: Partial
+    aegis: [write_policy, mcp_gateway, interceptor]
+    notes: 工具调用策略与 MCP allowlist；OS 级工具隔离见 Delegated 运行时
+  ASI03:
+    name: Identity & Privilege Abuse
+    level: Partial
+    aegis: [identity_context, halt_resume, agent_role_isolation]
+    notes: 人机双归因 + halt；宿主权限边界需 Runtime Port
+  ASI04:
+    name: Agentic Supply Chain
+    level: Partial
+    aegis: [skill_signing, profile_packs]
+    notes: Skill HMAC + Pack；完整 AIBOM 在 M7
+  ASI05:
+    name: Unexpected Code Execution
+    level: Delegated
+    aegis: [protect_paths, halt, architecture_lock]
+    delegated_to: runtime_sandbox
+    notes: Aegis 拦路径与 halt；代码执行沙箱委托 Cursor/Claude/OS/AGT
+  ASI06:
+    name: Memory & Context Poisoning
+    level: Partial
+    aegis: [evidence_chain, materials_gate, docs_baseline]
+    notes: 材料门与证据链；模型上下文防投毒需运行时
+  ASI07:
+    name: Insecure Inter-Agent Communication
+    level: Partial
+    aegis: [mcp_policy, pdr_audit]
+    notes: MCP 策略与 PDR；信道加密/互认属宿主
+  ASI08:
+    name: Cascading Failures
+    level: Partial
+    aegis: [step_chain, kill_switch]
+    notes: Step 联动与 kill switch；跨 agent 级联需编排层配合
+  ASI09:
+    name: Human-Agent Trust Exploitation
+    level: Full
+    aegis: [verify_gate, claim_green_taxonomy, certify, human_override]
+    notes: Verify/claim-green/人审覆盖记录为本品类核心 Full 能力
+  ASI10:
+    name: Rogue Agents
+    level: Partial
+    aegis: [halt, dual_resume_regulated, redteam_ci]
+    notes: halt/双人 resume/红队；进程级驱逐委托运行时

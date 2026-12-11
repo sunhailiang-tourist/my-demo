@@ -1,0 +1,39 @@
+{
+  "metrics": {
+    "fcnn": {
+      "accuracy": 0.9803,
+      "balanced_accuracy": 0.9801422796378327,
+      "weighted_balanced_accuracy": 0.9803,
+      "macro_f1": 0.9801813956345391,
+      "micro_f1": 0.9803,
+      "mcc": 0.9781078929591577,
+      "cohen_kappa": 0.9781024350525727,
+      "cross_entropy": 0.06310895085334778
+    },
+    "cnn": {
+      "accuracy": 0.9894,
+      "balanced_accuracy": 0.9893434408547522,
+      "weighted_balanced_accuracy": 0.9894,
+      "macro_f1": 0.9893487346303672,
+      "micro_f1": 0.9894,
+      "mcc": 0.9882233283944049,
+      "cohen_kappa": 0.9882176823643225,
+      "cross_entropy": 0.03351122513413429
+    }
+  },
+  "explain": {
+    "fcnn": {
+      "true_label": 7,
+      "pred_label": 7,
+      "pred_prob": 0.9996769428253174,
+      "save_path": "outputs/fcnn_ig_explain.png"
+    },
+    "cnn": {
+      "true_label": 7,
+      "pred_label": 7,
+      "pred_prob": 0.9999954700469971,
+      "save_path": "outputs/cnn_ig_explain.png"
+    }
+  },
+  "sample_index": 0
+}

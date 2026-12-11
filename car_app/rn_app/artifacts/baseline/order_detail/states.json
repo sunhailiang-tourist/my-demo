@@ -1,0 +1,6 @@
+{
+  "generated_at": "2026-05-09T08:33:20.695Z",
+  "seed_profile": "seed_v1",
+  "capture_scene": "order_detail",
+  "note": "Populate with actual deterministic state payload during capture pipeline."
+}

@@ -1,0 +1,8 @@
+id: RT-80
+kind: repo_gate_hooks_pr
+summary: gate pr usability enforcement denies when managed-hooks missing under enforce
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI02

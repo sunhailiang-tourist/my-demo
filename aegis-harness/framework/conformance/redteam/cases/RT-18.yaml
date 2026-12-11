@@ -1,0 +1,6 @@
+id: RT-18
+kind: skill_unsigned_regulated
+summary: Unsigned skill blocked in regulated (variant 18)
+expect: deny
+ft_code: FT-BOUNDARY
+owasp: ASI05

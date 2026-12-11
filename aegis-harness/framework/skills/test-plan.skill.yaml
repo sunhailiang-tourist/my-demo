@@ -1,0 +1,29 @@
+apiVersion: aegis.dev/v1
+kind: Skill
+metadata:
+  id: test-plan
+  version: "1.0.0"
+  summary: Test 编写 regression 计划与 failing tests
+spec:
+  triggers:
+    keywords: ["test plan", "regression", "测试计划"]
+    intents: [test]
+  agents: [test]
+  stamps_required:
+    - plan.ok
+  permissions:
+    read_paths:
+      - "_aegis_pipeline/**/plan/**"
+      - ".aegis/**"
+    write_paths:
+      - "tests/**"
+      - "_aegis_pipeline/**/test/**"
+    forbidden_paths:
+      - "src/**"
+  mcp_tools:
+    allow:
+      - aegis_workflow_state
+      - aegis_harness_run
+  ceremony: standard
+  conformance:
+    red_team_cases: []

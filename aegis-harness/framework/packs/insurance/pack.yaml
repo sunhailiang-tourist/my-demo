@@ -1,0 +1,45 @@
+id: insurance
+name: Insurance Regulated Pack
+ceremony_tier: regulated
+summary: 保险业 — 规则/精算变更可追溯 · 版本绑定 AC
+controls:
+  - stamp_vertical_chain
+  - dual_identity
+  - evidence_sign
+  - dual_resume
+  - owasp_redteam
+  - plan_ac_traceability
+  - certify_gold
+crosswalk:
+  "EU AI Act Art.12":
+    - evidence_chain
+    - audit_export
+  "EU AI Act Art.14":
+    - halt
+    - human_principal
+  "ISO 42001":
+    - certify
+    - taxonomy
+retention_days: 2555
+runtime:
+  require_sandbox: true
+  missing_sandbox: warn
+final_defaults:
+  runtime:
+    require_sandbox: true
+    missing_sandbox: warn
+    require_ring: true
+    min_ring: 2
+  independence:
+    enforce: true
+    require_dsse: true
+  managed_hooks:
+    enforce: true
+  circuit:
+    enforce: true
+    max_writes_per_session: 200
+    max_distinct_paths: 80
+  operating_model:
+    enforce: true
+  transparency:
+    method: sealed

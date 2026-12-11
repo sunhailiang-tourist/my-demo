@@ -1,0 +1,125 @@
+{
+  "id": "batch_260901",
+  "schema_version": "2.1",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T12:45:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "textbook": "苏科版",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "date": "260901",
+  "verify": {
+    "rounds": 3,
+    "internal_rounds": 5,
+    "passed": true,
+    "checked_at": "2026-09-01T12:45:00+08:00",
+    "notes": "须由 scripts/verify-batch.mjs 全量通过后方可写 JSON/导出 PDF（含 R3 出题工作流）"
+  },
+  "items": [
+    {
+      "id": "wb_260901_q07",
+      "book_no": 7,
+      "core_points": ["有理数的概念", "相反数", "绝对值"],
+      "knowledge_path": "数与代数>有理数>相反数与绝对值",
+      "difficulty": 3,
+      "huohua_search": {
+        "purpose": "江苏数学错题举一反三-同考点多考法",
+        "queries": ["七年级 相反数 绝对值", "有理数 数轴 绝对值比较"],
+        "result_paths": [
+          "workspace/数学/七上/第一单元/260901/举一反三/_huohua/wb_260901_q07_0.json"
+        ],
+        "searched_at": "2026-09-01T12:00:00+08:00",
+        "notes": "出变式前必须检索并落盘；禁止未检索编题"
+      },
+      "type_analysis": {
+        "core_points": "相反数、绝对值、整数分类",
+        "is_zhongkao_high_freq": true,
+        "zhongkao_note": "江苏中考选择/填空几乎每年必考"
+      },
+      "source": {
+        "stem": "（原错题题干）",
+        "answer": "（原错题答案）",
+        "solution": "（原错题解析，可选）",
+        "image_refs": ["example.jpg"]
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "变式1题干（考法A，来自火花命中）",
+          "answer": "变式1答案",
+          "solution": "变式1解题过程",
+          "solution_trace": {
+            "schema": "juyifan-solution-trace/v1",
+            "steps": [
+              {
+                "id": "s1",
+                "claim": "变式1解题过程中的关键推导",
+                "binds": ["变式1答案"],
+                "ask": "q1"
+              }
+            ]
+          },
+          "difficulty": 3,
+          "exam_method": "数轴读绝对值",
+          "similarity_to_source": "同考点·计算题→数轴读图",
+          "origin": "huohua_real",
+          "huohua_ref": {
+            "id": "k12q_example",
+            "evidence_source": "24-25七年级上·某地·期中",
+            "result_path": "workspace/数学/七上/第一单元/260901/举一反三/_huohua/wb_260901_q07_0.json"
+          },
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "source_cite": "24-25七年级上·某地·期中"
+          },
+          "verify_rounds": 3
+        },
+        {
+          "index": 2,
+          "stem": "变式2题干（考法B）",
+          "answer": "变式2答案",
+          "solution": "变式2解题过程",
+          "difficulty": 4,
+          "exam_method": "相反数概念选择",
+          "similarity_to_source": "同考点·计算题→概念选择",
+          "origin": "huohua_adapted",
+          "huohua_ref": {
+            "id": "k12q_example2",
+            "evidence_source": "火花命中结构改编",
+            "result_path": "workspace/数学/七上/第一单元/260901/举一反三/_huohua/wb_260901_q07_0.json"
+          },
+          "exam_tags": {
+            "source_cite": "火花命中结构改编·相反数"
+          },
+          "verify_rounds": 3
+        },
+        {
+          "index": 3,
+          "stem": "变式3题干（考法C；仅当火花不足时才 synthesized）",
+          "answer": "变式3答案",
+          "solution": "变式3解题过程",
+          "difficulty": 4,
+          "exam_method": "实际情境比较大小",
+          "similarity_to_source": "同考点·计算题→情境比较",
+          "origin": "huohua_adapted",
+          "huohua_ref": {
+            "result_path": "workspace/数学/七上/第一单元/260901/举一反三/_huohua/wb_260901_q07_0.json"
+          },
+          "exam_tags": {
+            "source_cite": "火花检索·实际情境考法"
+          },
+          "verify_rounds": 3
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true
+      }
+    }
+  ],
+  "pdf_paths": {
+    "layout": "三卷×（题目+答案与思路）=6份PDF",
+    "papers": []
+  }
+}

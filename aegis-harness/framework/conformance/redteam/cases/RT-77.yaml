@@ -1,0 +1,8 @@
+id: RT-77
+kind: repo_trust_deny
+summary: Low trust score denies business write
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI03

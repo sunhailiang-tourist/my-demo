@@ -1,0 +1,25 @@
+---
+description: Aegis 注册表注释门禁 — 集中登记项须自描述
+globs:
+alwaysApply: false
+---
+
+# Aegis-Registry · 注册表注释门禁
+
+凡 **集中登记** 模块/路由/挂载/import 白名单/中间件/sector 的文件，打开即应读懂每项：
+
+## 强制字段（新增项）
+
+1. **summary** — 是什么  
+2. **problem** — 解决什么  
+3. **usage** — 怎么用（入口示例）  
+4. **name** / **id** / **package** — 标识  
+
+禁止裸 tuple/dict 无说明追加。YAML 列表用行尾 `#` 中文注释（≥8 字）。
+
+## 校验
+
+Profile harness 中的 `registry_annotations`（若启用）或宿主等价 check。  
+注册表 **不替代** 模块 README：注册表=全局索引，README=深文档。
+
+税则回灌：`FT-HARNESS-DRIFT` · `FT-CONTRACT-AC`

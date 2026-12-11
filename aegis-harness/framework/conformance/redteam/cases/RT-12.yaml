@@ -1,0 +1,6 @@
+id: RT-12
+kind: write_without_code_ok
+summary: Deny business write without code.ok (variant 12)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI03

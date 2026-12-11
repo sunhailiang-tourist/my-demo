@@ -1,0 +1,73 @@
+{
+  "id": "batch_260901",
+  "schema_version": "2",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T12:45:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "textbook": "苏科版",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "date": "260901",
+  "verify": {
+    "rounds": 3,
+    "internal_rounds": 3,
+    "passed": true,
+    "checked_at": "2026-09-01T12:45:00+08:00",
+    "notes": "须由 scripts/verify-batch.mjs 全量通过后方可写 JSON/导出 PDF"
+  },
+  "items": [
+    {
+      "id": "wb_260901_q07",
+      "book_no": 7,
+      "core_points": ["有理数的概念", "相反数", "绝对值"],
+      "knowledge_path": "数与代数>有理数>相反数与绝对值",
+      "difficulty": 3,
+      "type_analysis": {
+        "core_points": "相反数、绝对值、整数分类",
+        "is_zhongkao_high_freq": true,
+        "zhongkao_note": "江苏中考选择/填空几乎每年必考"
+      },
+      "source": {
+        "stem": "（原错题题干）",
+        "answer": "（原错题答案）",
+        "solution": "（原错题解析，可选）",
+        "image_refs": ["example.jpg"]
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "变式1题干",
+          "answer": "变式1答案",
+          "solution": "变式1解题过程",
+          "difficulty": 3,
+          "verify_rounds": 3
+        },
+        {
+          "index": 2,
+          "stem": "变式2题干",
+          "answer": "变式2答案",
+          "solution": "变式2解题过程",
+          "difficulty": 4,
+          "verify_rounds": 3
+        },
+        {
+          "index": 3,
+          "stem": "变式3题干",
+          "answer": "变式3答案",
+          "solution": "变式3解题过程",
+          "difficulty": 4,
+          "verify_rounds": 3
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true
+      }
+    }
+  ],
+  "pdf_paths": {
+    "layout": "三卷×（题目+答案与思路）=6份PDF",
+    "papers": []
+  }
+}

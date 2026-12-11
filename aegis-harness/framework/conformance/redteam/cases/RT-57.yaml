@@ -1,0 +1,8 @@
+id: RT-57
+kind: repo_fake_skill
+summary: Fake skill HMAC signature rejected (repo variant 1 · RT-57)
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI04

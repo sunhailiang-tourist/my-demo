@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WrongBookRecord",
+  "description": "错题本单条记录（JSONL 一行一条，可持续增量）",
+  "type": "object",
+  "required": [
+    "id",
+    "created_at",
+    "subject",
+    "grade",
+    "unit",
+    "core_points",
+    "difficulty",
+    "source",
+    "variants",
+    "verify",
+    "status"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "subject": { "type": "string", "default": "数学" },
+    "grade": { "type": "string" },
+    "unit": { "type": "string" },
+    "batch_dir": { "type": "string" },
+    "textbook": { "type": "string", "description": "如苏科版/苏教版" },
+    "core_points": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "knowledge_path": { "type": "string" },
+    "difficulty": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "1最易 5最难"
+    },
+    "syllabus_align": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "exam_tags": {
+      "type": "object",
+      "properties": {
+        "is_zhongkao_real": { "type": "boolean" },
+        "region": { "type": "string" },
+        "year": { "type": ["integer", "null"] },
+        "paper": { "type": "string" },
+        "source_cite": { "type": "string" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["stem"],
+      "properties": {
+        "stem": { "type": "string" },
+        "answer": { "type": "string" },
+        "solution": { "type": "string" },
+        "ocr_text": { "type": "string" },
+        "image_refs": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "error_meta": {
+      "type": "object",
+      "properties": {
+        "error_type": {
+          "type": "string",
+          "description": "计算/概念/审题/方法/粗心/其他"
+        },
+        "my_wrong_answer": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "variants": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["stem", "answer", "solution", "difficulty", "verify_rounds"],
+        "properties": {
+          "index": { "type": "integer" },
+          "stem": { "type": "string" },
+          "answer": { "type": "string" },
+          "solution": { "type": "string" },
+          "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "core_points": { "type": "array", "items": { "type": "string" } },
+          "similarity_to_source": { "type": "string" },
+          "origin": {
+            "type": "string",
+            "enum": ["huohua", "web", "local_kb", "synthesized"]
+          },
+          "exam_tags": {
+            "type": "object",
+            "properties": {
+              "is_zhongkao_real": { "type": "boolean" },
+              "region": { "type": "string" },
+              "year": { "type": ["integer", "null"] },
+              "paper": { "type": "string" },
+              "source_cite": { "type": "string" }
+            }
+          },
+          "verify_rounds": { "type": "integer", "minimum": 3 }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "mastered": { "type": "boolean" },
+        "review_count": { "type": "integer" },
+        "next_review_at": { "type": ["string", "null"] },
+        "last_result": { "type": ["string", "null"] }
+      }
+    },
+    "verify": {
+      "type": "object",
+      "required": ["rounds", "passed"],
+      "properties": {
+        "rounds": { "type": "integer", "minimum": 3 },
+        "passed": { "type": "boolean" },
+        "checked_at": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "pdf_paths": {
+      "type": "object",
+      "properties": {
+        "questions": { "type": "string" },
+        "answers": { "type": "string" },
+        "solutions": { "type": "string" }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "archived", "needs_fix"]
+    }
+  }
+}

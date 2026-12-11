@@ -1,0 +1,41 @@
+# 双轨 monorepo 示例（复制为宿主 .aegis/config.yaml 后按需改 paths）
+#
+# 用法：
+#   aegisctl gate status                  # default_lane
+#   aegisctl --lane frontend gate status
+#   aegisctl --lane backend gate step --step 1
+
+pipeline_dir: _aegis_pipeline
+profile: manufacturing
+cli_name: aegisctl
+default_lane: backend
+
+lanes:
+  backend:
+    pipeline_dir: _aegis_pipeline
+    profile: manufacturing
+    paths:
+      business_prefixes:
+        - "src/server/"
+        - "src/integration/"
+      test_prefixes:
+        - "src/tests/"
+      business_extensions:
+        - ".py"
+        - ".sql"
+  frontend:
+    pipeline_dir: _web_pipeline
+    profile: frontend-react
+    depends_on: [backend]
+    require_stamps: [materials.ok]
+    paths:
+      business_prefixes:
+        - "src/apps/"
+      test_prefixes:
+        - "src/apps/"
+      business_extensions:
+        - ".ts"
+        - ".tsx"
+        - ".js"
+        - ".jsx"
+        - ".css"

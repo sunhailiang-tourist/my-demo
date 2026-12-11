@@ -1,0 +1,465 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2024
+    },
+    "query": "七年级 整式加减 化简求值 差与x无关",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-6f0a81a9511ff6763bc5472f834dd1e7",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_00c9e8a35730e282dd6c36b7",
+        "title": "解答题：分式化简求值",
+        "display_text": "先化简， 再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/5237457a0603c290923600061484961531a41179220fd7eff64ca85d13387857.png)![](https://ali-cdn.actwise.xyz/images/mirrors/61fd462986c8c4a7d09d46cd971b1b1e8d35410bd422c07fc58725be88141844.png) 其中![](https://ali-cdn.actwise.xyz/images/mirrors/8af406a5331387b0c430ce89ae43fe16dcbca26ead258c473e275fc879024451.png)![](https://ali-cdn.actwise.xyz/images/mirrors/88ac32155d5d3ad4eb71a9d6526a92133000b2caf0fab4182876be4a91b3a53e.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "分式化简求值",
+            "已知字母的值，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级下·福建厦门·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_02d7e963764890181e5465e6",
+        "title": "解答题：分式化简求值",
+        "display_text": "先化简，再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/26bbf6005f3f6ef9002b1813b78b15b4b2b7287e770597bd3a8db5d48ec68915.png)的值，其中![](https://ali-cdn.actwise.xyz/images/mirrors/dbd77daca4fa721353b8dce963ea872e51ea6851a4913fcbe897411390c181dd.png)．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "分式化简求值",
+            "已知字母的值，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·黑龙江哈尔滨·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_034735c20beff90a5147b22a",
+        "title": "解答题：分式化简求值",
+        "display_text": "已知![](https://ali-cdn.actwise.xyz/images/mirrors/51a368d89cb761e99d6d9771bda87499b4e566d8eccd77df63efb6782f76c51a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/15fd49e1f5e3ca97cf43873a9a85cf10e1ce55b39029e18dac4de65dca0c4ae2.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/4c30ccd96aa8b3b85ce7d46ce816c50697627c3e35dd01b015be7b3b33c681ff.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "分式化简求值",
+            "已知条件式，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·山东日照·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_036797f02b06c3798313bf5e",
+        "title": "解答题：整式的加减中的化简求值",
+        "display_text": "已知![](https://ali-cdn.actwise.xyz/images/mirrors/cfa17f01a7efa00c93d0973049100abcc1b0cee170bc660e7b94a117bb16cf9b.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/33fe0786f1cb521ae6e7006472eef5bc1eb8332fe341b683ae0122068f2c87ef.png)，\n(1)当![](https://ali-cdn.actwise.xyz/images/mirrors/c936094e6a59d5325f157679b66fe94190b8a4cf4b44e172d7a973e296395ae7.png)的值与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的取值无关，求![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的值；\n(2)在（1）的条件下，求：![](https://ali-cdn.actwise.xyz/images/mirrors/19748d6461d29432e196a093b3501d89a8c37277a00a9122310a8735e20f3bf1.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式的加减中的化简求值",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·重庆巴南·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_03d80b31bb82a95cf241cf82",
+        "title": "解答题：分式化简求值",
+        "display_text": "先化简，再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/22b251c4402680bf5f83dd90630189f5657e25bd348a62813dd5cd5fa25aaa03.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/36fca9a6e9dc8c54e21a181d6cfc516dc922ec857a5acbec2552473834bc859d.png)．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "分式化简求值",
+            "已知字母的值，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024·广东云浮·一模"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_04ab8cd93377a07a3736b5fe",
+        "title": "解答题：列代数式",
+        "display_text": "甲、乙两种型号长方体纸盒，尺寸如下（单位：![](https://ali-cdn.actwise.xyz/images/mirrors/7f80ad29ee462909741b6248d7a3106b4216773684b392041064115479110b54.png)）长宽高甲型纸盒![](https://ali-cdn.actwise.xyz/images/mirrors/603b6ac55586ea1948c8b6dc4f501a604d9d1ad1f4cb60255bdb566d7626ad94.png)![](https://ali-cdn.actwise.xyz/images/mirrors/4ef0143c92354b7e7400dea211a41f6ac398b89968f95188aada81da15b28293.png)![](https://ali-cdn.actwise.xyz/images/mirrors/1b5d9daa8594d51f809ff3d664666c37a3267d5ce00a561809de503adaba74de.png)乙型纸盒![](https://ali-cdn.actwise.xyz/images/mirrors/f9e1efeb6554d9787ebf08df11a4c9693383f980f6fac5a841e6cd45c84427aa.png)![](https://ali-cdn.actwise.xyz/images/mirrors/fad6d3605c5e95f92f7a87fb6a727c8ae76bfb386d2b889de045f28778760778.png)![](https://ali-cdn.actwise.xyz/images/mirrors/cb3195d173d6d6cf4aed9add3e4e261d4f65f0947ac1bec303e186cc5e47e41e.png)(1)做甲、乙两种型号长方体纸盒各一个分别用料多少平方厘米？\n(2)做10个甲型长方体纸盒的用料为![](https://ali-cdn.actwise.xyz/images/mirrors/9e99d347393edeabedf311ea33d7dfffc1a85746f0a4f404a01a7b779a711770.png)，做9个乙型长方体纸盒的用料为![](https://ali-cdn.actwise.xyz/images/mirrors/3668f5a0093b931cb9f5919b4185ec1af484b8b776f98bd16b751608b47895ca.png)，当![](https://ali-cdn.actwise.xyz/images/mirrors/44fcde704f163ff06a416df4d7f1c87b35b1a77095f5c18c6b19808e31856b43.png)时，比较![](https://ali-cdn.actwise.xyz/images/mirrors/10619dabe553c9b805fba04a46437053cb03fdf9da769b9ee55767bbc54165db.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/9a92dff396654207326fd0116afb13ff06252deaf65cbe1e1c4e0dcd3fd76322.png)的大小；\n(3)若各做一个甲、乙两种型号长方体纸盒的用料之差与长的大小无关，试探究b与c之间的大小关系．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "列代数式",
+            "整式加减中的无关型问题",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·四川·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_05f831cd321c5bae9ce8c756",
+        "title": "解答题：分式化简求值",
+        "display_text": "先化简，再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/1407aa6e654bf0582d5edf284b436e7624f2336eb3e4104e314188fddf58fc1a.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/36fca9a6e9dc8c54e21a181d6cfc516dc922ec857a5acbec2552473834bc859d.png)．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "分式化简求值",
+            "已知字母的值，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·吉林长春·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0602d39a485931ca929a33b7",
+        "title": "解答题：分母有理化",
+        "display_text": "阅读下列材料，然后回答问题．\n学习数学，最重要的是学习数学思想，其心一种数学思想叫做换元的思想，它可以简化我们的计算，比如我们熟悉的下面这个题：已知![](https://ali-cdn.actwise.xyz/images/mirrors/719e751b06fe47e18190d96677ab5bdc410036ebfbb02833725796b2297f062a.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/9eba3afb3261cdbe5a51a192e1df990bf3b800ba9e3afdf962ed5ed16b95c890.png)我们可以把![](https://ali-cdn.actwise.xyz/images/mirrors/6553e0dd51c5db87bc2d724f2478867c069796046487d67e868ff18f066309e1.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/68c3635f6337239ff72c7729a254c329de5dc2d206e5dc7fe58ce7faee2d45f6.png)看成是一个整体，令![](https://ali-cdn.actwise.xyz/images/mirrors/1805993818aa290e2771cab62d691671a5e70a709198f6d57a673c8f2e914d46.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/9adae278c3e0fbb557c4111c557a11cf2a57e3fc85233b63f4ee2f98f5ba432e.png)这样，我们不用求出a，b，就可以得到最后的结果．\n(1)计算：![](https://ali-cdn.actwise.xyz/images/mirrors/b8dad49436366bc363961ca4411528dbeca870ad9ca615486af578b36e116a6c.png)\n(2)m是正整数，![](https://ali-cdn.actwise.xyz/images/mirrors/a0a77dbbf7cf690be244fe919a6dd283e9e74b6973b2c408d6075b74ceb3380c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/bf231f0962700bb435063da21621a0cede7dd6004c3cb75011726a10ce58e6c7.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/ef738ee89e41a46d6660491230e78a4f65340d543619c8e8ece8b9ea4c9dd903.png)，求m．\n(3)已知![](https://ali-cdn.actwise.xyz/images/mirrors/55baa195624b27f47c88735d524ea883fac42fb71fbba09b73f31a2f523fd04e.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/0e5afb9e2a658dcbd6375780aff6633916d9e3d766a40b8ecce437bbf0029a6e.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "分母有理化",
+            "已知字母的值，化简求值",
+            "已知条件式，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·四川成都·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_082cff0c45d299f3f610a349",
+        "title": "解答题：整式的加减中的化简求值",
+        "display_text": "阅读与思考：在某些数学问题中，我们经常要比较两个数或代数式的大小，解决问题的方法一般都是进行一定的转化，其中“作差法”就是常用的转化方法之一．作差法：通过作差、变形，利用差的符号确定它们的大小．\n对于任意的两个代数式![](https://ali-cdn.actwise.xyz/images/mirrors/c8e51573d0435da3258600afd8383253feb275190dc8bcbaa1217d010a20c350.png)要比较大小，只要计算![](https://ali-cdn.actwise.xyz/images/mirrors/a33fb6ec7075286ec0cae905698a01b8b272b266e2502b90471dba683da55aad.png)的值，即若![](https://ali-cdn.actwise.xyz/images/mirrors/434735f85b2f79f4111e1e79ee66f056c11fd8e2db3c7be0ba8faf2a4d6b5de8.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/e84ac9051436d6dd3bfc8fe1991e8322bbf859cf245f813842a74f37174f9a57.png)；\n若![](https://ali-cdn.actwise.xyz/images/mirrors/62fe515fe60e8935d06940a94b6b9de94d6889154c166cb8249960d3b292ec1d.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/4f0fa159b1edda33c430f004c25e015192b44a793e377a704871f22a1d23b39c.png)；若![](https://ali-cdn.actwise.xyz/images/mirrors/2ff35d95f5a8b7d579522d823690633b8c563da5d362eba52da7dfba057b6b63.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/f440aac52ed6c302789d7a445d16446abcf1298a086377317cd0579871355a2e.png)．反过来也成立．解决问题：例如比较![](https://ali-cdn.actwise.xyz/images/mirrors/6452d186c14d6b075d94936c89d826fd8e46debdfaf4127bba7537a330e7f3ec.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/7ae20addc53879d7b7d9b2e4a179687a4ab6f859b3c7bfc23bebdc9ee4de8c4e.png)的大小，我们可以用![](https://ali-cdn.actwise.xyz/images/mirrors/f6bfa875008a31c7dbda8c716a6487b4d20b5db4d8d82b363d3bc07d756be5e6.png)，即![](https://ali-cdn.actwise.xyz/images/mirrors/b5395ccefe3d76116e8a4f951fcc67e65d69871c0031c74e96155c070bfab10b.png)．\n依据上面的方法，完成下列问题：\n(1)比较大小：![](https://ali-cdn.actwise.xyz/images/mirrors/af3b355c44359dc3a9c297ca21cd115381e02b5547aa070425b1ca10e1fa54c8.png)          ![](https://ali-cdn.actwise.xyz/images/mirrors/ca30e170f3faab8d1704f39a03fb7322698a17396e04ac19234d73200425e6f7.png)；（填“![](https://ali-cdn.actwise.xyz/images/mirrors/b34f8778d86fe3bd2cf4eab517c92c2a1115bff94ab914016408f79a8510c3a2.png)”“![](https://ali-cdn.actwise.xyz/images/mirrors/0e060c93325521c2b7b630063bf7bd9458011b9174902875bad2039301576789.png)”或“![](https://ali-cdn.actwise.xyz/images/mirrors/f0874726a3eec1b60320b76d8112551d0ebbc31b1e047de75f9ff3c00c5e2107.png)”）\n(2)已知有理数![](https://ali-cdn.actwise.xyz/images/mirrors/ce56eef634ecc9f500efca15f36da0ce5a8c75d5b484a255d811fcd0f6c73369.png)在数轴上的位置如图所示：![](https://ali-cdn.actwise.xyz/images/mirrors/fdb1ce19fd287cc86b85051139a36ef8eeaa64e777e96e5c3603a4b94448a61b.png)\n①则![](https://ali-cdn.actwise.xyz/images/mirrors/117e99ad045e47a93bd2a370d2307128f10618f886d66660cee1ed47073e7b66.png)          ![](https://ali-cdn.actwise.xyz/images/mirrors/39eb43acd4b19e699fd920d7ccc7508a5ac80a5bc090b4abb60bf16994cf97a7.png)；（填“![](https://ali-cdn.actwise.xyz/images/mirrors/b34f8778d86fe3bd2cf4eab517c92c2a1115bff94ab914016408f79a8510c3a2.png)”“![](https://ali-cdn.actwise.xyz/images/mirrors/0e060c93325521c2b7b630063bf7bd9458011b9174902875bad2039301576789.png)”或“![](https://ali-cdn.actwise.xyz/images/mirrors/f0874726a3eec1b60320b76d8112551d0ebbc31b1e047de75f9ff3c00c5e2107.png)”）\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/f497b252ad5820faedeae713e4904df35e79dd28ba7a64f54ec47352b6c19914.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/b0aead5d33702470f56057d038dbe7d20a54d8bb2f1312045aba74847b299aab.png)，用作差法比较代数式![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/48df2707e44036440172c13bee2e66e629d840a712adf2e80dd2f2324c0002e8.png)的大小；并结合数轴自行赋予![](https://ali-cdn.actwise.xyz/images/mirrors/ce56eef634ecc9f500efca15f36da0ce5a8c75d5b484a255d811fcd0f6c73369.png)合适的值，求出![](https://ali-cdn.actwise.xyz/images/mirrors/cff162f966521ac9d42ddcc52d1232c05e0a541eaac0213c04924879c297cf05.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式的加减中的化简求值",
+            "整式加减的应用",
+            "有理数大小比较"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·河南安阳·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0a2ae0d45560ce644c37ed32",
+        "title": "解答题：新定义下的实数运算",
+        "display_text": "定义：形如![](https://ali-cdn.actwise.xyz/images/mirrors/dda74f193a0b9a974045bf231f4e6422edaa3eb9eb79bf811ae25d3e8b49f8b6.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/41b38ad2d1e139c1415064615acc77795d9be8b0335f7cdecba1aaba261be0e2.png)的两个实数，叫做共轭实数，其中![](https://ali-cdn.actwise.xyz/images/mirrors/199e575298b6326ffae467a41969d55a8ec95942eda922caa9fe6d907e40abec.png)为有理数且![](https://ali-cdn.actwise.xyz/images/mirrors/80fc5a8295b7e06bae3550945387e24b1cb3639accb16e73f73b8c12f06e7440.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)为正整数且开方开不尽．\n(1)请你写出一对共轭实数：________和__________；\n(2)共轭实数都是无理数，但它们的和与积都是有理数．请计算（![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)）中你写出的一对共轭实数的和与积；\n(3)已知![](https://ali-cdn.actwise.xyz/images/mirrors/9a6ef29d7e7d0d257b933ce29f284a25e554865d477f5dddf8ca176dfb69b78f.png)，求代数式![](https://ali-cdn.actwise.xyz/images/mirrors/0605dfb4f1c00427b60b3b8b62d6bdabf8aa2ad986f35640dda32a9044f745d9.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "新定义下的实数运算",
+            "分式化简求值",
+            "二次根式的乘法",
+            "二次根式的加减运算",
+            "已知字母的值，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·山东青岛·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0a6214a1f9594610778ffbff",
+        "title": "解答题：有理数的乘方运算",
+        "display_text": "已知：![](https://ali-cdn.actwise.xyz/images/mirrors/1eb0c071bfd7b3bc8840ff49577006b00aa2c157e009056ad6670cad24bca722.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/297f78d08fde90e1d0f0335b29762b51e62781b46bce435441c807f658813fd4.png)．\n(1)若![](https://ali-cdn.actwise.xyz/images/mirrors/f9d24631dfb6e6fb0f0f116ce8c365ce1e1acbaa3e50e65c486558458be9c936.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/56176971cffa98a387805443ff748f637d1e116ef1348df51cb814a08aa8deaf.png)的值；\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/56176971cffa98a387805443ff748f637d1e116ef1348df51cb814a08aa8deaf.png)的值与y的取值无关，求x的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "有理数的乘方运算",
+            "绝对值非负性",
+            "整式的加减中的化简求值",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·江苏泰州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0aabcba924a7204a981654b2",
+        "title": "解答题：列代数式",
+        "display_text": "窗户的形状如图1所示（图中长度单位：![](https://ali-cdn.actwise.xyz/images/mirrors/a68a14ba6fc723e17bed3f2e112a59422043a10dd55d796cbfaeb6b76b1027a8.png)），其上部是半圆形，下部是长为![](https://ali-cdn.actwise.xyz/images/mirrors/945eb25b6bc008f728a261a20f69c31a5483a13f5ebc75619016a979a1f0a1da.png)，宽为![](https://ali-cdn.actwise.xyz/images/mirrors/a7cc7eb3d140fa03144307c49378a50ac9cc2e9011f69f4bfb97bc56b518d745.png)的四个小长方形．![](https://ali-cdn.actwise.xyz/images/mirrors/ede7543c6016c2f39f7d3cb034ee412c0fd7847b3d5f4a73c8ea81cdd122798a.png)\n(1)窗户的面积为______![](https://ali-cdn.actwise.xyz/images/mirrors/7bcd0f4b19b69cff22f9718c5b0d0cb17ec85b8849eb8f1e0d54a224706e3ac0.png)，窗户的外框（如图2）总长为______ ![](https://ali-cdn.actwise.xyz/images/mirrors/a68a14ba6fc723e17bed3f2e112a59422043a10dd55d796cbfaeb6b76b1027a8.png)；（结果保留![](https://ali-cdn.actwise.xyz/images/mirrors/a5a80dca16886cd2bafa98a58f5183c191cab3c11f43e6b68256b431e3bd90cd.png)）\n(2)现要在窗户上安装玻璃（窗户的内框虚线部分忽略不计）．若玻璃每平方米![](https://ali-cdn.actwise.xyz/images/mirrors/083ef30660f91390b195e429f9eefd91e648c22c2391a3f3a3a20d1bd6795965.png)元，窗户外框每米![](https://ali-cdn.actwise.xyz/images/mirrors/fb0b529e615f7634be996c7f62288bdfb38aeb87795516ec9ef3d534a36aaf0a.png)元．\n①若![](https://ali-cdn.actwise.xyz/images/mirrors/47bb961489e10f8fc97d30157d1cb29650807ac7c8ac86a11bd53e9478743dae.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1e5e180b33d8b62d7314f2cf2bf9629bbdf7624a6eee3f38f1d3d76d47ef219b.png)，制作这样一个窗户共需费用多少元（![](https://ali-cdn.actwise.xyz/images/mirrors/a5a80dca16886cd2bafa98a58f5183c191cab3c11f43e6b68256b431e3bd90cd.png)取整数）？\n②设窗户的外框与玻璃的费用差为![](https://ali-cdn.actwise.xyz/images/mirrors/f56dd752a821d71804384478e8ae89de6c671e0bd177aa30783a47b5e3f3ebac.png)元，当![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的长度发生变化时，![](https://ali-cdn.actwise.xyz/images/mirrors/f56dd752a821d71804384478e8ae89de6c671e0bd177aa30783a47b5e3f3ebac.png)的值保持不变，直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的值为______．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "列代数式",
+            "已知字母的值 ，求代数式的值",
+            "整式加减中的无关型问题",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·湖北恩施·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0b78c5943f05c23fb8797073",
+        "title": "解答题：整式加减中的无关型问题",
+        "display_text": "阅读理解：\n已知![](https://ali-cdn.actwise.xyz/images/mirrors/c48a9378130bfe6006b765b0cf2ed5de054dece4b36ae4f0cbd7f639283daa06.png)；若A的值与字母x的取值无关，则![](https://ali-cdn.actwise.xyz/images/mirrors/4e05b9f2f36555a19750e1035cc09ce31abe95648fd12ebbd32015080867d9b6.png)，解得![](https://ali-cdn.actwise.xyz/images/mirrors/348f84643ca8aac53afd4ceeefe7b61b67cae6d2aee6d0bafa5fa02f84bf450c.png)．\n∴当![](https://ali-cdn.actwise.xyz/images/mirrors/348f84643ca8aac53afd4ceeefe7b61b67cae6d2aee6d0bafa5fa02f84bf450c.png)时，A的值与字母x的取值无关．\n知识应用：\n（1）已知![](https://ali-cdn.actwise.xyz/images/mirrors/2f7f07ba9ddabbd56efc2a147e57a431d85883163a55f0b8ab84a7fa1951a57e.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1c98bde38a1afbe44f2b61fe62150f024ebca352c239c298fc9e9d354b9a409c.png)．若![](https://ali-cdn.actwise.xyz/images/mirrors/8e579cffe069f663541529aff8ae6e7031d08be5ba586d13ab399996e6bb4edb.png)的值与字母m的取值无关，求x的值；\n知识拓展：\n（2）春节快到了，某超市计划购进甲、乙两种羽绒服共20件进行销售，甲种羽绒服每件进价700元，每件售价1050元；乙种羽绒服每件进价500元，销售利润率为60%．购进羽绒服后，该超市决定：每售出一件甲种羽绒服，返还顾客现金a元，乙种羽绒服售价不变．设购进甲种羽绒服x件，当销售完这20件羽绒服的利润与x的取值无关时，求a的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式加减中的无关型问题",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·广东茂名·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0b917f149439f434dfb940f8",
+        "title": "解答题：整式的加减运算",
+        "display_text": "已知![](https://ali-cdn.actwise.xyz/images/mirrors/d6b1cc738a0c8e71e45caea3a875a05fa89da936b213fbf271890384e833c8e7.png)．\n(1)化简：![](https://ali-cdn.actwise.xyz/images/mirrors/1c6abc6f2649110498d96e7d4dfce60abed2858d0ef9d96b06351630b5c2473c.png)；\n(2)若3![](https://ali-cdn.actwise.xyz/images/mirrors/842a3211c7ed12ecec3e27b3fcb85c887fed7b1c77d2113e17c1182e302442d1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/ee4b8219d5ae9cc3267ccb129221044b14b538ed4cd416351ee7e02288f6090d.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/1c6abc6f2649110498d96e7d4dfce60abed2858d0ef9d96b06351630b5c2473c.png)的值；\n(3)若![](https://ali-cdn.actwise.xyz/images/mirrors/1c6abc6f2649110498d96e7d4dfce60abed2858d0ef9d96b06351630b5c2473c.png)的值与![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的取值无关，求此时![](https://ali-cdn.actwise.xyz/images/mirrors/1c6abc6f2649110498d96e7d4dfce60abed2858d0ef9d96b06351630b5c2473c.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式的加减运算",
+            "整式的加减中的化简求值",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·江苏南通·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0ca96d0eef82c036aea3bb4e",
+        "title": "解答题：分式化简求值",
+        "display_text": "已知![](https://ali-cdn.actwise.xyz/images/mirrors/66915eb966099505040831c29595da627d18ba81c5d5c852f187d5a09b7c3789.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/df3571c638bf35c197da080b9bdb6bcda711106fde49de524aa2a86f73a5e53d.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/7c8dc2f4e4eb0abca4262995e07ba18757d2d52d4ac77f1c7c1cc335c64fdde4.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/84332e83ae742334f4ab686418fb4bdc4d070bbe691e53d9e3a166bd32509d9a.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "分式化简求值",
+            "已知字母的值，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级上·湖南衡阳·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0ced6c165b21a04178c90271",
+        "title": "解答题：整式的加减中的化简求值",
+        "display_text": "已知多项式![](https://ali-cdn.actwise.xyz/images/mirrors/4850cf52b147e4ca7f8e5f2ea0d517ea85e71484bee404d8dff30f63b23db125.png)的值与字母![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的取值无关．\n(1)求![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的值；\n(2)求多项式![](https://ali-cdn.actwise.xyz/images/mirrors/cfcc09d20591b6e89e55ac44e336cf8fef253b8740617dcc6788958368c6eb2b.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式的加减中的化简求值",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024七年级上·全国·专题练习"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0dfb800cb91d79f9e3a58a44",
+        "title": "解答题：整式的加减中的化简求值",
+        "display_text": "（1）先化简再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/4c48fcf98d9fffb5686a8e63f9d1be0a89bfc96cb60c6afb2153826c50632bb4.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/365014311f0ed1db0a1df272150c380b319ab3f3cddbc24f4a1318183824fb97.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/8a0994769b9cd4c23b90f49b0426eb6e02a6ee1d08c7cbfec35d6872be00b33b.png)．\n（2）已知代数式![](https://ali-cdn.actwise.xyz/images/mirrors/f438903a68541a175d8e29348d34ac424a99b543758ce98f2627a770a6e43da7.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2457e527317057d171512f90569899b1c3dd3d6060d374b1acad87d7412d17cc.png)．\n①求![](https://ali-cdn.actwise.xyz/images/mirrors/9cafdbeb812697e1971cbdcef71fc076570d3e452bc2203a6e0dbdede5f8aea0.png)．\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/aefe5fa2cf67fa5cda08fc6e5b254f6a525c15b13a823dbf05b74b0d5980b512.png)的值与![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的取值无关，求![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式的加减中的化简求值",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·天津南开·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0ef86fdad7d21748cc7ad22c",
+        "title": "解答题：分式化简求值",
+        "display_text": "下面是某同学化简![](https://ali-cdn.actwise.xyz/images/mirrors/60fea5c95b1a83c70b165a06330b85bff686b4db4ff63c21dbb6e1fb32bea648.png)的过程：\n解：![](https://ali-cdn.actwise.xyz/images/mirrors/60fea5c95b1a83c70b165a06330b85bff686b4db4ff63c21dbb6e1fb32bea648.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/179d4626dbd165421fde2edacce16c6dba64e38f389cb46cc43fd59d4861b74f.png)…………第①步\n![](https://ali-cdn.actwise.xyz/images/mirrors/d89a01421094aed2387cc532b44c16ef76890203d70919beb1ce8af949f32fa7.png)…………第②步\n![](https://ali-cdn.actwise.xyz/images/mirrors/ae06dcfde02f15c92c98309c18324aeb9ad5486568c4395db01f3a441f387b25.png)…………第③步\n(1)该同学的解答过程中，从第______步开始出现错误；（填序号）\n(2)写出正确的化简过程，并求出当![](https://ali-cdn.actwise.xyz/images/mirrors/bae42bb47b8026643031ddbf702bac95319075972da6ae3fe4ee5f503bff31e8.png)时，该代数式的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "分式化简求值",
+            "已知字母的值，化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·贵州铜仁·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0f2c679a7f61186fc6113614",
+        "title": "解答题：去括号",
+        "display_text": "下面是小明同学进行整式化简的过程，请认真阅读并完成相应任务．\n![](https://ali-cdn.actwise.xyz/images/mirrors/b581acce63d90916b51e349469578552b4443aa1558532d2a148cc0ad0470434.png)．\n![](https://ali-cdn.actwise.xyz/images/mirrors/a93a4bfd3893e397c386561bada7d4c74d7c1f63b8ee88a753e73db499ef940e.png)                                 第一步\n![](https://ali-cdn.actwise.xyz/images/mirrors/4279bb9eb8e4d20a40c0a32eae995533ec8ef6f5a0fc89c45dfd4542574508a1.png)                           第二步\n![](https://ali-cdn.actwise.xyz/images/mirrors/3a8a8e0e0afd4720f1ac5623e93ec94cabdd862889822abf831a8cdbe90bc27f.png)．                                        第三步\n任务：\n(1)以上化简步骤中，第一步主要依据的运算律是______________．\n(2)以上化简步骤中，第______________步开始出现错误，这一步错误的原因是______________．\n(3)请写出该整式正确的化简过程，并计算当![](https://ali-cdn.actwise.xyz/images/mirrors/ef8765b9b1969a630911bd85a2bbe0899dd4053984b2cc9252899b6db456e1b1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/546e4c9612c003dd1b4ae8233347d5fa89e9aba04b07919015dd88a705f937da.png)时的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "去括号",
+            "整式的加减中的化简求值",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·山西长治·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_10061f55c56bfb5114702602",
+        "title": "解答题：整式的加减运算",
+        "display_text": "已知代数式![](https://ali-cdn.actwise.xyz/images/mirrors/c1778a63be3ecda5349ec17ae0e037f6f7172ce792119e72a5c868ea09abbe08.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/71940f0f3a1b24a5b215c57a5fb1b6e1248e62c53a7c9be9071a3fa13f972773.png)．\n(1)求![](https://ali-cdn.actwise.xyz/images/mirrors/4b05d216f79c76ccec9438de6d250e33d1bfafc40372c5e4be59df988125b52c.png)；\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/ed5726ebf9582472c2419d0ee68b76cd660d9908eadf9facf0d848e8e3862496.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/4b05d216f79c76ccec9438de6d250e33d1bfafc40372c5e4be59df988125b52c.png)的值；\n(3)若![](https://ali-cdn.actwise.xyz/images/mirrors/4b05d216f79c76ccec9438de6d250e33d1bfafc40372c5e4be59df988125b52c.png)的值与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的取值无关，求![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式的加减运算",
+            "绝对值非负性",
+            "整式的加减中的化简求值",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·广东东莞·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2024,
+      "mode": "rds",
+      "normalized_terms": [
+        "二次根式的化简求值",
+        "分式化简求值",
+        "多项式乘多项式——化简求值",
+        "已知字母的值，化简求值",
+        "已知条件式，化简求值",
+        "整式加减中的无关型问题",
+        "整式加减的应用",
+        "整式的加减中的化简求值"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "整式加减",
+        "化简求值",
+        "差与x无关"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+id: manufacturing-regulated
+name: Manufacturing Regulated Pack
+ceremony_tier: regulated
+summary: 制造 / OT-IT 边界 · 工艺参数高风险路径 · 叠加 manufacturing profile
+controls:
+  - stamp_vertical_chain
+  - dual_identity
+  - evidence_sign
+  - architecture_lock
+  - import_boundaries
+  - owasp_redteam
+  - certify_gold
+recommended_profile: manufacturing
+crosswalk:
+  "ISO 27001":
+    - architecture_lock
+    - audit_export
+  "IEC 62443 (optional)":
+    - path_policy
+    - halt
+  "EU AI Act Art.14":
+    - halt
+    - dual_resume
+retention_days: 2555
+runtime:
+  require_sandbox: true
+  missing_sandbox: warn
+final_defaults:
+  runtime:
+    require_sandbox: true
+    missing_sandbox: warn
+    require_ring: true
+    min_ring: 2
+  independence:
+    enforce: true
+    require_dsse: true
+  managed_hooks:
+    enforce: true
+  circuit:
+    enforce: true
+    max_writes_per_session: 200
+    max_distinct_paths: 80
+  operating_model:
+    enforce: true
+  transparency:
+    method: sealed

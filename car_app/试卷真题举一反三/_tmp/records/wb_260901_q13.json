@@ -1,0 +1,123 @@
+{
+  "id": "wb_260901_q13",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T12:45:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "textbook": "苏科版",
+  "core_points": [
+    "有理数加减",
+    "省略括号和加号"
+  ],
+  "knowledge_path": "数与代数>有理数>有理数的加减法",
+  "difficulty": 2,
+  "syllabus_align": [
+    "有理数"
+  ],
+  "exam_tags": {
+    "is_zhongkao_real": false,
+    "region": "江苏",
+    "year": null,
+    "paper": "",
+    "source_cite": ""
+  },
+  "source": {
+    "stem": "把 -6-(+3)-(-7)+(-2) 写成省略括号和加号的形式：________。",
+    "answer": "-6-3+7-2",
+    "solution": "减去正数等于减去这个数的绝对值：-(+3)=-3；减去负数等于加上这个数的绝对值：-(-7)=+7；加上负数等于减去这个数的绝对值：+(-2)=-2。故为 -6-3+7-2。",
+    "ocr_text": "周末检测第13题",
+    "image_refs": [
+      "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+    ]
+  },
+  "error_meta": {
+    "error_type": "概念",
+    "my_wrong_answer": "",
+    "note": "减负号变号是易错点。"
+  },
+  "variants": [
+    {
+      "index": 1,
+      "stem": "把 -8-(+5)+(-3)-(-6) 写成省略括号和加号的形式。",
+      "answer": "-8-5-3+6",
+      "solution": "-(+5)=-5，+(-3)=-3，-(-6)=+6，所以原式=-8-5-3+6。验算：左边=-8-5-3+6=-10；右边同样=-10。",
+      "difficulty": 2,
+      "core_points": [
+        "有理数加减",
+        "省略括号"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 2,
+      "stem": "把 +2-(-4)-(+7)+(-1) 写成省略括号和加号的形式。",
+      "answer": "2+4-7-1",
+      "solution": "-(-4)=+4，-(+7)=-7，+(-1)=-1，正号可省略，得 2+4-7-1。两边都等于-2。",
+      "difficulty": 2,
+      "core_points": [
+        "有理数加减",
+        "省略括号"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 3,
+      "stem": "先把 -(-5)-(+2)-(-3)+(+4) 写成省略括号和加号的形式，再求值。",
+      "answer": "形式：5-2+3+4；值：10",
+      "solution": "-(-5)=+5=5，-(+2)=-2，-(-3)=+3，+(+4)=+4。故为 5-2+3+4=10。",
+      "difficulty": 3,
+      "core_points": [
+        "有理数加减",
+        "省略括号"
+      ],
+      "similarity_to_source": "同型拔高",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    }
+  ],
+  "review": {
+    "mastered": false,
+    "review_count": 0,
+    "next_review_at": null,
+    "last_result": null
+  },
+  "verify": {
+    "rounds": 3,
+    "passed": true,
+    "checked_at": "2026-09-01T12:45:00+08:00",
+    "notes": "R1按去括号法则改写；R2两边代入计算，两边都等于-4；R3属有理数加减基础写法。"
+  },
+  "pdf_paths": {
+    "questions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q13_题目.pdf",
+    "answers": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q13_答案.pdf",
+    "solutions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q13_思路.pdf"
+  },
+  "status": "active"
+}

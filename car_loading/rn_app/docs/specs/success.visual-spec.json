@@ -1,0 +1,39 @@
+{
+  "screen": "success",
+  "baseline": {
+    "resolution": "1920x1080",
+    "orientation": "landscape",
+    "seed_profile": "seed_v1"
+  },
+  "components": [
+    {
+      "id": "success.icon",
+      "type": "Animated",
+      "frame": { "x": null, "y": null, "width": 96, "height": 96 },
+      "visual": { "borderColor": "#00d4aa", "borderWidth": 4, "bg": "#2a3d4f" }
+    },
+    {
+      "id": "success.amount",
+      "type": "Text",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "typography": { "family": "system", "size": 44, "weight": 800, "letterSpacing": null }
+    },
+    {
+      "id": "success.order.summary.card",
+      "type": "Card",
+      "frame": { "x": null, "y": null, "width": 420, "height": null },
+      "visual": { "radius": 24, "borderColor": "rgba(58,77,95,0.5)", "bg": "rgba(42,61,79,0.5)" }
+    },
+    {
+      "id": "success.cta.primary",
+      "type": "Pressable",
+      "frame": { "x": null, "y": null, "width": 420, "height": 56 },
+      "interaction_states": ["default", "pressed", "disabled"]
+    }
+  ],
+  "animation_timeline_ref": "rn_app/src/animation/successTimeline.ts",
+  "notes": [
+    "Timeline stages must match ordering and timing budget per Section 17."
+  ]
+}
+

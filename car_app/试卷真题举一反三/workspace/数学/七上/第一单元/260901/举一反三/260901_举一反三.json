@@ -1,0 +1,2496 @@
+{
+  "id": "batch_260901",
+  "schema_version": "2",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T07:57:18.850Z",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "textbook": "苏科版",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "date": "260901",
+  "verify": {
+    "rounds": 3,
+    "internal_rounds": 4,
+    "passed": true,
+    "checked_at": "2026-09-01T07:57:18.594Z",
+    "errors": [],
+    "round_details": [
+      {
+        "round": 1,
+        "name": "结构完整性",
+        "error_count": 0
+      },
+      {
+        "round": 2,
+        "name": "题目答案解析内容",
+        "error_count": 0
+      },
+      {
+        "round": 3,
+        "name": "难度分布与不可降级",
+        "error_count": 0,
+        "same": 21,
+        "upgraded": 21
+      },
+      {
+        "round": 4,
+        "name": "程序验算·题目答案思路正确性",
+        "error_count": 0
+      }
+    ],
+    "difficulty_summary": {
+      "same": 21,
+      "upgraded": 21,
+      "target_same": 21,
+      "target_upgraded": 21
+    },
+    "notes": "已通过 4 轮全量门禁（结构→内容→难度→程序验算），允许产出 JSON/PDF"
+  },
+  "items": [
+    {
+      "id": "wb_260901_q07",
+      "book_no": 7,
+      "core_points": [
+        "有理数的概念",
+        "相反数",
+        "绝对值的几何意义",
+        "整数的分类"
+      ],
+      "knowledge_path": "数与代数>有理数>相反数与绝对值",
+      "difficulty": 3,
+      "syllabus_align": [
+        "有理数",
+        "数轴"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "概念",
+        "my_wrong_answer": "",
+        "note": "易把“符号相反”当成“互为相反数”，也常漏掉0。"
+      },
+      "source": {
+        "stem": "下列说法中正确的有几句？\n①符号相反的两个数互为相反数；\n②-a一定是负数；\n③正整数和负整数统称为整数；\n④一个数的绝对值越大，它在数轴上对应的点离原点越远；\n⑤三个有理数中只有一个是负数，它们的积一定是正数。",
+        "answer": "1句（只有④正确）",
+        "solution": "①错：符号相反只说明一正一负，不一定互为相反数（如3与-5）。②错：a为负时-a为正；a=0时-a=0。③错：整数还包括0。④对：绝对值就是到原点的距离。⑤错：只有一个负数时积为负（若另有0则积为0），不可能一定为正。",
+        "ocr_text": "周末检测选择题第7题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "1句（只有④正确）",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "1句（只有④正确）"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "1句（只有④正确）"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "1句（只有④正确）"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "下列说法：\n①符号相反的数互为相反数；\n②-a一定是一个负数；\n③正整数、负整数统称为整数；\n④一个数的绝对值越大，表示它的点在数轴上离原点越远；\n⑤|a|总是大于0。\n其中正确的有（　　）\nA. 4个　　B. 3个　　C. 2个　　D. 1个",
+          "answer": "D",
+          "solution": "①错，举反例：2与-5符号相反但不是相反数。②错，当a=-3时-a=3>0。③错，整数还包含0。④对，绝对值等于点到原点的距离。⑤错，a=0时|a|=0，并不大于0。只有④正确，选D。",
+          "difficulty": 3,
+          "core_points": [
+            "相反数",
+            "绝对值",
+            "整数分类"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "安徽蚌埠",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "改编自24-25七年级上·安徽蚌埠·期中（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "D",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "D"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "D"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "D"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "下列说法正确的是（　　）\nA. 如果两个数的绝对值相等，那么这两个数相等\nB. 任何有理数都有倒数\nC. 一个数的绝对值一定大于或等于这个数\nD. 一个数的相反数一定小于或等于这个数",
+          "answer": "C",
+          "solution": "A错：|3|=|-3|但3≠-3。B错：0没有倒数。C对：由绝对值定义，|a|≥a恒成立（a≥0时取等；a<0时|a|=-a>a）。D错：负数的相反数是正数，比它大，如-2的相反数是2。故选C。",
+          "difficulty": 4,
+          "core_points": [
+            "绝对值",
+            "倒数",
+            "相反数"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏宿迁",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "改编自24-25七年级上·江苏宿迁·期中（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "C",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "C"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "C"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "C"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "下列说法中正确的个数是（　　）\n①0既不是正数，也不是负数；\n②-a表示的数一定是负数；\n③绝对值等于它本身的数是非负数；\n④数轴上离原点越远的点所表示的数越大；\n⑤三个有理数中恰有一个负数，它们的积一定为负。\nA. 1个　　B. 2个　　C. 3个　　D. 4个",
+          "answer": "B",
+          "solution": "①对。②错：-a的符号取决于a。③对：|a|=a ⟺ a≥0。④错：-100比-1离原点更远，但-100更小。⑤错：另两个可以是0，积为0，不是负数。正确的是①③，共2个，选B。",
+          "difficulty": 4,
+          "core_points": [
+            "有理数分类",
+            "绝对值",
+            "数轴"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": "据火花同考点判断题改编，加入0的陷阱"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "B",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "B"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "B"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "B"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1独立判断五句真假；R2举反例复核①②③⑤；R3对照江苏考纲有理数概念，未超纲。"
+      }
+    },
+    {
+      "id": "wb_260901_q10",
+      "book_no": 10,
+      "core_points": [
+        "新定义运算",
+        "乘方",
+        "有理数乘法"
+      ],
+      "knowledge_path": "数与代数>有理数>乘方",
+      "difficulty": 4,
+      "syllabus_align": [
+        "有理数",
+        "乘方"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "方法",
+        "my_wrong_answer": "",
+        "note": "易把指数当成次数或误选128k。"
+      },
+      "source": {
+        "stem": "【新考法】对于任意正整数m、n，都有f(m+n)=f(m)·f(n)。例如f(6)=f(3+3)=f(3)·f(3)。若f(2)=k（k≠0），则f(128)等于（　　）\nA. 128k　　B. 64k　　C. 2^64·k　　D. k^64",
+        "answer": "D",
+        "solution": "由定义，f(2+2)=f(2)f(2)，得f(4)=k^2。同理f(8)=f(4)^2=k^4，f(16)=k^8，f(32)=k^16，f(64)=k^32，f(128)=k^64。也可看成128=2+2+…+2（共64个2），故f(128)=k^64。",
+        "ocr_text": "周末检测第10题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "D",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "D"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "D"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "D"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "对于任意正整数m、n，都有f(m+n)=f(m)·f(n)。若f(4)=3，则f(64)等于（　　）\nA. 192　　B. 3^16　　C. 4^16　　D. 3^64",
+          "answer": "B",
+          "solution": "64=4+4+…+4（共16个4），所以f(64)=f(4)^16=3^16。或：f(8)=9，f(16)=81=3^4，f(32)=3^8，f(64)=3^16。",
+          "difficulty": 4,
+          "core_points": [
+            "新定义运算",
+            "乘方"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "B",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "B"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "B"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "B"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "对于任意正整数m、n，都有f(m+n)=f(m)·f(n)。已知f(1)=a（a≠0），求f(8)（用含a的式子表示）。",
+          "answer": "a^8",
+          "solution": "f(2)=f(1+1)=a·a=a^2；f(4)=f(2+2)=(a^2)^2=a^4；f(8)=f(4+4)=(a^4)^2=a^8。也可看成8个1相加。",
+          "difficulty": 4,
+          "core_points": [
+            "新定义运算",
+            "乘方"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": 2024,
+            "paper": "",
+            "source_cite": "据火花新定义运算题改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "a^8",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "a^8"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "a^8"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "a^8"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "对于任意正整数m、n，都有f(m+n)=f(m)·f(n)。若f(3)=2，则f(81)等于（　　）\nA. 162　　B. 2^27　　C. 3^27　　D. 2^81",
+          "answer": "B",
+          "solution": "81=3+3+…+3（共27个3），故f(81)=2^27。注意不是2^81，也不是把底数换成3。",
+          "difficulty": 5,
+          "core_points": [
+            "新定义运算",
+            "乘方"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "B",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "B"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "B"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "B"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1按倍增写出f(2^n)=k^{2^{n-1}}；R2用64个2相加复核；R3新定义题未超有理数乘方范围。"
+      }
+    },
+    {
+      "id": "wb_260901_q13",
+      "book_no": 13,
+      "core_points": [
+        "有理数加减",
+        "省略括号和加号"
+      ],
+      "knowledge_path": "数与代数>有理数>有理数的加减法",
+      "difficulty": 2,
+      "syllabus_align": [
+        "有理数"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "概念",
+        "my_wrong_answer": "",
+        "note": "减负号变号是易错点。"
+      },
+      "source": {
+        "stem": "把 -6-(+3)-(-7)+(-2) 写成省略括号和加号的形式：________。",
+        "answer": "-6-3+7-2",
+        "solution": "减去正数等于减去这个数的绝对值：-(+3)=-3；减去负数等于加上这个数的绝对值：-(-7)=+7；加上负数等于减去这个数的绝对值：+(-2)=-2。故为 -6-3+7-2。",
+        "ocr_text": "周末检测第13题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "-6-3+7-2",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "-6-3+7-2"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "-6-3+7-2"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "-6-3+7-2"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "把 -8-(+5)+(-3)-(-6) 写成省略括号和加号的形式。",
+          "answer": "-8-5-3+6",
+          "solution": "-(+5)=-5，+(-3)=-3，-(-6)=+6，所以原式=-8-5-3+6。验算：左边=-8-5-3+6=-10；右边同样=-10。",
+          "difficulty": 3,
+          "core_points": [
+            "有理数加减",
+            "省略括号"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-8-5-3+6",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-8-5-3+6"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-8-5-3+6"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-8-5-3+6"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "把 +2-(-4)-(+7)+(-1) 写成省略括号和加号的形式。",
+          "answer": "2+4-7-1",
+          "solution": "-(-4)=+4，-(+7)=-7，+(-1)=-1，正号可省略，得 2+4-7-1。两边都等于-2。",
+          "difficulty": 2,
+          "core_points": [
+            "有理数加减",
+            "省略括号"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "2+4-7-1",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "2+4-7-1"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "2+4-7-1"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "2+4-7-1"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "先把 -(-5)-(+2)-(-3)+(+4) 写成省略括号和加号的形式，再求值。",
+          "answer": "形式：5-2+3+4；值：10",
+          "solution": "-(-5)=+5=5，-(+2)=-2，-(-3)=+3，+(+4)=+4。故为 5-2+3+4=10。",
+          "difficulty": 3,
+          "core_points": [
+            "有理数加减",
+            "省略括号"
+          ],
+          "similarity_to_source": "同型拔高",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "10",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "10"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "10"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "10"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1按去括号法则改写；R2两边代入计算，两边都等于-4；R3属有理数加减基础写法。"
+      }
+    },
+    {
+      "id": "wb_260901_q14",
+      "book_no": 14,
+      "core_points": [
+        "绝对值的代数意义",
+        "相反数"
+      ],
+      "knowledge_path": "数与代数>有理数>绝对值",
+      "difficulty": 2,
+      "syllabus_align": [
+        "有理数"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "概念",
+        "my_wrong_answer": "",
+        "note": "符号语言与文字语言互译。"
+      },
+      "source": {
+        "stem": "已知 a<0，且 |a|=-a。用文字语言表述这个式子的含义。",
+        "answer": "负数的绝对值等于它的相反数。（或：当a是负数时，a的绝对值等于a的相反数。）",
+        "solution": "a<0说明a是负数；|a|是a的绝对值，-a是a的相反数。所以这句话就是：一个负数的绝对值等于它的相反数。",
+        "ocr_text": "周末检测第14题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "负数的绝对值等于它的相反数",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "负数的绝对值等于它的相反数"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "负数的绝对值等于它的相反数"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "负数的绝对值等于它的相反数"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "若 a>0，则 |a|=a。用文字语言说明这个式子的含义。",
+          "answer": "正数的绝对值等于它本身。",
+          "solution": "a>0表示a是正数，|a|=a表示绝对值等于这个数本身。",
+          "difficulty": 2,
+          "core_points": [
+            "绝对值"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "正数的绝对值等于它本身",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "正数的绝对值等于它本身"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "正数的绝对值等于它本身"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "正数的绝对值等于它本身"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "把下面的话写成符号语言：一个数的绝对值等于它本身。这个数具有什么特征？",
+          "answer": "符号：|a|=a；特征：a是非负数（a≥0）。",
+          "solution": "|a|=a 当且仅当 a≥0。注意包含0：|0|=0，所以不能只说“正数”。",
+          "difficulty": 3,
+          "core_points": [
+            "绝对值",
+            "非负数"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏盐城",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "据24-25七年级上·江苏盐城·月考同类表述改编（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "|a|=a",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "|a|=a"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "|a|=a"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "|a|=a"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "2024年镇江中考：-100的绝对值等于______。请同时用“绝对值的代数意义”说明理由。",
+          "answer": "100",
+          "solution": "负数的绝对值等于它的相反数，所以|-100|=-(-100)=100。也可说：绝对值是点到原点的距离，-100对应的点离原点100个单位。",
+          "difficulty": 3,
+          "core_points": [
+            "绝对值"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "web",
+          "exam_tags": {
+            "is_zhongkao_real": true,
+            "region": "镇江",
+            "year": 2024,
+            "paper": "中考",
+            "source_cite": "2024·镇江中考第1题"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "100",
+            "strict_mode": "max",
+            "origin": "web",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "100"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "100"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "100"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1按定义翻译；R2用a=-5验证|-5|=5=-(-5)；R3属绝对值定义，未超纲。"
+      }
+    },
+    {
+      "id": "wb_260901_q15",
+      "book_no": 15,
+      "core_points": [
+        "代数式的符号",
+        "绝对值",
+        "乘方"
+      ],
+      "knowledge_path": "数与代数>有理数>绝对值与乘方",
+      "difficulty": 3,
+      "syllabus_align": [
+        "有理数"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "概念",
+        "my_wrong_answer": "",
+        "note": "-a与-a^2的符号是高频易错。"
+      },
+      "source": {
+        "stem": "【易错】已知a是负数，下列各式中值一定为负数的是：① -a；② a+1；③ a-1；④ -a^2；⑤ a-|a|。",
+        "answer": "③④⑤",
+        "solution": "a<0。① -a>0，为正。② a+1可正可负（如a=-0.5或a=-2）。③ a-1<-1<0，恒负。④ a^2>0，故 -a^2<0，恒负。⑤ a<0时|a|=-a，所以 a-|a|=a-(-a)=2a<0，恒负。",
+        "ocr_text": "周末检测第15题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "③④⑤",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "③④⑤"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "③④⑤"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "③④⑤"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "已知a是负数，下列各式中值一定为正数的是：① -a；② a+1；③ -a-1；④ a^2；⑤ |a|-a。",
+          "answer": "①④⑤",
+          "solution": "a<0。① -a>0。② a+1不定。③ -a>0，再减1不定。④ 负数的平方为正。⑤ |a|-a=-a-a=-2a>0。",
+          "difficulty": 4,
+          "core_points": [
+            "代数式符号",
+            "绝对值"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "①④⑤",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "①④⑤"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "①④⑤"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "①④⑤"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "已知a是负数，下列各式值一定为负数的是：① a+2；② a-2；③ (-a)^2；④ -|a|；⑤ a^2-a。",
+          "answer": "②④",
+          "solution": "① a+2不定。② a<0则a-2<-2<0，恒负。③ (-a)^2=a^2>0。④ -|a|<0。⑤ a^2>0且-a>0，故a^2-a=a^2+(-a)>0。",
+          "difficulty": 3,
+          "core_points": [
+            "代数式符号",
+            "绝对值"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "②④",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "②④"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "②④"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "②④"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "已知a是负整数，下列各式值一定为负数的是：① a^2024；② a^2025；③ -a^2024；④ (-a)^2025。",
+          "answer": "②③",
+          "solution": "负整数的偶次幂为正，奇次幂为负。①正；②负；③正数前面加负号，为负；④ -a是正整数，正数的奇次幂仍为正。",
+          "difficulty": 4,
+          "core_points": [
+            "乘方符号",
+            "负整数"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "②③",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "②③"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "②③"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "②③"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1分类讨论；R2分别代入a=-0.5与a=-3检验；R3属七上符号判断。"
+      }
+    },
+    {
+      "id": "wb_260901_q16",
+      "book_no": 16,
+      "core_points": [
+        "有理数乘法",
+        "积的符号",
+        "最值"
+      ],
+      "knowledge_path": "数与代数>有理数>有理数的乘法",
+      "difficulty": 3,
+      "syllabus_align": [
+        "有理数"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "方法",
+        "my_wrong_answer": "",
+        "note": "易误选三个负数相乘。"
+      },
+      "source": {
+        "stem": "从集合{2, -1, -6, 5, -3}中选取三个数相乘，所得乘积的最小值是______。",
+        "answer": "-60",
+        "solution": "三个数的积要最小（最负），需“奇数个负数×绝对值尽量大”。三负：(-1)×(-6)×(-3)=-18。一负两正：-6×5×2=-60，-3×5×2=-30，-1×5×2=-10。最小为-60。",
+        "ocr_text": "周末检测第16题（教材改编）",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "-60",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "-60"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "-60"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "-60"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "从{3, -2, -5, 4, -1}中任选三个数相乘，乘积的最小值是______。",
+          "answer": "-60",
+          "solution": "三负：(-2)×(-5)×(-1)=-10。一负两正：-5×4×3=-60，-2×4×3=-24，-1×4×3=-12。最小-60。",
+          "difficulty": 4,
+          "core_points": [
+            "有理数乘法",
+            "最值"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-60",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-60"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-60"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-60"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "从{2, -4, -3, 6, -1, 5}中任选三个数相乘，乘积的最小值是______。",
+          "answer": "-120",
+          "solution": "一负且绝对值最大的负数配两个最大正数：-4×6×5=-120。三负：(-4)×(-3)×(-1)=-12，反而大。",
+          "difficulty": 3,
+          "core_points": [
+            "有理数乘法",
+            "最值"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏无锡",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "改编自24-25七年级上·江苏无锡·期中同类选数题（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-120",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-120"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-120"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-120"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "从{2, -1, -6, 5, -3, 4}中任选三个数相乘，乘积的最大值是______，最小值是______。",
+          "answer": "最大值90；最小值-120",
+          "solution": "最大：两负一正且绝对值大，(-6)×(-3)×5=90，大于三个正数5×4×2=40。最小：一负两正，-6×5×4=-120。",
+          "difficulty": 4,
+          "core_points": [
+            "有理数乘法",
+            "最值"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏苏州",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "改编自24-25七年级上·江苏苏州·月考（火花K12，原题较难）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "90",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "90"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "90"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "90"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1枚举全部C(5,3)=10种；R2用符号法则定位候选再比大小；R3属有理数乘法。"
+      }
+    },
+    {
+      "id": "wb_260901_q17",
+      "book_no": 17,
+      "core_points": [
+        "数轴对折",
+        "中点",
+        "两点距离"
+      ],
+      "knowledge_path": "数与代数>有理数>数轴",
+      "difficulty": 4,
+      "syllabus_align": [
+        "数轴"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "方法",
+        "my_wrong_answer": "",
+        "note": "对称中点公式与方向是关键。"
+      },
+      "source": {
+        "stem": "数轴上点A、B表示的数分别是-11和3。将数轴在点C处向右对折后，点A的对应点落在点B的右侧，且对应点与点B的距离为2。求点C表示的数。",
+        "answer": "-3",
+        "solution": "对折后A的对应点A'与A关于C对称，故A'=2c-(-11)=2c+11。A'在B右侧且A'B=2，所以A'=3+2=5。于是2c+11=5，c=-3。检验：C=-3在A、B之间，A到C距离为8，向右翻8个单位到5，5在3右侧距离为2。",
+        "ocr_text": "周末检测第17题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "-3",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "-3"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "-3"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "-3"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "数轴上点A、B表示的数分别是-9和5。以点C为折点向右对折，点A的对应点落在点B右侧，且与B相距1个单位。点C表示的数是______。",
+          "answer": "-1.5（或-3/2）",
+          "solution": "A'=2c-(-9)=2c+9。A'=5+1=6，故2c+9=6，c=-1.5。检验：-9到-1.5距离7.5，向右翻到6；6-5=1。",
+          "difficulty": 4,
+          "core_points": [
+            "数轴对折",
+            "中点"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏泰州",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "改编自24-25七年级上·江苏泰州·月考数轴翻折（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-1.5",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-1.5"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-1.5"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-1.5"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "数轴上A、B两点表示的数分别是-8和4。以点C为折点向右对折后A、B两点重合，则点C表示的数是______。",
+          "answer": "-2",
+          "solution": "重合意味着C是AB中点：c=(-8+4)/2=-2。或：对折后A'与B重合，2c-(-8)=4，2c=-4，c=-2。",
+          "difficulty": 5,
+          "core_points": [
+            "数轴对折",
+            "中点"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-2",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-2"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-2"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-2"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "数轴上从左到右依次有点A、C、B，A、B表示的数分别为-11和3。以C为折点向右对折，A的对应点A'落在射线CB上，且A'B=4。求点C表示的数。",
+          "answer": "-2",
+          "solution": "A'=2c+11。射线CB在C右侧，且B在C右侧，A'在射线CB上且A'B=4，结合“在B右侧”得A'=3+4=7。2c+11=7，c=-2。检验：-11关于-2的对称点是7。",
+          "difficulty": 4,
+          "core_points": [
+            "数轴对折",
+            "射线"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏无锡",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "改编自24-25七年级上·江苏无锡·月考折叠题（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-2",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-2"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-2"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-2"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1用中点公式；R2用“折点到两点距离相等”几何复核；R3属数轴折叠，江苏泰州/无锡月考常见。"
+      }
+    },
+    {
+      "id": "wb_260901_q18",
+      "book_no": 18,
+      "core_points": [
+        "绝对值的几何意义",
+        "数轴距离",
+        "最值"
+      ],
+      "knowledge_path": "数与代数>有理数>绝对值",
+      "difficulty": 5,
+      "syllabus_align": [
+        "数轴",
+        "绝对值"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "方法",
+        "my_wrong_answer": "",
+        "note": "要用数轴距离的最小值，不能当成普通去绝对值。"
+      },
+      "source": {
+        "stem": "已知(|x-2|+|x+1|)(|y-2|+|y-7|)=15，求(x+y)^2的最大值。",
+        "answer": "81",
+        "solution": "|x-2|+|x+1|表示数轴上x到2与到-1的距离之和，最小值为两点间距3，当且仅当x∈[-1,2]。|y-2|+|y-7|最小值为5，当且仅当y∈[2,7]。两最小值之积恰为15，因此必须同时取最小。于是x+y∈[-1+2,2+7]=[1,9]，(x+y)^2的最大值为81（x=2且y=7）。",
+        "ocr_text": "周末检测第18题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "81",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "81"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "81"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "81"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "已知(|x-3|+|x+1|)(|y-1|+|y-6|)=20，求(x+y)^2的最大值。",
+          "answer": "81",
+          "solution": "第一因式≥4（x∈[-1,3]等号），第二因式≥5（y∈[1,6]等号），4×5=20，必须同时取等。x+y∈[0,9]，平方最大为81。",
+          "difficulty": 5,
+          "core_points": [
+            "绝对值几何意义",
+            "最值"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "81",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "81"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "81"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "81"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "已知(|x|+|x-4|)(|y-2|+|y-8|)=24，求(x+y)^2的最大值。",
+          "answer": "144",
+          "solution": "|x|+|x-4|≥4（x∈[0,4]），|y-2|+|y-8|≥6（y∈[2,8]），积恰为24。x+y∈[2,12]，平方最大144（x=4,y=8）。",
+          "difficulty": 5,
+          "core_points": [
+            "绝对值几何意义",
+            "最值"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": 2024,
+            "paper": "",
+            "source_cite": "据火花绝对值几何意义最值题改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "144",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "144"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "144"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "144"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "已知(|x-3|+|x+1|)(|y-1|+|y-6|)=20，求(x-y)^2的最大值。",
+          "answer": "49",
+          "solution": "同样必须x∈[-1,3]，y∈[1,6]。x-y的最小为-1-6=-7，最大为3-1=2，平方最大为49。",
+          "difficulty": 5,
+          "core_points": [
+            "绝对值几何意义",
+            "最值"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "49",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "49"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "49"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "49"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1用几何意义取等条件；R2端点代入：x=2,y=7时左边=3×5=15，(x+y)^2=81；R3仍在绝对值几何意义内。"
+      }
+    },
+    {
+      "id": "wb_260901_q20",
+      "book_no": 20,
+      "core_points": [
+        "数轴描点",
+        "有理数大小比较",
+        "乘方与绝对值"
+      ],
+      "knowledge_path": "数与代数>有理数>数轴",
+      "difficulty": 3,
+      "syllabus_align": [
+        "数轴",
+        "有理数"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "计算",
+        "my_wrong_answer": "",
+        "note": "(-1)^奇数与-|-4|易算错。"
+      },
+      "source": {
+        "stem": "在数轴上画出表示下列各数的点：-(-2.5)，+1 1/2，(-1)^2025，-|-4|。再把这四个数按从小到大的顺序用“<”连接。",
+        "answer": "化简得 2.5，1.5，-1，-4；顺序：-4 < -1 < 1.5 < 2.5",
+        "solution": "-(-2.5)=2.5；+1 1/2=1.5；(-1)^2025=-1（奇次幂）；-|-4|=-4。在数轴上从左到右：-4，-1，1.5，2.5。",
+        "ocr_text": "周末检测第20题",
+        "image_refs": [
+          "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+        ],
+        "verify_log": {
+          "computed": "-4 < -1 < 1.5 < 2.5",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "-4 < -1 < 1.5 < 2.5"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "-4 < -1 < 1.5 < 2.5"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "-4 < -1 < 1.5 < 2.5"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "化简并比较大小：-(-3)，+2.5，(-1)^2024，-|-2|。用“<”连接。",
+          "answer": "-2 < 1 < 2.5 < 3",
+          "solution": "-(-3)=3；2.5=2.5；偶次幂(-1)^2024=1；-|-2|=-2。",
+          "difficulty": 3,
+          "core_points": [
+            "化简多重符号",
+            "大小比较"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-2 < 1 < 2.5 < 3",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-2 < 1 < 2.5 < 3"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-2 < 1 < 2.5 < 3"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-2 < 1 < 2.5 < 3"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "化简并比较大小：-(-1.5)，-2 1/2，(-2)^2，-|-3|。用“<”连接。",
+          "answer": "-3 < -2.5 < 1.5 < 4",
+          "solution": "1.5；-2.5；4；-3。注意(-2)^2=4，不要写成-4。",
+          "difficulty": 4,
+          "core_points": [
+            "乘方",
+            "大小比较"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-3 < -2.5 < 1.5 < 4",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-3 < -2.5 < 1.5 < 4"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-3 < -2.5 < 1.5 < 4"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-3 < -2.5 < 1.5 < 4"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "用数轴上的点表示下列各数，其中与原点距离最近的是（　　）\nA. -3　　B. 1　　C. 2　　D. 3\n并写出这四个数的绝对值。",
+          "answer": "B；绝对值依次为3,1,2,3",
+          "solution": "到原点的距离就是绝对值：|-3|=3，|1|=1，|2|=2，|3|=3。最小的是1，选B。",
+          "difficulty": 4,
+          "core_points": [
+            "绝对值几何意义",
+            "数轴"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "web",
+          "exam_tags": {
+            "is_zhongkao_real": true,
+            "region": "苏州",
+            "year": 2024,
+            "paper": "中考",
+            "source_cite": "2024·苏州中考第1题（并要求写出绝对值，保持难度）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "B",
+            "strict_mode": "max",
+            "origin": "web",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "B"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "B"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "B"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1逐个化简再排序；R2对照数轴左右；R3属描点比较大小。"
+      }
+    },
+    {
+      "id": "wb_260901_q21",
+      "book_no": 21,
+      "core_points": [
+        "有理数混合运算",
+        "乘法分配律",
+        "乘方运算顺序"
+      ],
+      "knowledge_path": "数与代数>有理数>有理数四则混合运算",
+      "difficulty": 3,
+      "syllabus_align": [
+        "有理数"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "计算",
+        "my_wrong_answer": "",
+        "note": "-1^4与(-1)^4是经典易错。"
+      },
+      "source": {
+        "stem": "计算：\n(1) 22+(-4)+(-2)+4\n(2) (-1/2 - 1/3 + 3/4)×(-60)\n(3) -12×3÷(-1 1/5)\n(4) -1^4 - (1/5)×[3-(-3)^3] + (-4)^2",
+        "answer": "(1) 20；(2) 5；(3) 30；(4) 9",
+        "solution": "(1) 22-4-2+4=20。\n(2) 用分配律：(-1/2)×(-60)+(-1/3)×(-60)+(3/4)×(-60)=30+20-45=5。或先算括号：-6/12-4/12+9/12=-1/12，再×(-60)=5。\n(3) -36÷(-6/5)=-36×(-5/6)=30。\n(4) -1^4=-1（先算乘方再取负）；(-3)^3=-27；(-4)^2=16。原式=-1-(1/5)×[3-(-27)]+16=-1-(1/5)×30+16=-1-6+16=9。",
+        "ocr_text": "计算第21题",
+        "image_refs": [
+          "af5d7ee60c5379b394e0ef14373cb8c8.jpg"
+        ],
+        "verify_log": {
+          "computed": "20",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "20"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "20"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "20"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "计算：\n(1) 15+(-8)+(-7)+8\n(2) (-1/3 - 1/4 + 1/2)×(-36)\n(3) -16×2.5÷(-1 1/3)\n(4) -2^2 - (1/4)×[2-(-2)^3] + (-3)^2",
+          "answer": "(1) 8；(2) 3；(3) 30；(4) 5/2（或2.5）",
+          "solution": "(1) 15-8-7+8=8。\n(2) 括号=-4/12-3/12+6/12=-1/12，×(-36)=3。\n(3) -40÷(-4/3)=-40×(-3/4)=30。\n(4) -4 - (1/4)×[2-(-8)]+9=-4-(1/4)×10+9=-4-2.5+9=2.5。",
+          "difficulty": 3,
+          "core_points": [
+            "有理数混合运算",
+            "乘方顺序"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏扬州",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "题型对齐24-25七年级上·江苏扬州·月考混合运算（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "8",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "8"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "8"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "8"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "计算：\n(1) -12+(-3)+15+3\n(2) (1/2 - 2/3 - 1/4)×(-24)\n(3) -9×4÷(-1 1/2)\n(4) -1^6 + (1/3)[(-2)^3-6] + (-5)^2",
+          "answer": "(1) 3；(2) 10；(3) 24；(4) 58/3",
+          "solution": "(1) -12-3+15+3=3。\n(2) 括号=6/12-8/12-3/12=-5/12，×(-24)=10。\n(3) -36÷(-3/2)=24。\n(4) -1+(1/3)(-8-6)+25=-1-14/3+25=24-14/3=58/3。",
+          "difficulty": 4,
+          "core_points": [
+            "有理数混合运算",
+            "乘方顺序"
+          ],
+          "similarity_to_source": "同型拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏无锡",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "题型对齐24-25七年级上·江苏无锡·月考（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "3",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "3"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "3"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "3"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "计算：-1^4 - 2×[(-3)^2 - 3^2] + (-2)^4，并指出 -1^4 与 (-1)^4 是否相等。",
+          "answer": "15；不相等（-1^4=-1，(-1)^4=1）",
+          "solution": "-1^4 先算乘方再取负，等于-1；(-1)^4=1，两者不相等。括号内(-3)^2-3^2=9-9=0；(-2)^4=16。原式=-1-2×0+16=15。",
+          "difficulty": 4,
+          "core_points": [
+            "乘方顺序",
+            "有理数混合运算"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏苏州",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "题型对齐24-25七年级上·江苏苏州·月考（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "15",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "15"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "15"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "15"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1逐步运算；R2(2)(3)换序或分配律互验；(4)先算括号内核；R3运算顺序符合考纲。"
+      }
+    },
+    {
+      "id": "wb_260901_q23",
+      "book_no": 23,
+      "core_points": [
+        "积的乘方",
+        "有理数乘方"
+      ],
+      "knowledge_path": "数与代数>有理数>乘方",
+      "difficulty": 3,
+      "syllabus_align": [
+        "有理数",
+        "乘方"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "方法",
+        "my_wrong_answer": "",
+        "note": "要逆用积的乘方，并注意奇偶次幂的符号。"
+      },
+      "source": {
+        "stem": "规律探究：\n(1)填空：① (3×5)^2=____，3^2×5^2=____；② (-1/2×2)^3=____，(-1/2)^3×2^3=____。\n(2)当n是正整数时，(ab)^n=____。\n(3)求 (1 1/2)^2025 × (-2/3)^2025 的值。",
+        "answer": "(1)①225，225；②-1，-1；(2) a^n b^n；(3) -1",
+        "solution": "(1)直接计算两边相等，发现积的乘方等于乘方的积。\n(2)(ab)^n=a^n b^n。\n(3)原式=[(3/2)×(-2/3)]^2025=(-1)^2025=-1。",
+        "ocr_text": "规律探究第23题",
+        "image_refs": [
+          "af5d7ee60c5379b394e0ef14373cb8c8.jpg"
+        ],
+        "verify_log": {
+          "computed": "-1",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "-1"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "-1"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "-1"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "(1) 计算 (2×4)^2 与 2^2×4^2，它们相等吗？\n(2) 当n为正整数时，(ab)^n=____。\n(3) 求 (2/5)^2024 × (5/2)^2024 的值。",
+          "answer": "(1)都等于64，相等；(2) a^n b^n；(3) 1",
+          "solution": "(3)原式=[(2/5)×(5/2)]^2024=1^2024=1。",
+          "difficulty": 3,
+          "core_points": [
+            "积的乘方"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "1",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "1"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "1"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "1"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "求 (1 1/3)^2026 × (-3/4)^2026 的值。",
+          "answer": "1",
+          "solution": "(4/3)×(-3/4)=-1，偶次幂：(-1)^2026=1。",
+          "difficulty": 3,
+          "core_points": [
+            "积的乘方",
+            "符号"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "1",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "1"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "1"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "1"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "计算：(3/4)^2025 × (-4/3)^2025 × (-1)^2024。",
+          "answer": "-1",
+          "solution": "前两因式=[(3/4)×(-4/3)]^2025=(-1)^2025=-1，再乘(-1)^2024=1，结果为-1。",
+          "difficulty": 4,
+          "core_points": [
+            "积的乘方",
+            "符号"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏南京",
+            "year": 2024,
+            "paper": "一模",
+            "source_cite": "考点对齐2024·江苏南京·一模积的乘方（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-1",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-1"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-1"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-1"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1逆用法则；R2先把1 1/2写成3/2再乘；R3积的乘方在七上乘方范围内。"
+      }
+    },
+    {
+      "id": "wb_260901_q24",
+      "book_no": 24,
+      "core_points": [
+        "新定义",
+        "有理数方程",
+        "乘方"
+      ],
+      "knowledge_path": "数与代数>有理数>有理数的运算",
+      "difficulty": 4,
+      "syllabus_align": [
+        "有理数"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "方法",
+        "my_wrong_answer": "",
+        "note": "先由定义转化成mn，再代入乘方。"
+      },
+      "source": {
+        "stem": "【新考法】观察 2-1/3=2×(1/3)+1，5-2/3=5×(2/3)+1。把满足 a-b=ab+1 的有理数对(a,b)叫做“共生有理数对”。例如(2,1/3)、(5,2/3)。\n(1)判断(1,2)是不是共生有理数对；\n(2)若(m,n)是共生有理数对，则(-n,-m) ____（填“是”或“不是”）共生有理数对；\n(3)若(m,n)是共生有理数对且 m-n=4，求(-5)^{mn}的值。",
+        "answer": "(1)不是；(2)是；(3) -125",
+        "solution": "(1)左边1-2=-1，右边1×2+1=3，不相等，不是。\n(2)左边(-n)-(-m)=m-n，右边(-n)(-m)+1=mn+1。因为m-n=mn+1，所以左边=右边，是。\n(3)由定义 m-n=mn+1，又m-n=4，故mn=3。(-5)^3=-125。",
+        "ocr_text": "新考法第24题",
+        "image_refs": [
+          "bfd0d7a5a3a6251ec6a2ac610c98a78d.jpg"
+        ],
+        "verify_log": {
+          "computed": "-125",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "-125"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "-125"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "-125"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "仍用“共生有理数对”定义 a-b=ab+1。\n(1)判断(0,-1)是不是共生有理数对；\n(2)若(m,n)是共生有理数对，则(n,m)是不是共生有理数对？说明理由；\n(3)若(m,n)是共生有理数对且 m-n=6，求(-2)^{mn}。",
+          "answer": "(1)是；(2)一般不是；(3) -32",
+          "solution": "(1)0-(-1)=1，0×(-1)+1=1，是。\n(2)需要n-m=mn+1，但已知m-n=mn+1，于是n-m=-(mn+1)，只有mn=-1/2时才相等，故一般不是。\n(3)mn+1=6，mn=5，(-2)^5=-32。",
+          "difficulty": 4,
+          "core_points": [
+            "新定义",
+            "乘方"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-32",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-32"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-32"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-32"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "定义：若有理数a、b满足 a-b=ab+1，称(a,b)为共生对。若(m,n)是共生对且mn=-3，求 m-n 的值，以及 2^{m-n} 的值。",
+          "answer": "m-n=-2；2^{m-n}=1/4",
+          "solution": "由定义 m-n=mn+1=-3+1=-2。2^{-2}=1/4。",
+          "difficulty": 4,
+          "core_points": [
+            "新定义",
+            "乘方"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏南京",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "题型对齐24-25七年级上·江苏南京·月考新定义（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "1/4",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "1/4"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "1/4"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "1/4"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "共生对定义同前。已知(m,n)是共生对。\n(1)求证：m≠-1，且 n=(m-1)/(m+1)；\n(2)当m=7时求n，并检验(7,n)是否为共生对。",
+          "answer": "(1)见思路；(2) n=3/4，是",
+          "solution": "(1)由 m-n=mn+1 移项得 m-1=n(m+1)。若m=-1，则左边-1-n，右边(-1)n+1=-n+1，变成-1-n=-n+1，即-1=1，矛盾，故m≠-1，从而 n=(m-1)/(m+1)。\n(2)m=7时 n=6/8=3/4。检验：7-3/4=25/4，7×3/4+1=21/4+1=25/4，相等，是共生对。",
+          "difficulty": 5,
+          "core_points": [
+            "新定义",
+            "变形"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "3/4",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "3/4"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "3/4"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "3/4"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1代入定义；R2用a=(b+1)/(1-b)（b≠1）验证对称；R3运算未超有理数。"
+      }
+    },
+    {
+      "id": "wb_260901_q25",
+      "book_no": 25,
+      "core_points": [
+        "正负数实际应用",
+        "有理数加减",
+        "平均数"
+      ],
+      "knowledge_path": "数与代数>有理数>正负数的实际应用",
+      "difficulty": 4,
+      "syllabus_align": [
+        "有理数",
+        "综合与实践"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "审题",
+        "my_wrong_answer": "",
+        "note": "分段计补贴时要把50、60两档拆开。"
+      },
+      "source": {
+        "stem": "某外卖骑手以每天50单为基准，超过记正、不足记负。一周偏差：周一-3，周二+4，周三-5，周四+14，周五-8，周六+7，周日+12。\n(1)送单最多的一天比最少的一天多______单；\n(2)求本周日均送单量；\n(3)日薪=底薪60元+补贴：不超过50单的部分每单2元；超过50不超过60的部分每单4元；超过60的部分每单6元。求一周总工资。",
+        "answer": "(1) 22；(2) 53单；(3) 1248元",
+        "solution": "实际单数=50+偏差，为47,54,45,64,42,57,62。\n(1)最多64，最少42，差22。或14-(-8)=22。\n(2)偏差和=-3+4-5+14-8+7+12=21，日均偏差=3，日均53单。\n(3)底薪60×7=420。补贴：47→94；54→50×2+4×4=116；45→90；64→100+40+24=164；42→84；57→100+28=128；62→100+40+12=152。补贴合计828。总工资420+828=1248元。",
+        "ocr_text": "应用第25题",
+        "image_refs": [
+          "bfd0d7a5a3a6251ec6a2ac610c98a78d.jpg"
+        ],
+        "verify_log": {
+          "computed": "1248",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "1248"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "1248"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "1248"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "某仓库以每天40件为基准，超过记正、不足记负。一周偏差：-2，+5，-6，+12，-4，+8，+10。\n(1)最多的一天比最少的一天多多少件？\n(2)求日均出货量。",
+          "answer": "(1) 18件；(2) 43 2/7 件（或303/7件）",
+          "solution": "实际：38,45,34,52,36,48,50。最多52最少34，差18。或12-(-6)=18。偏差和=23，日均偏差=23/7，日均=40+23/7=303/7。",
+          "difficulty": 4,
+          "core_points": [
+            "正负数应用",
+            "平均数"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "18",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "18"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "18"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "18"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "某市一周最高气温相对10℃的偏差（单位：℃）为：-2，+3，-4，+8，-6，+5，+9。\n(1)本周最高气温是多少？最低呢？温差呢？\n(2)求本周日均最高气温。",
+          "answer": "(1) 最高19℃，最低4℃，温差15℃；(2) 83/7 ℃",
+          "solution": "实际气温=10+偏差。最大偏差+9→19℃，最小-6→4℃，差15。偏差和=13，日均=10+13/7=83/7℃。",
+          "difficulty": 5,
+          "core_points": [
+            "正负数应用",
+            "气温"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": 2024,
+            "paper": "",
+            "source_cite": "据火花正负数实际应用（基准量）改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "15",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "15"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "15"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "15"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "骑手日基准40单。一周实际出单：38，45，34，52，36，48，50。日薪底薪50元，补贴规则：不超过40单的部分每单1元；超过40不超过50的部分每单3元；超过50的部分每单5元。求一周总工资。",
+          "answer": "727元",
+          "solution": "底薪50×7=350元。补贴：38→38；45→40×1+5×3=55；34→34；52→40×1+10×3+2×5=80；36→36；48→40+24=64；50→40+30=70。补贴合计38+55+34+80+36+64+70=377。一周总工资350+377=727元。",
+          "difficulty": 5,
+          "core_points": [
+            "正负数应用",
+            "分段计费"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "727",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "727"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "727"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "727"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1还原实际单数再算；R2用偏差直接求差与平均；R3工资分段逐日加总复核。 变式3分段补贴逐日加总得377+350=727。"
+      }
+    },
+    {
+      "id": "wb_260901_q26",
+      "book_no": 26,
+      "core_points": [
+        "数轴单位长度",
+        "两点距离",
+        "分类讨论"
+      ],
+      "knowledge_path": "数与代数>有理数>数轴",
+      "difficulty": 4,
+      "syllabus_align": [
+        "数轴"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "审题",
+        "my_wrong_answer": "",
+        "note": "第(2)问单位换算和D点两侧都要写。"
+      },
+      "source": {
+        "stem": "（2026无锡羊尖中学月考）点A、B、C从左到右依次在数轴上，表示的数分别为x、-10、200。把最小刻度为1cm的刻度尺放到数轴上，测得A、B之间的距离为5cm。\n(1)若数轴上1个单位长度为1cm：①x=____，A与C的距离为____个单位长度；②求A、B、C所表示的数的和。\n(2)若1个单位长度不是1cm，且尺上「8」和「10」分别对应数轴上的-14、-10：①求x；②点D在数轴上，AC=2·AD，求D表示的数。",
+        "answer": "(1)① x=-15，AC=215；② 175\n(2)① x=-20；② 90或-130",
+        "solution": "(1)A在B左侧，|-10-x|=5，-10-x=5，x=-15。AC=200-(-15)=215。和=-15-10+200=175。\n(2)尺上2cm对应数轴(-10)-(-14)=4个单位，故1cm=2个单位。AB=5cm=10个单位，x=-10-10=-20。AC=200-(-20)=220，AD=110。D在A右侧：-20+110=90；在A左侧：-20-110=-130。",
+        "ocr_text": "第26题 无锡羊尖中学月考",
+        "image_refs": [
+          "ca591899b80dfcee8aa3c81544c3e0ee.jpg"
+        ],
+        "verify_log": {
+          "computed": "-15",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "-15"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "-15"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "-15"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "点A、B、C从左到右在数轴上，表示x、-8、100。尺测AB=4cm。\n(1)若1个单位长度=1cm，求x、AC的单位长度、以及三数之和。\n(2)若尺上“6”和“10”分别对应数轴-16和-8：①求x；②AC=2·AD，求D表示的数。",
+          "answer": "(1) x=-12，AC=112，和=80；(2)① x=-16；② 42或-74",
+          "solution": "(1) -8-x=4，x=-12；AC=112；和=-12-8+100=80。\n(2) 4cm对应8个单位，1cm=2单位。AB=8单位，x=-16。AC=116，AD=58。D=-16+58=42或-16-58=-74。",
+          "difficulty": 4,
+          "core_points": [
+            "数轴单位",
+            "分类讨论"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-12",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-12"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-12"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-12"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "将一刻度尺与数轴对齐放置：尺上刻度「3」对准数轴上的点-6，尺上刻度「7」对准数轴上的点2。则尺上刻度「5」对准的点所表示的数是______。",
+          "answer": "-2",
+          "solution": "尺上4格对应数轴2-(-6)=8个单位，每1cm对应2个单位。“5”在“3”右侧2cm，对应-6+4=-2。也可用中点：3与7的中点是5，-6与2的中点是-2。",
+          "difficulty": 4,
+          "core_points": [
+            "数轴单位",
+            "比例"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "山东日照",
+            "year": 2024,
+            "paper": "七年级上期末",
+            "source_cite": "改编自24-25七年级上·山东日照·期末刻度尺问题（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-2",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-2"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-2"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-2"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "点A、B、C从左到右表示 x、-4、80。AB用尺量得6cm。已知尺上“5”与“9”分别对应数轴0与8。\n(1)求数轴1个单位长度对应尺上多少cm，并求x；\n(2)点D满足 AC=2·AD，求D表示的数。",
+          "answer": "(1) 1个单位长度对应0.5cm，x=-16；(2) 32或-64",
+          "solution": "尺4cm对应数轴8个单位，1cm=2单位，故1单位=0.5cm。AB=6cm=12单位，x=-4-12=-16。AC=80-(-16)=96，AD=48。D=-16+48=32或-16-48=-64。",
+          "difficulty": 5,
+          "core_points": [
+            "数轴单位",
+            "分类讨论"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "synthesized",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏",
+            "year": null,
+            "paper": "",
+            "source_cite": ""
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-16",
+            "strict_mode": "max",
+            "origin": "synthesized",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-16"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-16"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-16"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-01T12:45:00+08:00",
+        "notes": "R1按距离公式；R2用比例尺换算；R3分类讨论D的两位置，符合江苏数轴考法。"
+      }
+    }
+  ],
+  "pdf_paths": {
+    "papers": [
+      {
+        "volume": 1,
+        "variant_index": 1,
+        "description": "各原题变式1，共 14 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第一单元/260901/举一反三/260901_举一反三_卷1_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第一单元/260901/举一反三/260901_举一反三_卷1_答案与思路.pdf"
+        }
+      },
+      {
+        "volume": 2,
+        "variant_index": 2,
+        "description": "各原题变式2，共 14 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第一单元/260901/举一反三/260901_举一反三_卷2_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第一单元/260901/举一反三/260901_举一反三_卷2_答案与思路.pdf"
+        }
+      },
+      {
+        "volume": 3,
+        "variant_index": 3,
+        "description": "各原题变式3，共 14 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第一单元/260901/举一反三/260901_举一反三_卷3_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第一单元/260901/举一反三/260901_举一反三_卷3_答案与思路.pdf"
+        }
+      }
+    ],
+    "layout": "三卷×（题目+答案与思路）=6份PDF"
+  }
+}

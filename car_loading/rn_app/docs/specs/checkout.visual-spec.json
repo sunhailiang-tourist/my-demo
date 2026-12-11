@@ -1,0 +1,47 @@
+{
+  "screen": "checkout",
+  "baseline": {
+    "resolution": "1920x1080",
+    "orientation": "landscape",
+    "seed_profile": "seed_v1"
+  },
+  "components": [
+    {
+      "id": "checkout.header.back",
+      "type": "Pressable",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "interaction_states": ["default", "pressed"]
+    },
+    {
+      "id": "checkout.product.card",
+      "type": "Card",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "visual": { "radius": 24, "borderColor": "#232836", "bg": "#151822" }
+    },
+    {
+      "id": "checkout.payment.method.toggle",
+      "type": "ToggleGroup",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "interaction_states": ["default", "selected", "pressed"]
+    },
+    {
+      "id": "checkout.summary.panel",
+      "type": "Panel",
+      "frame": { "x": null, "y": null, "width": 420, "height": null },
+      "behavior": {
+        "layout": "fixed-right",
+        "note": "Replaces web sticky behavior structurally (see blueprint risk register)."
+      }
+    },
+    {
+      "id": "checkout.qr.modal",
+      "type": "Modal",
+      "frame": { "x": null, "y": null, "width": 420, "height": null },
+      "interaction_states": ["open", "close"]
+    }
+  ],
+  "notes": [
+    "Ensure orderNumber shown in QR modal equals Success/OrderDetail (REQ-DOM-010)."
+  ]
+}
+

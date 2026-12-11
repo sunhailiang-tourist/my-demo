@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+_tmp/
+.cache/
+**/output/
+**/_tmp_r8_measure/
+**/_tmp_r9_pdf_pages/
+*.log
+package-lock.json
+.gate.lock
+
+.gate.lock
+.gate.last-batch
+.gate.last-edit-at

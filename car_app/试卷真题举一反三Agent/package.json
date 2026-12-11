@@ -1,0 +1,32 @@
+{
+  "name": "juyifansan-wrongbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "江苏数学错题举一反三 — 火花K12题库 + 本地错题本 + PDF",
+  "scripts": {
+    "huohua:search": "node scripts/huohua-search.mjs",
+    "wrongbook:append": "node scripts/wrongbook-append.mjs",
+    "wrongbook:query": "node scripts/wrongbook-query.mjs",
+    "pdf:export": "node scripts/export-pdf.mjs",
+    "pdf:export-batch": "node scripts/export-batch-pdf.mjs",
+    "batch:merge": "node scripts/merge-batch-json.mjs",
+    "batch:verify": "node scripts/verify-batch.mjs",
+    "batch:verify-math": "python3 scripts/verify-math.py",
+    "batch:verify-figures": "python3 scripts/verify-figures.py",
+    "batch:render-ir": "python3 scripts/render-from-ir.py",
+    "batch:measure-figure": "python3 scripts/measure-figure.py",
+    "batch:verify-pdf-pages": "python3 scripts/verify-pdf-pages.py",
+    "scan:input": "node scripts/scan-input.mjs",
+    "gate": "node scripts/auto-gate.mjs",
+    "finalize": "node scripts/finalize-batch.mjs",
+    "batch:auto": "node scripts/finalize-batch.mjs",
+    "batch:recognize": "python3 scripts/verify-recognition.py",
+    "recog:backfill": "node scripts/backfill-recognition.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "pdfkit": "^0.16.0",
+    "uuid": "^11.1.0"
+  }
+}

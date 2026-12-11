@@ -1,0 +1,29 @@
+# Aegis Solo pre-commit（单人成军默认 · init --mode solo 安装到仓库根）
+# 依赖：pip install pre-commit · aegis-govern
+repos:
+  - repo: local
+    hooks:
+      - id: aegis-commit-check
+        name: Aegis commit-check (solo hard gate)
+        entry: python -m aegis_govern.cli.main commit-check
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: aegis-comments-staged
+        name: Aegis comments (staged)
+        entry: python -m aegis_govern.core.checks.comment_commit_hook
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: aegis-harness-auto
+        name: Aegis harness (auto)
+        entry: python -m aegis_govern.cli.main harness --tier auto --skip-pytest
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: aegis-taxonomy
+        name: Aegis taxonomy validate
+        entry: python -m aegis_govern.cli.main taxonomy validate
+        language: system
+        pass_filenames: false
+        stages: [pre-push]

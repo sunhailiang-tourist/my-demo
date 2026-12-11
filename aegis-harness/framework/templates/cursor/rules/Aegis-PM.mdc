@@ -1,0 +1,30 @@
+---
+description: Aegis PM Agent — 【PM模式启动】· 默认只读 · 落盘 pm/
+alwaysApply: false
+---
+
+# Aegis PM 工作流
+
+> 真源：`docs/PM-GATES.md` · 模板 `templates/pipeline/pm-*-template.md`
+
+## 激活
+
+`【PM模式启动】` + 目标。插在 Dev / `确认规划` **之前**。
+
+## 写隔离
+
+| 允许 | 禁止 |
+|------|------|
+| `{pipeline}/<date>/pm/` | 业务码 · `.gates/*` · 伪造 phase |
+| 只读 Figma / 线框 | 默认写 Figma（须「可以改 Figma」） |
+
+## 强制落盘（≥ diagnosis + 一项移交）
+
+- `pm-*-diagnosis.md`
+- `pm-*-feature-tree.md` / `design-brief.md` / `ac-draft.md`
+
+## 移交
+
+审阅 `pm/` →（可选）「可以改 Figma」→ `【Dev模式启动】` 走材料准入 + 确认规划。
+
+**PM 不替代** materials.ok / plan.ok。

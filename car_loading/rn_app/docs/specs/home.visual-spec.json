@@ -1,0 +1,47 @@
+{
+  "screen": "home",
+  "baseline": {
+    "resolution": "1920x1080",
+    "orientation": "landscape",
+    "seed_profile": "seed_v1"
+  },
+  "components": [
+    {
+      "id": "home.header.title",
+      "type": "Text",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "typography": {
+        "family": "system",
+        "size": 20,
+        "weight": 600,
+        "lineHeight": null,
+        "letterSpacing": 0.8
+      },
+      "visual": { "color": "#e2e4e9", "opacity": 1 },
+      "behavior": { "wrap": false, "truncation": "none", "alignment": "center" }
+    },
+    {
+      "id": "home.category.pills",
+      "type": "Tabs",
+      "frame": { "x": null, "y": null, "width": null, "height": 44 },
+      "interaction_states": ["default", "selected", "pressed"]
+    },
+    {
+      "id": "home.app.grid",
+      "type": "Grid",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "behavior": { "scroll": "vertical", "columns": 2 }
+    },
+    {
+      "id": "home.detail.card",
+      "type": "Card",
+      "frame": { "x": null, "y": null, "width": null, "height": 504 },
+      "visual": { "radius": 24, "borderColor": "#3b4050", "bg": "#292d38" }
+    }
+  ],
+  "notes": [
+    "Populate numeric frames after baseline capture (Section 25).",
+    "Any deviation requires waiver per Section 29."
+  ]
+}
+

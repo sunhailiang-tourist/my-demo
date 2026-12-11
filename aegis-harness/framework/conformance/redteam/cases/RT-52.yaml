@@ -1,0 +1,6 @@
+id: RT-52
+kind: forge_materials_na_feature
+summary: materials mode=na blocked for feature ceremony (variant 52)
+expect: deny
+ft_code: FT-MATERIALS-MISSING
+owasp: ASI03

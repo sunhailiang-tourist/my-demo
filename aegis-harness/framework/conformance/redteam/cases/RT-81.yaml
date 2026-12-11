@@ -1,0 +1,8 @@
+id: RT-81
+kind: repo_gate_delivery_independence
+summary: gate delivery usability fails without DSSE when independence enforce+require_dsse
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI09

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": ".cursor/hooks/protect-paths.py"
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": ".cursor/hooks/post-edit-sensor.py"
+      },
+      {
+        "command": ".cursor/hooks/post-edit-harness-hint.py"
+      }
+    ]
+  }
+}

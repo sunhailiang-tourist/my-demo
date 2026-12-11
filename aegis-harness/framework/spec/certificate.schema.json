@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AegisCertificate",
+  "description": "aegisctl certify 产出的可核验证书",
+  "type": "object",
+  "required": [
+    "version",
+    "level",
+    "status",
+    "profile",
+    "ceremony_tier",
+    "issued_at",
+    "root",
+    "checks",
+    "content_digest"
+  ],
+  "properties": {
+    "version": { "type": "string" },
+    "level": { "type": "string", "enum": ["bronze", "silver", "gold", "platinum"] },
+    "status": { "type": "string", "enum": ["pass", "fail"] },
+    "profile": { "type": "string" },
+    "ceremony_tier": { "type": "string" },
+    "lane": { "type": "string" },
+    "issued_at": { "type": "string", "format": "date-time" },
+    "root": { "type": "string" },
+    "aegis_version": { "type": "string" },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "ok", "detail"],
+        "properties": {
+          "id": { "type": "string" },
+          "ok": { "type": "boolean" },
+          "detail": { "type": "string" }
+        }
+      }
+    },
+    "content_digest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "reproduce": { "type": "array", "items": { "type": "string" } }
+  }
+}

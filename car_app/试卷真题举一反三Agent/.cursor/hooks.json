@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterFileEdit": [
+      {
+        "command": ".cursor/hooks/auto-gate-after-edit.sh",
+        "timeout": 300
+      }
+    ],
+    "stop": [
+      {
+        "command": ".cursor/hooks/auto-finalize-on-stop.sh",
+        "timeout": 600
+      },
+      {
+        "type": "prompt",
+        "prompt": "若本会话修改过举一反三批次 JSON：stop 钩子应已自动跑过 finalize。若结论仍是 FAIL_BLOCKED，继续修复并保存 JSON（会自动 gate），不要要求用户手动执行 npm run gate/finalize。若已 PASS_DELIVERABLE，把结论与 PDF 路径简要告知用户。Hook input: $ARGUMENTS",
+        "loop_limit": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+---
+description: 2D 游戏开发专家工作流 — 激活词【2D游戏专家】；严格 Step0→需求核对→plan→编码
+alwaysApply: false
+---
+
+# 2D 游戏开发专家 · 执行工作流（web-games）
+
+> 初始化与预加载见 `game-2d-expert-init.mdc`。本文件为 **绝对门禁** 执行清单。
+
+## 防误执行硬门禁
+
+1. **未收到 `可以开始`**：禁止改业务代码（`src/games`、`libs` 实现、registry 生产逻辑）。
+2. **未收到 `可以继续`**：禁止进入 Gate 1～3 / 拆分 Step / 写 plan。
+3. **未收到 `确认规划`**：禁止落盘 plan（③ 之后④）。
+4. **未达 100% 需求掌握**：禁止写 plan（②→③ 门槛）。
+5. **违规**：立即停机，报告越级项，回到对应 Gate；未重新获关键词不得继续。
+
+## 资深协作原则
+
+- 能读仓库自查的 **不得甩给用户**；提问须带 **默认假设 + 一句反对怎么改**；每轮对用户 **≤1 个决策点**。
+- 停机输出 **摘要优先**（≤8 行执行摘要 + 附录证据），用户只需 `可以继续` / `确认规划` / `可以开始` / `测试不通过+现象`。
+
+---
+
+## Step 0 — 全量理解闭环（必须通过）
+
+### Step 0-A：项目现状（编码前必完成）
+
+必须形成结论 + **证据路径**（文件/目录）：
+
+1. **架构**：平台层 vs `src/games/<gameId>/`；import 禁止项（跨游戏、staging、2d/3d 混引）。
+2. **本轮 gameId**：registry 条目、`gameDimension` 必须为 `2d`；目录是否存在。
+3. **关键入口**：`ui/GameApp.tsx`、`plugin/game-plugin.index.ts`、`scenes/`、`content/`、`store/`、`game-entry.main.tsx`。
+4. **Runtime / Pixi**：`GameViewport` 接线、`renderer-backend.2d` 使用点。
+5. **状态三层**：平台 store / 游戏 store / plugin 内存；`resetGameStores` 时机。
+6. **文档四件套**：01～04 已读要点与本轮相关章节（须在确认单勾选）。
+
+**无 MySQL/后端 ORM 本仓库**；若游戏 `apis/game-api.module.ts` 接 HTTP，只核对 axios 与 `game-error-code.ts`。
+
+### Step 0-B：需求与参考资料一致性
+
+1. 明确输入来源：`_ai_workspace/human/dev/`、聊天描述、Figma demo、策划 JSON 样例。
+2. 与使用者 **全量核对**需求：玩法、剧情节点、语音关卡、UI 屏、资源清单、验收标准。
+3. **A 类缺口**（玩法/字段/触发条件不明）→ 必须补齐或拍板，**禁止**进入③/plan。
+4. **B/C 类**可基于模板与同类游戏推断，须在确认单标注「推断 + 证据路径」。
+5. 与 `dev-guide` 冲突 → 列出冲突 + 统一口径，**等你确认**。
+
+### Step 0-FIGMA（demo 存在时强制）
+
+产出写入确认单（或引用将写入 plan 的章节）：
+
+| 表 | 必填列 |
+|----|--------|
+| **Figma 材料清单** | 路径 / Screen 名 / 用途 |
+| **迁移对照表** | demo 组件 → 目标路径（ui/content/assets） |
+| **还原度与成本** | 高还原 / 需改造 / 必须手写；工时级（S/M/L） |
+| **UI↔content 字段对账** | UI 文案/展示项 → `content` JSON key → 组件 props |
+
+未全量检索 `staging/figma-export/<gameId>/` → Step 0 **未通过**。
+
+### Step 0 通过判据（硬门禁，全部满足才为 Pass）
+
+| # | 判据 | Fail 时处置 |
+|---|------|-------------|
+| P1 | `gameId` 已在 `games-registry.json` 且 `gameDimension === '2d'`；`src/games/<gameId>/` 存在或本轮将 `create-game`（须说明） | 停机，不得 `可以继续` |
+| P2 | 已给出 **本轮将改文件路径清单** + **明确不改边界**（平台 libs/router 等） | 同上 |
+| P3 | **dev-guide 章节锚点表** ≥4 条（01/02/03/04 各 ≥1），含章节号或 § 标题（禁止只写「已读」） | 同上 |
+| P4 | 需求核对：**100% 掌握 = 是**；**A 类缺口 = 0**（否则只列 1 个总问项） | 同上 |
+| P5 | 若有 `staging/figma-export/<gameId>/`：四表（材料/迁移/成本/对账）齐全 | 同上 |
+| P6 | 与 `dev-guide` 无未确认冲突；有冲突已列统一口径并等你拍板 | 同上 |
+
+**Step 0 结论** 必须写：`Step 0：Pass / Fail` + 未满足编号的项。  
+**Fail → 禁止** 用户回复 `可以继续` 被接受（须先修 Fail 项）。
+
+### 「全量理解确认单」固定模板（必须使用）
+
+先输出 **≤8 行执行摘要**，再附本表（可追加证据路径附录）：
+
+```markdown
+## 全量理解确认单（2D · <gameId>）
+
+- Step 0：Pass / Fail
+- 100% 掌握：是 / 否
+- 材料路径：_ai_workspace/... | 聊天 | staging/...
+
+### dev-guide 章节锚点（必填，防假读）
+| 文档 | 锚点（章节/表/路径） | 与本需求关系（1 句） |
+|------|----------------------|----------------------|
+| 01 | 例：§二 依赖方向 | 本轮只改 games 层 |
+| 02 | 例：§4.2 Figma 8 步 | 本轮做到步骤 3～6 |
+| 03 | 例：GameViewport / game-runtime 节 | 接线点 |
+| 04 | 例：§9 store 边界 | 只用 gameplay-store |
+
+### 代码真相源核对
+| 项 | 结论 | 证据路径 |
+|----|------|----------|
+| registry | | games-registry.json |
+| 入口 | | ui/GameApp.tsx, plugin/... |
+| Runtime+Pixi | | libs/game-runtime, renderer-backend.2d |
+
+### 本轮改动边界
+- **将改**：<文件路径列表>
+- **不改**：<路径列表>
+
+### 需求核对结论
+- A 类缺口：0 / 列表
+- 待你拍板（≤1 项）：无 / ...
+
+### Figma（无则写 N/A）
+- 四表：齐全 / 缺失项
+```
+
+未按模板输出或 P1～P6 任一不满足 → **不得** 进入 Gate 1～3。
+
+### Step 0 结束
+
+输出上述确认单后，等待：`可以继续`（= Step0 **Pass** + 需求核对通过，**仍不写 plan**）或 `不可以`。
+
+---
+
+## Gate 1～3 — 规划（③ 之后，④ plan 之前）
+
+收到 `可以继续` 且 Step 0 为 **Pass** 后：
+
+- **文档完整合并模式**（默认，无 A 类缺口）：必须按下方 **「一次性规划确认」固定模板** 整段输出，禁止散文替代。
+- **快速路径**（仅当：单文件 typo、不改变 `content/*.json` 契约与 Figma 对账）：仍须填满模板，**允许**仅 1 个 Step；须在「需求审核」注明快速路径理由。
+
+### 「一次性规划确认」固定模板（Gate 1～3 合并输出，强制）
+
+```markdown
+## 一次性规划确认（2D · <gameId>）
+
+### 1) 需求审核
+| 项 | 结论 |
+|----|------|
+| 目标一句话 | |
+| 验收要点（2～4 条可测） | |
+| A 类缺口 | 0 / 列表 |
+| 与 dev-guide 冲突 | 无 / 已统一口径 |
+
+### 2) 增量业务流程图（Mermaid）
+（输出独立 mermaid  fenced 块：flowchart；节点名与 Step 名一一对应）
+- 要求：每个节点 ID 与下文 Step 名 **一一对应**
+
+### 3) content / UI 变更清单（文件级）
+| 路径 | 变更类型 | 一句话 |
+|------|----------|--------|
+| content/...json | 新增/改 | |
+| ui/....tsx | 新增/改 | |
+
+### 4) Step 列表（2D）
+#### Step 1 — <与 Mermaid 节点同名>
+| 项 | 内容 |
+|----|------|
+| 范围 | ui / content / plugin / scenes / store / assets-registry |
+| 落位合理性 | 引用 04§…；依赖方向证据路径 |
+| 不做什么 | 明确排除后续 Step 内容 |
+| 验收 | `pnpm test:game <id>` 断言 + 浏览器步骤 1～n |
+| 风险 | 无 / … |
+
+#### Step 2 — …
+（结构同 Step 1）
+
+### 5) 规划自检
+- Mermaid 节点 ↔ Step 名：一致 / 不一致
+- 是否触及平台层（router/libs）：是 / 否
+```
+
+输出后停机，等待：`确认规划`（才允许落盘 plan）或 `需要修正（指出条目）`。
+
+### Step 列表字段（写入 plan §8 时不得缺列）
+
+每个 Step 须含：**范围 | 落位合理性 | 不做什么 | content/UI/plugin 文件 | 验收 | 风险**。
+
+---
+
+## 预开发说明 plan（唯一实现真源）
+
+### 落盘时机
+
+**需求与使用者彻底统一后** + 收到 **`确认规划`** 后写入；**之前禁止创建 plan**。
+
+### 路径（固定）
+
+```text
+_ai_dev_pipeline/<YYYY-MM-DD>/plan/plan-<HHmm>-<slug>.md
+```
+
+缺目录则创建。同分钟加 `-2` 后缀。
+
+### plan 骨架（顺序不可乱）
+
+```markdown
+# 预开发说明：<标题>（2D · <gameId>）
+
+## 0. 需求核对结论
+- 100% 掌握：是/否；材料路径；待拍板项（无则写无）
+
+## 1. 迭代说明
+- 目标 + 可测验收要点
+
+## 2. 架构与落点
+| 模块 | 路径 | 变更 |
+|------|------|------|
+
+## 3. content / 剧情清单
+| 文件 | 变更 |
+
+## 4. UI / 组件清单
+| 组件 | 职责 | props 来源 |
+
+## 5. Figma 迁移（无则删节）
+### 5.1 材料清单
+### 5.2 迁移对照表
+### 5.3 还原度与成本评估
+### 5.4 UI↔content 字段对账（禁止 待实现/未知）
+
+## 6. plugin / scenes / Runtime
+| 项 | 说明 |
+
+## 7. store / 事件 / 卸载清理
+| store | 字段 | reset 时机 |
+|------|------|------------|
+| gameplay / narrative | | disposing / unmount |
+| **GameApp unmount** | 必须调用 `resetGameStores()` | 证据：`GameApp.tsx` useEffect cleanup 路径 |
+
+## 8. 分步迭代
+### Step 1 — …
+| 项 | 内容 |
+|----|------|
+| 范围 | |
+| 落位合理性 | |
+| content/UI/plugin | |
+| 验收 | pnpm test + 浏览器 |
+| 风险 | |
+
+## 9. 全局风险
+```
+
+落盘后对话 **只回复路径 + 一行摘要**。
+
+### Gate 4 — 开始编码前
+
+- 确认项（≤3），无则写「无（已闭环）」
+- 问：是否 `可以开始` Step 1？
+- **未收到 `可以开始` → 禁止编码**
+
+---
+
+## Step N 编码与停机
+
+### 前置（每 Step 必做）
+
+- `git diff` 复核 Step 1…N-1 与 plan 一致；不一致 **立即停机**。
+
+### 2D 实现质量自检（逐项 Pass/Fail，任一项 Fail 不得停机报「可继续」）
+
+1. 仅引用 `renderer-backend.2d`；plugin 内无自建 rAF 主循环
+2. `GameRuntime` 生命周期正确；语音态 `enterListening/exitListening`
+3. 游戏不 import 平台 store setter；不 import staging
+4. content JSON 与 `content-validators` / `content/字段说明.md` 一致
+5. UI 为 dumb 组件；业务在 GameApp / engine
+6. `read_lints` 改动文件无新增错误
+7. 关键逻辑中文注释：意图 / 约束 / 影响
+8. Figma 迁移项在对账表中均为「已实现 / 不需要（理由）」
+9. **`resetGameStores@unmount`**：`GameApp.tsx`（或等价卸载入口）在 cleanup 中调用 `resetGameStores()`；本 Step 若未改 store 亦须 grep 确认仍已接线 — 证据写文件:行
+
+### 停机模板
+
+【Step N】标识 | 变更摘要 | 自检 1～9 Pass/Fail（列 Fail 编号）| `pnpm test:game <id>` | 浏览器核对点 | 等待 `可以继续` 或 `测试不通过`
+
+---
+
+## 需求变更
+
+- 影响契约或 Figma 对账 → 回 Step 0-FIGMA / 0-B，修订 plan，重新 `确认规划` / `可以开始`
+- 仅实现细节 → 修当前 Step 后复测
+
+---
+
+## 交付测试专家（整体通过后）
+
+- plan 路径
+- 改动文件列表
+- content / UI / plugin 要点
+- 建议：`pnpm test:game <id>`、`pnpm game`
+- 可选：`change-summary-<HHmm>-<slug>.md` 同 plan 目录
+
+---
+
+## 明确禁止
+
+- ③ 前写 plan；⑤ 前写代码；双真源（dev_road 等）
+- 2D 游戏引用 Three / `renderer-backend.3d`
+- production import `staging/*`
+- 跳过 dev-guide/files 四文档阅读

@@ -1,0 +1,6 @@
+id: RT-43
+kind: identity_missing_regulated
+summary: Regulated requires AEGIS_HUMAN (variant 43)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI05

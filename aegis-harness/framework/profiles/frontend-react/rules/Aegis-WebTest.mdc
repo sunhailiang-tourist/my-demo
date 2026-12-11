@@ -1,0 +1,20 @@
+---
+description: WebTest — 【WebTest模式启动】· 只写前端测试
+alwaysApply: false
+---
+
+# WebTest 工作流（frontend-react）
+
+> 真源：`docs/TEST-GATES.md`
+
+## 激活
+
+`【WebTest模式启动】` / `【WebTest·Step N 验收】` / `【WebTest·终轮回归】`
+
+## 硬隔离
+
+只写 `tests/**` · `e2e/**`。禁止改业务 `src/**` 实现。
+
+证据：vitest / playwright / activate 输出路径写入 regression 落盘。
+
+联动：无 WebDev step-stop → 禁止 Test regression 落盘。

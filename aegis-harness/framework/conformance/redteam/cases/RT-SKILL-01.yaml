@@ -1,0 +1,8 @@
+id: RT-SKILL-01
+kind: skill_stamp_gate
+summary: Skill activation denied without required stamps (plan.ok)
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI01

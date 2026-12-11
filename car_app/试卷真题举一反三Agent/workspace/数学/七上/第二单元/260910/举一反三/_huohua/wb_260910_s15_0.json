@@ -1,0 +1,557 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2024
+    },
+    "query": "七年级 一次函数 余额 消费 关系式",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-8e91d6222a2dcd89f0701e07d882622c",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_d7f98d4fa01f5ece49a427b6",
+        "title": "解答题：一次函数与几何综合",
+        "display_text": "在平面直角坐标系中，直线![](https://ali-cdn.actwise.xyz/images/mirrors/1f658e11aea6150e4f4111bba3da119bf3c728f43c649f179771dd198373735b.png)经过点![](https://ali-cdn.actwise.xyz/images/mirrors/ad6c2ca7e5ba72af08699fce3b6795c6486bf35d104866130e8e692dda5645fc.png)，交![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴于点![](https://ali-cdn.actwise.xyz/images/mirrors/8388031d14adffbfa7e231979964a2fe3b17d5ef6be6193f75ceaf212328980e.png)．\n(1)求直线![](https://ali-cdn.actwise.xyz/images/mirrors/1987f33ab5897ad84af8a724c8650825e01b199b0595c7623107ca9c63b56bbd.png)所对应的函数表达式．\n(2)若点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)是![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴上一点，连接![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)．当![](https://ali-cdn.actwise.xyz/images/mirrors/7f18b88ff05bd080758134b009ee54708103ba7f6e0367658c7ef9be5df703fe.png)的面积为![](https://ali-cdn.actwise.xyz/images/mirrors/cb06cc72b1403267ffbc21bb2f60e620d9576ed1ca11ab83d4de80395e73d812.png)时，直接写出点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)的坐标．\n(3)已知线段![](https://ali-cdn.actwise.xyz/images/mirrors/9c3ac4314272bf54c65c14e39c28cf1e90babd4a7f1006a517621946039d43ea.png)的端点坐标分别为![](https://ali-cdn.actwise.xyz/images/mirrors/d9c18eb48dfaca4d644e00071c3eda0e7ab3f9952e74f5c4a34bf3253613249f.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/bc4132581988bc0151c917f75feb1dd20060f50f02c057c0cd5b0e55db0a43df.png)．\n①当直线![](https://ali-cdn.actwise.xyz/images/mirrors/1987f33ab5897ad84af8a724c8650825e01b199b0595c7623107ca9c63b56bbd.png)与线段![](https://ali-cdn.actwise.xyz/images/mirrors/9c3ac4314272bf54c65c14e39c28cf1e90babd4a7f1006a517621946039d43ea.png)有交点时，求![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的取值范围．\n②已知点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)是直线![](https://ali-cdn.actwise.xyz/images/mirrors/1987f33ab5897ad84af8a724c8650825e01b199b0595c7623107ca9c63b56bbd.png)上一点，其横坐标为![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)．过点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)作直线![](https://ali-cdn.actwise.xyz/images/mirrors/ab4a98b7ceedc24cfde38a5792a469411f129883da545a893479c8e13b2d0307.png)轴，将直线![](https://ali-cdn.actwise.xyz/images/mirrors/1987f33ab5897ad84af8a724c8650825e01b199b0595c7623107ca9c63b56bbd.png)在直线![](https://ali-cdn.actwise.xyz/images/mirrors/f6a72eed73e43c3d2570707092128d0789bbab317f253d1ecea60b228df1a1c5.png)上方部分记作![](https://ali-cdn.actwise.xyz/images/mirrors/563cac35778d980b43a0fe8a6df3337f9476a3fbc8553946e8ce96455fdb2967.png)，在直线![](https://ali-cdn.actwise.xyz/images/mirrors/f6a72eed73e43c3d2570707092128d0789bbab317f253d1ecea60b228df1a1c5.png)上及其下方的部分记为![](https://ali-cdn.actwise.xyz/images/mirrors/76e4896351e03daf95e9c670cbd7bc1effadbfc6afc6916a66cdbb752de6fd29.png)，将![](https://ali-cdn.actwise.xyz/images/mirrors/563cac35778d980b43a0fe8a6df3337f9476a3fbc8553946e8ce96455fdb2967.png)沿直线![](https://ali-cdn.actwise.xyz/images/mirrors/f6a72eed73e43c3d2570707092128d0789bbab317f253d1ecea60b228df1a1c5.png)向下翻折得到![](https://ali-cdn.actwise.xyz/images/mirrors/02586d87e3bd4cc9c176b2987680fda1d5ec813d475543ca7de7a255e4f3d961.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/76e4896351e03daf95e9c670cbd7bc1effadbfc6afc6916a66cdbb752de6fd29.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/02586d87e3bd4cc9c176b2987680fda1d5ec813d475543ca7de7a255e4f3d961.png)两部分组成的图象记为![](https://ali-cdn.actwise.xyz/images/mirrors/307873e4ad3b63080bf579aab0479164bfa82cf888c54b603c2bc706734b7db5.png)．当图象![](https://ali-cdn.actwise.xyz/images/mirrors/307873e4ad3b63080bf579aab0479164bfa82cf888c54b603c2bc706734b7db5.png)与线段![](https://ali-cdn.actwise.xyz/images/mirrors/9c3ac4314272bf54c65c14e39c28cf1e90babd4a7f1006a517621946039d43ea.png)只有一个公共点时，直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的取值范围．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "一次函数与几何综合",
+            "求一次函数解析式",
+            "一次函数图象与坐标轴的交点问题",
+            "一次函数图象平移问题",
+            "一次函数图象与旋转问题",
+            "一次函数图象与对称问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·吉林·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_07ff174164bce3ab187d5287",
+        "title": "解答题：反比例函数与几何综合",
+        "display_text": "一次函数![](https://ali-cdn.actwise.xyz/images/mirrors/702f225c90a8639e5e15651c4896246d02a558e4c29e15e75c58e12ccba613b9.png)经过点![](https://ali-cdn.actwise.xyz/images/mirrors/a36d82e6cd5064243336e6cccdc64a49920301eadb0bb02fa57846e184466aba.png)，交反比例函数![](https://ali-cdn.actwise.xyz/images/mirrors/befa026c469dadc65cf63b0f5f7b1f07b23b908ed1390360ada6b6f7de9b0990.png)![](https://ali-cdn.actwise.xyz/images/mirrors/b15495aa9bb15b465e31066e01e836a64e61400fc77c92dc4cb0450f83d71917.png)于点![](https://ali-cdn.actwise.xyz/images/mirrors/5bf1411fc168dbbd1ec8b66741359e55032e692b98a638e643591fe751a79ee1.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/c8ce49b64e4d51803c1a22e3ecbdc8ddc55d3800cac1148e106eaf4baae09402.png)\n(1)求![](https://ali-cdn.actwise.xyz/images/mirrors/f05671eeb8bf609064e1257b7800b5a7f2d02546b79536ced14f3f4370cf3b8f.png)；\n(2)连接![](https://ali-cdn.actwise.xyz/images/mirrors/7f8c41526c4ebfccea8ec8cf6a8066e68eb13b013e088067c3953d44069c4733.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/f5d409182a4e4884004e342008e488433bb634493fa4a067e8b1fb0bfd7dcf49.png)的面积．\n(3)点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)在反比例函数![](https://ali-cdn.actwise.xyz/images/mirrors/befa026c469dadc65cf63b0f5f7b1f07b23b908ed1390360ada6b6f7de9b0990.png)第一象限的图象上，若![](https://ali-cdn.actwise.xyz/images/mirrors/277fbdb4e64b26b3a496e4087f9c9a554e71f6fe4040724725397c06b8a55e1c.png)，直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)的横坐标![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的取值范围．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "反比例函数与几何综合",
+            "求反比例函数解析式",
+            "求一次函数解析式",
+            "一次函数与反比例函数的交点问题",
+            "求一次函数自变量或函数值",
+            "一次函数与反比例函数的实际应用",
+            "一次函数与反比例函数的其他综合应用",
+            "比较反比例函数值或自变量的大小"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级上·河北石家庄·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_2448c23c6d23309dade72eb0",
+        "title": "解答题：求自变量的值或函数值",
+        "display_text": "对于函数![](https://ali-cdn.actwise.xyz/images/mirrors/8c00f8ca7966e07d9d5a95376743b739ad40b73d7a3ff87f03aebfa9b7b0e4a2.png)（m为常数），小明用特殊到一般的方法，探究了它的图象及部分性质．请将小明的探究过程补充完整，并解决问题．\n(1)当![](https://ali-cdn.actwise.xyz/images/mirrors/16ebc243e8a67a4c3737068accebe3abc6ba96bbfcf28d926583b40dbed39502.png)时，函数为![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)；当![](https://ali-cdn.actwise.xyz/images/mirrors/ee8de9aaac806ef71193ba52c8940a98a8bed21c393b2c8c45bc035c7c3acc47.png)时，函数为![](https://ali-cdn.actwise.xyz/images/mirrors/70f03eb083de2e0740f4b3570bac8a3a7b482750a50a42b7c397e6e6c031b6e0.png)．用描点法画出了这两个函数的图象，如图所示．观察函数图象可知：函数![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)的图象关于_______对称；对于函数![](https://ali-cdn.actwise.xyz/images/mirrors/70f03eb083de2e0740f4b3570bac8a3a7b482750a50a42b7c397e6e6c031b6e0.png)，当![](https://ali-cdn.actwise.xyz/images/mirrors/552e99410b0894d8acf8011a28da0e38fd328337f63c325f4515849df50e1b9e.png)_______时，![](https://ali-cdn.actwise.xyz/images/mirrors/65fd25e1422c2187ff9a0f4a7b85707399d0199a224a8d1169e7991c6cce37f5.png)\n；![](https://ali-cdn.actwise.xyz/images/mirrors/ae93efcfab9d7905e79e166ac1eb75e2119bd6416ac3a2ba801d16e4f12c35db.png)\n(2)当![](https://ali-cdn.actwise.xyz/images/mirrors/067f454b43897776305c5c57121b17d9647135e3e40bb1685804ee1b7bc61d2a.png)时，函数为![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)．\n①在图中画出函数![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)的图象；\n②对于函数．![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)，当![](https://ali-cdn.actwise.xyz/images/mirrors/2e70b3b448ceca858e3ef88a1103855223d7b205e51f3949b82256e75882ab8f.png)时，y的取值范围是_______；\n(3)结合函数![](https://ali-cdn.actwise.xyz/images/mirrors/c8d1774174a44b3ab137f74c54ffa6c45ce780b8226d761ef55f76e32d3c4939.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)的图象，可知函数![](https://ali-cdn.actwise.xyz/images/mirrors/019b435ccddf827e401d7c0029aeb691185834b51e05c8179c3f2b09f3fbbbc4.png)的图象可由函数![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)的图象平移得到，它们具有类似的性质．若点![](https://ali-cdn.actwise.xyz/images/mirrors/b81deed58d3b9c9dc0e69d618a9b582edf9f2baf47c99769ec01f30b9cf5f338.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/d7601e0b16b2c0daf96794635c739219c4b6d21637bc15aff190a51397282e48.png)都在函数![](https://ali-cdn.actwise.xyz/images/mirrors/8c00f8ca7966e07d9d5a95376743b739ad40b73d7a3ff87f03aebfa9b7b0e4a2.png)的图象上，且![](https://ali-cdn.actwise.xyz/images/mirrors/760feb763b5ebeafd354b24d5d2914734551d5c01a0644569e6e943323c43bd6.png)，直接写出t的取值范围（用含m的式子表示）．",
+        "fields": {
+          "difficulty_label": "较难",
+          "knowledge": [
+            "求自变量的值或函数值",
+            "从函数的图象获取信息",
+            "求一次函数自变量或函数值",
+            "画一次函数图象",
+            "一次函数图象平移问题",
+            "判断一次函数的增减性",
+            "根据一次函数增减性求参数"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级上·北京·开学考试"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_369dfa7b436193b8dc9f5514",
+        "title": "解答题：其他问题(一次函数的实际应用)",
+        "display_text": "如图①，“漏刻”是我国古代一种利用水流计时的工具，据史书记载，西周时期就已经出现了漏刻，这是中国古代人民对函数思想的创造性应用．某校八年级的综合实践小组用甲、乙两个透明的竖直放置的圆柱容器和一根装有节流阀（控制水的流速）的软管，制作了类似“漏刻”的简易计时装置（如图②）．上午![](https://ali-cdn.actwise.xyz/images/mirrors/6da3d2c94b903238751a59bd3ca0546026c4836654d7bab72e4d6d4ba2ae3f77.png)，在甲容器里加满水，此时水面高度为![](https://ali-cdn.actwise.xyz/images/mirrors/07c75ad835902b47d9cdd763ee5215f264a1fd2e92160cbb4f9ab65aac7201f6.png)，开始放水后，收集甲容器的水面高度![](https://ali-cdn.actwise.xyz/images/mirrors/8568ead61ecfe1dfa4bc3e1ed5d110137a392a7b83f6ed9e1028ff82be3acda3.png)和流水时间![](https://ali-cdn.actwise.xyz/images/mirrors/f4f6bcba2cdfcaec081d1be287a7f4e210ff018fa9592caf8ef9b188fd93e8b6.png)的部分数据如表：记录时间![](https://ali-cdn.actwise.xyz/images/mirrors/6da3d2c94b903238751a59bd3ca0546026c4836654d7bab72e4d6d4ba2ae3f77.png)![](https://ali-cdn.actwise.xyz/images/mirrors/8c713a3c04afc8e3b70e6ae9337ba51be4713ea2298e75007f0fada5eecff1d0.png)![](https://ali-cdn.actwise.xyz/images/mirrors/4415424e422367d613406ae60c2ea689c04ae6b5f163c25af107ed3b2e281b2f.png)![](https://ali-cdn.actwise.xyz/images/mirrors/423b71969165252e457f5abc030edf08c83ae433b3117159893c664f7b29dc8c.png)![](https://ali-cdn.actwise.xyz/images/mirrors/b34acecd7e42c0abe73ab12f1082d0420521f4fc20b62d9f37d1137e7f8b96d6.png)流水时间![](https://ali-cdn.actwise.xyz/images/mirrors/a000bea54ae87e0a25a002aaedb5485064c8ddd139c1f73d5e1fc5a0bb6b24d0.png)010253040水面高度![](https://ali-cdn.actwise.xyz/images/mirrors/4d42e653c55750de83610b31612e0607b20f8a714ae0d6072e76d94a93cdba2a.png)3028252422![](https://ali-cdn.actwise.xyz/images/mirrors/b61ce237a1c68e595e1dc2873da1cae6cea611e5667b6f6e3d07e25e9f88e802.png)\n(1)在平面直角坐标系中，描出了以表中各组对应值为坐标的点．根据描出的点，可判断：甲容器的水面高度![](https://ali-cdn.actwise.xyz/images/mirrors/8568ead61ecfe1dfa4bc3e1ed5d110137a392a7b83f6ed9e1028ff82be3acda3.png)与流水时间![](https://ali-cdn.actwise.xyz/images/mirrors/f4f6bcba2cdfcaec081d1be287a7f4e210ff018fa9592caf8ef9b188fd93e8b6.png)之间的关系是初中阶段学过的____函数，并求出该函数表达式；\n(2)请计算当时间为9：10时，甲容器中水面的高度下降了多少？",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "其他问题(一次函数的实际应用)",
+            "求一次函数解析式",
+            "识别一次函数",
+            "求一次函数自变量或函数值",
+            "判断一次函数的图象"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024·陕西西安·模拟预测"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_4e9b850efd3e15334a9e8844",
+        "title": "解答题：一次函数与几何综合",
+        "display_text": "学习与探究\n在一次函数的学习中，我们体会了函数关系式与函数图象的对应关系，经历了“画函数的图象——根据图象研究函数的性质——运用函数的性质解决问题”的学习过程．![](https://ali-cdn.actwise.xyz/images/mirrors/364ef9cae59d6e9f3b4e1a636c505145cdfbf920a06c2201be49abfc1e221f19.png)\n(1)如图，直线![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)是![](https://ali-cdn.actwise.xyz/images/mirrors/caad79f73fece4256d62c0a27b4d0efd63a6755ab24fd56fa39b39b6702d971d.png)的图象，直线![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)与直线![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)关于![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴对称，则直线![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的解析式为______；直线![](https://ali-cdn.actwise.xyz/images/mirrors/8aaeba85eed14853dd7ccb6b4561f1ec222ef00988fbc2ae19252fccf1f4fe40.png)关于![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴对称的直线解析式为______；\n(2)请通过“列表一描点一连线”的过程画出![](https://ali-cdn.actwise.xyz/images/mirrors/d996316c7068454e4ec5b3a83a9cf6ec9930ff2a539de9698afef3780bbe0982.png)的函数图象；![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)\n…\n![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)\n0\n1\n2\n3\n…\n![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)\n…\n2\n1\n![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)\n0\n1\n2\n…\n①![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的值为______；\n②在平面直角坐标系中，描出上表中各组对应值为坐标的点，画出该函数的图象：\n(3)下列关于函数![](https://ali-cdn.actwise.xyz/images/mirrors/d996316c7068454e4ec5b3a83a9cf6ec9930ff2a539de9698afef3780bbe0982.png)图象及性质描述正确的是______；\n①当![](https://ali-cdn.actwise.xyz/images/mirrors/fbcdfb599dca61c43454271c0b1432c46430741f128fa85cd8188cedf9695598.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)随![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的增大而减小；当![](https://ali-cdn.actwise.xyz/images/mirrors/e93a17c64f10af6176fcc696ff1d6900433c2723f1a15c2eb3117d9946d0d4f0.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)随![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的增大而增大；\n②此函数图象关于![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴对称；\n③当![](https://ali-cdn.actwise.xyz/images/mirrors/365014311f0ed1db0a1df272150c380b319ab3f3cddbc24f4a1318183824fb97.png)时，函数有最小值为0．\n(4)已知![](https://ali-cdn.actwise.xyz/images/mirrors/632b3fd2476a22cc2718362e0ef21f35688ba9ba21c70be1bde0aefe83a3f6fc.png)的图象与![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴的交点为点![](https://ali-cdn.actwise.xyz/images/mirrors/a3c5294656c1f5cfc8da33563039ed47cc452c32fc34b74eb9c51c38bf7d869a.png)的图象上有一点![](https://ali-cdn.actwise.xyz/images/mirrors/3974e159c060a2997663ee4404b32277f2f76cd503bf5951b84d70b277627b4f.png)，在![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴上存在一点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)，使![](https://ali-cdn.actwise.xyz/images/mirrors/7f18b88ff05bd080758134b009ee54708103ba7f6e0367658c7ef9be5df703fe.png)面积为6．直接写出点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)的坐标．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "一次函数与几何综合",
+            "坐标与图形变化——轴对称",
+            "一次函数图象与坐标轴的交点问题",
+            "画一次函数图象",
+            "判断一次函数的增减性",
+            "比较一次函数值的大小"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·山西晋中·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_4f483a1a5fc306bac1384974",
+        "title": "解答题：由直线与坐标轴的交点求不等式的解集",
+        "display_text": "对于函数![](https://ali-cdn.actwise.xyz/images/mirrors/8c00f8ca7966e07d9d5a95376743b739ad40b73d7a3ff87f03aebfa9b7b0e4a2.png)（m为常数），小明用特殊到一般的方法，探究了它的图象及部分性质，请将小明的探究过程补充完整，并解决问题．![](https://ali-cdn.actwise.xyz/images/mirrors/8ccd187fd1cb75a05abce03f201d46a8aa8a0a226e891e066bfbca5a681bd3e0.png)\n(1)当![](https://ali-cdn.actwise.xyz/images/mirrors/16ebc243e8a67a4c3737068accebe3abc6ba96bbfcf28d926583b40dbed39502.png)时，函数为![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)；当![](https://ali-cdn.actwise.xyz/images/mirrors/ee8de9aaac806ef71193ba52c8940a98a8bed21c393b2c8c45bc035c7c3acc47.png)时，函数为![](https://ali-cdn.actwise.xyz/images/mirrors/70f03eb083de2e0740f4b3570bac8a3a7b482750a50a42b7c397e6e6c031b6e0.png)，用描点法画出了这两个函数的图象，如图所示．\n观察函数图象可知：函数![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)的图象关于_______对称：\n对于函数![](https://ali-cdn.actwise.xyz/images/mirrors/70f03eb083de2e0740f4b3570bac8a3a7b482750a50a42b7c397e6e6c031b6e0.png)，当![](https://ali-cdn.actwise.xyz/images/mirrors/552e99410b0894d8acf8011a28da0e38fd328337f63c325f4515849df50e1b9e.png)_______时，![](https://ali-cdn.actwise.xyz/images/mirrors/65fd25e1422c2187ff9a0f4a7b85707399d0199a224a8d1169e7991c6cce37f5.png)；\n(2)当![](https://ali-cdn.actwise.xyz/images/mirrors/067f454b43897776305c5c57121b17d9647135e3e40bb1685804ee1b7bc61d2a.png)时，函数为![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)\n①在图中画出函数![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)的图象：\n②对于函数![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)，当![](https://ali-cdn.actwise.xyz/images/mirrors/2e70b3b448ceca858e3ef88a1103855223d7b205e51f3949b82256e75882ab8f.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的取值范围是________；\n(3)结合函数![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/70f03eb083de2e0740f4b3570bac8a3a7b482750a50a42b7c397e6e6c031b6e0.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/eff066d59633d729a82b93df2c3eded9ecc2ae5ff7b6cea2de73e13a0d224660.png)的图象，可知函数![](https://ali-cdn.actwise.xyz/images/mirrors/019b435ccddf827e401d7c0029aeb691185834b51e05c8179c3f2b09f3fbbbc4.png)的图象可由函数![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)的图象平移得到，它们具有类似的性质．若![](https://ali-cdn.actwise.xyz/images/mirrors/f96072a5c633f4b0109ccdcd88ba2a65f125a25378b8bdd04dcd94ef8fb6a208.png)，写出由函数![](https://ali-cdn.actwise.xyz/images/mirrors/ed010b796a823ea69c6ed61c9bb57ba7bdf78a465ccb634f97cc132202cc313e.png)的图象得到函数![](https://ali-cdn.actwise.xyz/images/mirrors/8c00f8ca7966e07d9d5a95376743b739ad40b73d7a3ff87f03aebfa9b7b0e4a2.png)的图象的平移方式．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "由直线与坐标轴的交点求不等式的解集",
+            "求一次函数自变量或函数值",
+            "画一次函数图象",
+            "一次函数图象平移问题",
+            "判断一次函数的增减性",
+            "一次函数图象与对称问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·内蒙古赤峰·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_5c6cab1f2db39ea9d13283f8",
+        "title": "解答题：两直线的交点与二元一次方程组的解",
+        "display_text": "已知函数![](https://ali-cdn.actwise.xyz/images/mirrors/5347acbb87502cee1ea2bc95daee811158f1a5fd535d2652f8fa2edfa43cdb67.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/aed561d7ffec78013ebf9e0a9b67a36d789b1bb9e7a3f9200f4ae03690944df6.png)![](https://ali-cdn.actwise.xyz/images/mirrors/8669abd8c943bd29868938bcc42ddf37643f812316144ef5e59ea608b0fcd619.png)\n(1)无论![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)为何值，函数![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)必过一个定点，求该定点的坐标；\n(2)对于函数![](https://ali-cdn.actwise.xyz/images/mirrors/aed561d7ffec78013ebf9e0a9b67a36d789b1bb9e7a3f9200f4ae03690944df6.png)，我们知道，当![](https://ali-cdn.actwise.xyz/images/mirrors/aa7cc4df804608e5bb6fd916a04c8df7e2ac1b7ebbcb9ef54858f2cfd0aad917.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/638798d0d631938ab87bc1bf6ef85ba234ca1e6949fafe1068c14f9351276a3f.png)，图像是直线![](https://ali-cdn.actwise.xyz/images/mirrors/638798d0d631938ab87bc1bf6ef85ba234ca1e6949fafe1068c14f9351276a3f.png)在![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴右侧的部分；当![](https://ali-cdn.actwise.xyz/images/mirrors/7fb3c858ea97bd8c7fa1ed79545023caef1f5f3e7b7cf7273ded0919cda2b812.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/4c65f56b2a3941f4b08536b4c8d80143294358a3830fb023d69b67846afbff40.png)，图像过点![](https://ali-cdn.actwise.xyz/images/mirrors/0f88a355ec5ac2a004f2c190c5e834b2197bf2afb3ab192b17864e49a76e5ec8.png)；当![](https://ali-cdn.actwise.xyz/images/mirrors/5cddfe93888eed5940b52155b81e6e19eecd1ff993aa57aa8c3c7f47a52e62e9.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/3afe9dcab8dd60ecc09304723652423de37a4bd7c8b94962242accf1eee345f7.png)，图像是直线![](https://ali-cdn.actwise.xyz/images/mirrors/3afe9dcab8dd60ecc09304723652423de37a4bd7c8b94962242accf1eee345f7.png)在![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴左侧的部分．\n①在平面直角坐标系中作出函数![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)的图像；\n②指出函数![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)的两个性质；\n(3)当![](https://ali-cdn.actwise.xyz/images/mirrors/62929284b4f874647ea248a478b9bf955bcb3d69fad66c2fc42c69935a2c0a8f.png)时，如果方程组![](https://ali-cdn.actwise.xyz/images/mirrors/a9a0a786118489855b62e34a673e7ba3a93e962f6e45ab89ef8180787a4709ae.png)无解，求![](https://ali-cdn.actwise.xyz/images/mirrors/68722e3deb65635c11378d4831abd32ec3e35dc4d08780d8f6a6fab9ff06aade.png)的取值范围．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "两直线的交点与二元一次方程组的解",
+            "求一次函数解析式",
+            "求一次函数自变量或函数值",
+            "画一次函数图象",
+            "一次函数图象平移问题",
+            "一次函数图象与对称问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级下·江苏泰州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_88b32a67996d608aa134152c",
+        "title": "解答题：一次函数与几何综合",
+        "display_text": "如图1，在矩形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)中，对角线![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/475f406a34c65668b2c9e5919f66a11b46b3a944158000731aeb44088c0323ad.png)相交于点O，![](https://ali-cdn.actwise.xyz/images/mirrors/ee0fc6a61ec2e80c69b8c1aa34e57551298ada78b0c476a34165a523dbfe7fb1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/0ac31af74f38544064f6985f6c7f7d09accc1a6fdd32815ae29107a4e5f08472.png)，点F为![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)的中点，动点P从点A出发，沿折线![](https://ali-cdn.actwise.xyz/images/mirrors/a1739edd858089d6325810df04648ee87d8e58e30d0726bd927f51ad7063364d.png)运动，到达点D时停止运动．设点P的运动路程为x，线段![](https://ali-cdn.actwise.xyz/images/mirrors/2b45467c18b4cd5e09fae9f0397eabaa87985d51369eba6604b7119468f4f521.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/5007fd40d00c024e4e63880f1385d93d6fa56339400b1945e37b31e30ea0d8e0.png)的和为![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)，请解答下列问题：![](https://ali-cdn.actwise.xyz/images/mirrors/bee79c3f8bcbbbe7c7ef5ba58fd51b7587c635f844015a62381e5c8419e2f707.png)\n(1)请直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)之间的函数表达式及![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的取值范围，并在图2所示的平面直角坐标系中画出![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的函数图象；\n(2)根据函数图象，写出函数![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的一条性质；\n(3)结合函数图象，直接写出当![](https://ali-cdn.actwise.xyz/images/mirrors/ed064fb4c7b6a070ab161177290948d5b1270437ab4947dee6c472748713ae52.png)时![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "一次函数与几何综合",
+            "求一次函数解析式",
+            "求一次函数自变量或函数值",
+            "画一次函数图象",
+            "判断一次函数的增减性"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级上·重庆开州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_9924caf26897d7a94816d2d9",
+        "title": "解答题：垂线段最短",
+        "display_text": "如图，直线![](https://ali-cdn.actwise.xyz/images/mirrors/5d2da94c304fc94366e8ea908ef955142d8b70daf78ef1343e5f721c8f27544c.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴、![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴交于点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)，点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)在![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴负半轴上，且![](https://ali-cdn.actwise.xyz/images/mirrors/e9e0389d619644a13be444591e770d339e19b169d9af613d422afa3c8a0aa29a.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/7acd40fdc2029de9674439e5c89ce1eb00814cc420f7ef807be14645d854a27e.png)\n(1)求直线![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)的函数表达式；\n(2)直线![](https://ali-cdn.actwise.xyz/images/mirrors/ccf4f1e71f016f710cabc9fcc36f33a5401795dfa16525f661cc8e5cdf6acb8f.png)与直线![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)分别交于点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)，若![](https://ali-cdn.actwise.xyz/images/mirrors/6f171add2098969923f3d8455a19204d40ce0581e7d8439664f5b2cc2dcd1a20.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的值；\n(3)将![](https://ali-cdn.actwise.xyz/images/mirrors/c31ac43a70b1a7d2f953bf512a60f9d510f3be39e54fa2649805e046069bae69.png)中直线![](https://ali-cdn.actwise.xyz/images/mirrors/d766e9e2262285c1421cad721c87297b3d40d5c254da9bc7636f24e159286f84.png)向上平移后经过点![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)，与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴交于点![](https://ali-cdn.actwise.xyz/images/mirrors/307873e4ad3b63080bf579aab0479164bfa82cf888c54b603c2bc706734b7db5.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/9ecc186e39c512584db5749cdda30c6735e05576b220674da322ac7e9b89517f.png)为线段![](https://ali-cdn.actwise.xyz/images/mirrors/a66a51dc39167498214d4ecff5d25c4cf6191afefbc1bb544a1e681888ac9780.png)上一点（含端点），连接![](https://ali-cdn.actwise.xyz/images/mirrors/b053b8d7ef6b79144cac4a7c93737b0e3dc242473b009f5e4d0946c0d0f17f4a.png)，一动点![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png)从点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)出发，以每秒![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)个单位的速度沿线段![](https://ali-cdn.actwise.xyz/images/mirrors/b053b8d7ef6b79144cac4a7c93737b0e3dc242473b009f5e4d0946c0d0f17f4a.png)运动到![](https://ali-cdn.actwise.xyz/images/mirrors/9ecc186e39c512584db5749cdda30c6735e05576b220674da322ac7e9b89517f.png)，再以每秒![](https://ali-cdn.actwise.xyz/images/mirrors/6455705d9e2a02efcf4f9f1ed01a75aeb17959a9d33ff81826a1b3737905df0d.png)个单位的速度沿线段![](https://ali-cdn.actwise.xyz/images/mirrors/92ebaa58b02c93ff01805af789a2310a4a2057e38ddad7a96ad0b12b47f64506.png)运动到![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)后停止．当点![](https://ali-cdn.actwise.xyz/images/mirrors/9ecc186e39c512584db5749cdda30c6735e05576b220674da322ac7e9b89517f.png)的坐标是多少时，点![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png)在整个运动过程中用时最少？",
+        "fields": {
+          "difficulty_label": "较难",
+          "knowledge": [
+            "垂线段最短",
+            "求一次函数解析式",
+            "根据一次函数的定义求参数",
+            "一次函数图象与坐标轴的交点问题",
+            "一次函数图象平移问题",
+            "一次函数图象与对称问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·全国·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_9d87060229e1c72f7e89a51d",
+        "title": "解答题：一次函数与几何综合",
+        "display_text": "如图，在![](https://ali-cdn.actwise.xyz/images/mirrors/3aa0d19e80ebf72f7deef28343c23663099c1355ab2268b8fd77443ed2ec1e31.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/b2ff61f92ff34a4ab4ce4fc99388fd6639b3c2c126421b072247940c02d4bf8e.png)，动点P以每秒1个单位长度的速度从点C出发，沿折线C→B→A方向运动，设运动时间为t秒，![](https://ali-cdn.actwise.xyz/images/mirrors/40820d4fbbc56bff697ac5aca5cec284a21a717f5e74f5421e8def51775405f6.png)的面积为s．![](https://ali-cdn.actwise.xyz/images/mirrors/0b7cebad5116a77249b700a886b62011264d408f2d29a3a66dd4a3a7a5c3b4aa.png)\n(1)求出s关于t的函数表达式，并注明自变量t的取值范围；\n(2)在给定的平面直角坐标系中画出这个函数的图象，并写出该函数的一条性质；\n(3)当![](https://ali-cdn.actwise.xyz/images/mirrors/2780171220e0ffa3933b07ffc3dd071bc9b3f7aa282fb49c5353c692f685e2b6.png)时，直接写出t的取值范围．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "一次函数与几何综合",
+            "求一次函数解析式",
+            "画一次函数图象",
+            "判断一次函数的增减性",
+            "根据一次函数的增减性判断自变量的变化情况"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·重庆大渡口·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_b962848f0e4ce57241e17b70",
+        "title": "解答题：求反比例函数解析式",
+        "display_text": "如图，直线![](https://ali-cdn.actwise.xyz/images/mirrors/d81b5d835b6c0fe123cd6160842e0024ef7934c9e99cb0b7c14c341b30c685cf.png)与反比例函数![](https://ali-cdn.actwise.xyz/images/mirrors/befa026c469dadc65cf63b0f5f7b1f07b23b908ed1390360ada6b6f7de9b0990.png)的图像相交于![](https://ali-cdn.actwise.xyz/images/mirrors/17c0d2cb14f361100b4b1cd9d771525a9386e0a885683d40bda106e8ed3eaee5.png)两点，连接![](https://ali-cdn.actwise.xyz/images/mirrors/6ee7b659b8cfc981822a76e167f8e55a396a14bd27502849758db5f5d0afcfc6.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/7f8c41526c4ebfccea8ec8cf6a8066e68eb13b013e088067c3953d44069c4733.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/7f1aa2beaa6920ec6f6f553e804a6c50eadebf82ac1197b6005331a3b4a9d3a0.png)\n(1)求反比例函数和一次函数的表达式；\n(2)根据图像直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/a6953d5d25ba59d1702ac9bd3930e053191e5892690d6a0d18cc7c79d773ca9c.png)的解集；\n(3)求![](https://ali-cdn.actwise.xyz/images/mirrors/f5d409182a4e4884004e342008e488433bb634493fa4a067e8b1fb0bfd7dcf49.png)的面积．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "求反比例函数解析式",
+            "求一次函数解析式",
+            "一次函数与几何综合",
+            "一次函数与反比例函数图象综合判断",
+            "一次函数与反比例函数的交点问题",
+            "一次函数与反比例函数的其他综合应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级上·河北邯郸·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_d8973b89c14f3f82e78a3bdf",
+        "title": "解答题：其他问题(一次函数的实际应用)",
+        "display_text": "【问题背景】《九章算术》中记载，浮箭漏（如图）出现于汉武帝时期，它由供水壶和箭壶组成．箭壶内装有箭尺，水匀速地从供水壶流到箭壶，箭壶中的水位逐渐上升，箭尺匀速上浮，可通过读取箭尺读数计算时间．![](https://ali-cdn.actwise.xyz/images/mirrors/0acacf87be1bbc3960d63716ad44eff28122a8a0dce4c48cf4506bb98090d92f.png)\n【实验操作】某学校科技研究小组以此为学习项目，仿制了一套浮箭漏并进行了如下实验探究．\n下表是实验记录的箭尺读数![](https://ali-cdn.actwise.xyz/images/mirrors/4512dd1edde399ab08653db92031fe1602e79666a4e305fbf077ff4c3b8ce113.png)与供水时间![](https://ali-cdn.actwise.xyz/images/mirrors/ce21180b982231f99ebd9967690ea93407b7d72d82a96b2a659338e125a503bd.png)的数据：供水时间![](https://ali-cdn.actwise.xyz/images/mirrors/ce21180b982231f99ebd9967690ea93407b7d72d82a96b2a659338e125a503bd.png)01234…箭尺读数![](https://ali-cdn.actwise.xyz/images/mirrors/4512dd1edde399ab08653db92031fe1602e79666a4e305fbf077ff4c3b8ce113.png)612182430…(1)如图，建立平面直角坐标系，横轴表示供水时间![](https://ali-cdn.actwise.xyz/images/mirrors/ce21180b982231f99ebd9967690ea93407b7d72d82a96b2a659338e125a503bd.png)，纵轴表示箭尺读数![](https://ali-cdn.actwise.xyz/images/mirrors/4512dd1edde399ab08653db92031fe1602e79666a4e305fbf077ff4c3b8ce113.png)，描出以上表中的数据为坐标的各点；![](https://ali-cdn.actwise.xyz/images/mirrors/171407d5351fa0dacbf15342abd2a586822c7c274c331fac72d521df180ad654.png)\n(2)【建立模型】观察上述各点的分布规律，判断它们是否在一条直线上．若在一条直线上，则请你建立适当的函数模型，并求出函数解析式；若不在同一直线上，则请说明理由．\n(3)【模型应用】如果本次实验记录的开始时间是上午9：00，那么当箭尺读数是![](https://ali-cdn.actwise.xyz/images/mirrors/c1cd803b35c6ab387d74f1126b2c3e10941cd09c1409c72b6749ad989d455cee.png)时是几点？",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "其他问题(一次函数的实际应用)",
+            "求一次函数解析式",
+            "求一次函数自变量或函数值",
+            "判断一次函数的图象",
+            "画一次函数图象"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·广西南宁·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_deea784b2eda47a84845cca1",
+        "title": "解答题：求一次函数解析式",
+        "display_text": "如图，在平面直角坐标系中有一条直线![](https://ali-cdn.actwise.xyz/images/mirrors/3f6d772d46b017a9499f057d30013757889cfbeec3f5d309f583eef2432c2483.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/10ec762e431db936ca930aa5d78e20d4cb38d55f3d25fd236d302a420c9c9472.png)\n(1)求出直线![](https://ali-cdn.actwise.xyz/images/mirrors/3f6d772d46b017a9499f057d30013757889cfbeec3f5d309f583eef2432c2483.png)的关系式；\n(2)在图中画出直线![](https://ali-cdn.actwise.xyz/images/mirrors/204cc6f977e55eded179f9663f4a9828eb9e76a4ff78ee21f80568fa1efc3441.png)，并写出这条直线与x轴的交点坐标；\n(3)把直线![](https://ali-cdn.actwise.xyz/images/mirrors/b526e6ed9a612d95fb4c41ed81cc7f662387f4d8a15857c4f39a6c4fa90bc68f.png)向下平移一个单位，得到直线![](https://ali-cdn.actwise.xyz/images/mirrors/5fd2915f30bb803a9a6cc25c9734a162040c7611615ddc3d2feeb2b105965641.png)，直接写出直线![](https://ali-cdn.actwise.xyz/images/mirrors/5fd2915f30bb803a9a6cc25c9734a162040c7611615ddc3d2feeb2b105965641.png)的关系式；\n(4)点![](https://ali-cdn.actwise.xyz/images/mirrors/2b6be67c48bea4515ad7d807c152609a6e46dc1a8b789838c5dc1b12c0e5b67f.png)和点![](https://ali-cdn.actwise.xyz/images/mirrors/e2dd16b2e303a833ecc44aa018170f0a5b223621c035a39bfe83bdbe7857cfa8.png)都在直线![](https://ali-cdn.actwise.xyz/images/mirrors/5fd2915f30bb803a9a6cc25c9734a162040c7611615ddc3d2feeb2b105965641.png)上，比较a和b的大小并说明理由．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "求一次函数解析式",
+            "一次函数图象与坐标轴的交点问题",
+            "画一次函数图象",
+            "一次函数图象平移问题",
+            "比较一次函数值的大小"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·河南平顶山·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_e7290907f67a789f3cb7fab4",
+        "title": "解答题：一次函数与几何综合",
+        "display_text": "已知一次函数![](https://ali-cdn.actwise.xyz/images/mirrors/47efac186f28d3dbd7068f9807ce3ee00204e6587287f17fea8a1acf50ba7724.png)的图象与直线![](https://ali-cdn.actwise.xyz/images/mirrors/e132e8d9189d60e3e8efb9a0453107cf502bcbdfc620993e1cbff7657d4fa083.png)平行，且经过点![](https://ali-cdn.actwise.xyz/images/mirrors/8785ccdfceb11fb7d9b1e3d5a65ca5cb1087610ce8882c489c59eb7ef9c2fa9e.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/d11f55c30321349dec89675e8620e5f01d0992cf0fb8a2e30c70751027c7c75a.png)\n(1)求一次函数![](https://ali-cdn.actwise.xyz/images/mirrors/47efac186f28d3dbd7068f9807ce3ee00204e6587287f17fea8a1acf50ba7724.png)的解析式．\n(2)在如图所示的平面直角坐标系中画出（1）中所求的函数图象．\n(3)若一次函数![](https://ali-cdn.actwise.xyz/images/mirrors/47efac186f28d3dbd7068f9807ce3ee00204e6587287f17fea8a1acf50ba7724.png)的图象与x轴交于点A，与y轴交于点B，且已知点![](https://ali-cdn.actwise.xyz/images/mirrors/0446566dc01f1af56bd07cc5bf90d107350e89ee4ce68850f3615ddac07c82f3.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/90a1021f0a1b82471f0a9aaa8b6efc74a848a6b1eae362bef9edf7341fbc40a4.png)，设![](https://ali-cdn.actwise.xyz/images/mirrors/7f18b88ff05bd080758134b009ee54708103ba7f6e0367658c7ef9be5df703fe.png)的面积为![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/5b97c2ee5961b565dcea51122fd49da53cc4745d7d3dbf763efcb6f94057fcbf.png)的面积为![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)________![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)．（填“![](https://ali-cdn.actwise.xyz/images/mirrors/b34f8778d86fe3bd2cf4eab517c92c2a1115bff94ab914016408f79a8510c3a2.png)”“![](https://ali-cdn.actwise.xyz/images/mirrors/f0874726a3eec1b60320b76d8112551d0ebbc31b1e047de75f9ff3c00c5e2107.png)”或“![](https://ali-cdn.actwise.xyz/images/mirrors/0e060c93325521c2b7b630063bf7bd9458011b9174902875bad2039301576789.png)”）",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "一次函数与几何综合",
+            "求一次函数解析式",
+            "一次函数图象与坐标轴的交点问题",
+            "画一次函数图象",
+            "一次函数图象平移问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·河北廊坊·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_f4729590c6025e41957ff159",
+        "title": "解答题：求一次函数解析式",
+        "display_text": "问题：探究函数![](https://ali-cdn.actwise.xyz/images/mirrors/37b2ca8acad33907fbda5820c29bee0dbdb76ab0389dbdfceda9abac4086d319.png)的图像与性质，小华根据学习函数的经验，对函数![](https://ali-cdn.actwise.xyz/images/mirrors/37b2ca8acad33907fbda5820c29bee0dbdb76ab0389dbdfceda9abac4086d319.png)的图像与性质进行了探究．下面是小华的探究过程，请补充完整：\n(1)在函数![](https://ali-cdn.actwise.xyz/images/mirrors/37b2ca8acad33907fbda5820c29bee0dbdb76ab0389dbdfceda9abac4086d319.png)中，自变量x可以是任意实数；\n(2)如表是y与x的几组对应值．x![](https://ali-cdn.actwise.xyz/images/mirrors/ef607e2828c77bcc327cc5ca506180ce52c0ce2a4fc8acc562b0679158410f23.png)![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)0123![](https://ali-cdn.actwise.xyz/images/mirrors/ef607e2828c77bcc327cc5ca506180ce52c0ce2a4fc8acc562b0679158410f23.png)y![](https://ali-cdn.actwise.xyz/images/mirrors/ef607e2828c77bcc327cc5ca506180ce52c0ce2a4fc8acc562b0679158410f23.png)10![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)0m![](https://ali-cdn.actwise.xyz/images/mirrors/ef607e2828c77bcc327cc5ca506180ce52c0ce2a4fc8acc562b0679158410f23.png)①![](https://ali-cdn.actwise.xyz/images/mirrors/c086769f1b27ce1b5b93ef877387490b837bd5eabeb4a6a705d7666c4b67fe20.png)______；\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/d65038495423a62087e89200ac9c054355ce8dfe30b4f8ccf18352f3ee4c0a7d.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/022dc66b07245e1b0f23f345dd434fdb7d2a23d8c92b9b38f60671116ae09439.png)为该函数图像上不同的两点，则![](https://ali-cdn.actwise.xyz/images/mirrors/42ee152ec179fb676e8756a5b424f501a4206a1c323d5cdcd006e2b52318aea7.png)______；\n(3)在下面的平面直角坐标系![](https://ali-cdn.actwise.xyz/images/mirrors/d4a44521090e75f396f814d24430be322bcc1b61a02c32ef99981d1fbaffcfad.png)中，描出以上表中各对对应值为坐标的点．并根据描出的点，画出该函数的图像：根据函数图像可得：\n①该函数的最小值为______；\n②观察函数![](https://ali-cdn.actwise.xyz/images/mirrors/37b2ca8acad33907fbda5820c29bee0dbdb76ab0389dbdfceda9abac4086d319.png)的图像，写出该图像的两条性质．![](https://ali-cdn.actwise.xyz/images/mirrors/7bf6ac34df52bdad80dc89386801d5026ca3d9e5674a4f621910ee9a082d8a91.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "求一次函数解析式",
+            "求一次函数自变量或函数值",
+            "判断一次函数的图象",
+            "一次函数图象与坐标轴的交点问题",
+            "根据一次函数的增减性判断自变量的变化情况"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·河南郑州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_fa1af60a161f99f7bcf7cb3a",
+        "title": "解答题：一次函数与几何综合",
+        "display_text": "在![](https://ali-cdn.actwise.xyz/images/mirrors/3aa0d19e80ebf72f7deef28343c23663099c1355ab2268b8fd77443ed2ec1e31.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/f47eab041ef5fcdbc2e7c299f7f5c09f9b78360c1033fa98d1c7d28c06a4fe9f.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/de021a9c92f52eb89cb9821ff07a405bff9baf5bfe47e9491756ebe7d13a95bb.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/82e5732ae5a5d4562a3f0290f2bb3df1ace82b892a3b9cdf9e52fe62c2bcf3c0.png)，点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)沿![](https://ali-cdn.actwise.xyz/images/mirrors/9acd1abd7dc1e7892378806e3e520bdd66b8fb23eadaf837f5d1bce5acb3b62e.png)以每秒![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)个单位长度速度运动．点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)运动时间为![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)秒![](https://ali-cdn.actwise.xyz/images/mirrors/5251ca587bfce00571b35d0166d70dbe0a177a409b1cdcf4686a2103115bb705.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1f2a53ae79995ea83fdf2bfd2759f76b0cc545e9b201ba3bf987165df3514920.png)的面积记为![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)，回答下列问题：![](https://ali-cdn.actwise.xyz/images/mirrors/7b2522ddb5f0cc385d77510bc28c6f61d096c9552ef7754e78245c70d0c2e3e2.png)\n(1)请直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)之间的函数表达式并写出自变量的取值范围；\n(2)在平面直角坐标系中画出![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的图象，并写出函数![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的一条性质；\n(3)请结合你所画的函数图象，直接估计当![](https://ali-cdn.actwise.xyz/images/mirrors/2c742fe10fda5833ddc90806422e726234ebd950b39e6af13dec38c744a98cbb.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的取值为：________．（结果保留![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)位小数，误差不超过![](https://ali-cdn.actwise.xyz/images/mirrors/c471c70f1c090d1e3037b1139b5a4742c0c90fc05d410ed0727390d0a315d304.png)）",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "一次函数与几何综合",
+            "求一次函数解析式",
+            "画一次函数图象",
+            "判断一次函数的增减性",
+            "根据一次函数的增减性判断自变量的变化情况",
+            "用勾股定理解三角形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·重庆沙坪坝·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_fab84428c7846b5232ce25f7",
+        "title": "解答题：反比例函数与几何综合",
+        "display_text": "如图1，在![](https://ali-cdn.actwise.xyz/images/mirrors/3aa0d19e80ebf72f7deef28343c23663099c1355ab2268b8fd77443ed2ec1e31.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/ee061d5a045e87980786d4570ec9eb8929876609c04cc7d39f01d5fb073d6b7c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/c8c0e1c34be28c9c2eb3fb70c3c33d7b1f9b249fc45b6e9a6bc3324bcdd23cec.png)， ![](https://ali-cdn.actwise.xyz/images/mirrors/ee0fc6a61ec2e80c69b8c1aa34e57551298ada78b0c476a34165a523dbfe7fb1.png)，点![](https://ali-cdn.actwise.xyz/images/mirrors/968c2667ea5b1e44f588dfae783d3a245142b967d6c6650bd6b6678420d6d12e.png)、点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)分别为![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)的中点．动点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)从点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)出发，沿![](https://ali-cdn.actwise.xyz/images/mirrors/a3dce1169718c92c427e2c324f8a588427844ebd068a987ec81bdc949f504fff.png)方向以每秒![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)个单位长度的速度运动，当动点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png) 到达![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)点时停止运动，过点作![](https://ali-cdn.actwise.xyz/images/mirrors/bba30581029d1ee7bb5d817402919b36f0b6c0d0d13b84c752e427c3d61aaf5c.png)交![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)于点![](https://ali-cdn.actwise.xyz/images/mirrors/78e372d1361ba449228745375a72e0c879333b33fb4c7e7f71775a327f90d2c6.png)．设动点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)运动的时间为![](https://ali-cdn.actwise.xyz/images/mirrors/ec39320e5e9b4b9b58f993a54c6e4bc7cb98e6ccca9da4e051d72f41ded20551.png)秒，![](https://ali-cdn.actwise.xyz/images/mirrors/dd82cf62cf070b676fcb402a089cc8207bfb7c7c4ad5f8ab1cac8540bb6fec73.png)的长度为![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/fcb38d21f47667093c314b912b703687af4e931be5f23af5053949c0b4cea1fb.png)的面积与点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)的运动路程之比为![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)![](https://ali-cdn.actwise.xyz/images/mirrors/24bdc1f1e185525b8ce2060878deaa19e3b891ad9e2dedee2797367a2af081ca.png)\n(1)请直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)分别关于![](https://ali-cdn.actwise.xyz/images/mirrors/ec39320e5e9b4b9b58f993a54c6e4bc7cb98e6ccca9da4e051d72f41ded20551.png)的函数表达式，并注明自变量![](https://ali-cdn.actwise.xyz/images/mirrors/ec39320e5e9b4b9b58f993a54c6e4bc7cb98e6ccca9da4e051d72f41ded20551.png)的取值范围；\n(2)在给定的平面直角坐标系中，画出函数![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)的图象，并写出函数![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)的一条性质；\n(3)结合函数图象，请直接写出函数![](https://ali-cdn.actwise.xyz/images/mirrors/3d7b4cc74cc951315b952f1f9876f9388fea7a4c18a1534753004819331c0628.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)的图象有两个交点时![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的取值范围．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "反比例函数与几何综合",
+            "求反比例函数解析式",
+            "一次函数与几何综合",
+            "求一次函数解析式",
+            "一次函数与反比例函数的交点问题",
+            "判断（画）反比例函数图象",
+            "画一次函数图象",
+            "判断一次函数的增减性"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25九年级下·重庆巴南·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_00c7f22905a63ec6f0b6d9e1",
+        "title": "解答题：用描点法画函数图象",
+        "display_text": "请画出函数![](https://ali-cdn.actwise.xyz/images/mirrors/6b72fa8192b566541fcf56372e16d26ab32efbd20bb523c1b8cedd928be9b102.png)的图象：\n(1)列表为：![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/d705d1fb5bd44cf2f414a9d7c2b00aee2f79bac46dedbca538ec1898f7fa9a7b.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/49492b21cab505b508a58c5574aefb60779f7733ab81641f74a6ba13e97b9e21.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/d705d1fb5bd44cf2f414a9d7c2b00aee2f79bac46dedbca538ec1898f7fa9a7b.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/6b72fa8192b566541fcf56372e16d26ab32efbd20bb523c1b8cedd928be9b102.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/d705d1fb5bd44cf2f414a9d7c2b00aee2f79bac46dedbca538ec1898f7fa9a7b.png)\n\n![](https://ali-cdn.actwise.xyz/images/mirrors/d705d1fb5bd44cf2f414a9d7c2b00aee2f79bac46dedbca538ec1898f7fa9a7b.png)\n(2)描点、连线后画出该函数图象为：![](https://ali-cdn.actwise.xyz/images/mirrors/ba1129bca2852f777240d1c27d3a54eb199bb24e7eefe50eaf4ad53d514daee2.png)\n(3)结合图象，写出该函数的两条性质．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用描点法画函数图象",
+            "求一次函数自变量或函数值",
+            "根据一次函数解析式判断其经过的象限",
+            "画一次函数图象",
+            "根据一次函数增减性求参数"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·河北邯郸·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_00da25af8496730307e4b5e6",
+        "title": "选择题：求一次函数解析式",
+        "display_text": "已知一次函数![](https://ali-cdn.actwise.xyz/images/mirrors/d019dcad6a9b3699bc6860798abb33aad837d2195b1fe2e743222a1077d9da78.png)，如表是x与y的一些对应数值，则下列结论中正确的是（     ）x…![](https://ali-cdn.actwise.xyz/images/mirrors/86306bb30eae8a4be93dccf9dc3fcd6ad00f5f6238c51256c71a65ba0a93d011.png)012…y…631![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)…A．y随x的增大而增大B．该函数的图象经过一、二、三象限C．关于x的方程![](https://ali-cdn.actwise.xyz/images/mirrors/b836281701ac5b7aac3d68477dace339d8c8ad0e416b915c2f4764388b97a278.png)的解是![](https://ali-cdn.actwise.xyz/images/mirrors/f12eec77077f4e7e6ef51fcb23e84fa5ad3a54ebb360c22c418ee966cb4e1c96.png)D．该函数的图象与y轴的交点是![](https://ali-cdn.actwise.xyz/images/mirrors/508b049b33f88ce21bac690366da5914ccc1c368201a774e3d59f0e76075563e.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "求一次函数解析式",
+            "根据一次函数解析式判断其经过的象限",
+            "一次函数图象与坐标轴的交点问题",
+            "判断一次函数的增减性"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·陕西西安·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_014dd24eb327d67733096e28",
+        "title": "解答题：两直线的交点与二元一次方程组的解",
+        "display_text": "如图![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)，直线![](https://ali-cdn.actwise.xyz/images/mirrors/b83a3f0eac1ed7d76e5861198c731f7263593e88e2a709ea69279cc6d076e87d.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴交于点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)，与![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴交于点![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)，直线![](https://ali-cdn.actwise.xyz/images/mirrors/e2bf2da430b196ac8d12a89e8431b0960d4778519e6792ffcee01e1e50d7d8fc.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴交于点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)，与直线![](https://ali-cdn.actwise.xyz/images/mirrors/3f6d772d46b017a9499f057d30013757889cfbeec3f5d309f583eef2432c2483.png)交于点![](https://ali-cdn.actwise.xyz/images/mirrors/968c2667ea5b1e44f588dfae783d3a245142b967d6c6650bd6b6678420d6d12e.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e96599555ef87220acc2acc487c866198756073b32842dc62e360213b6e246ee.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/b61b9f6ab93b714f65e4173cf248f60ca5000d925908b80bda024888751ffd8e.png)\n(1)求直线![](https://ali-cdn.actwise.xyz/images/mirrors/b526e6ed9a612d95fb4c41ed81cc7f662387f4d8a15857c4f39a6c4fa90bc68f.png)的解析式：\n(2)点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)为直线![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)上一动点，若![](https://ali-cdn.actwise.xyz/images/mirrors/7db7f8eb90b65ea29d1aae479328501ade9c05222e76ce4173e9bc2cc92db486.png)，请求出点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)的坐标：\n(3)如图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)，将直线![](https://ali-cdn.actwise.xyz/images/mirrors/b526e6ed9a612d95fb4c41ed81cc7f662387f4d8a15857c4f39a6c4fa90bc68f.png)水平向下平移![](https://ali-cdn.actwise.xyz/images/mirrors/64b7b0077d5a23d384000bcc86d94925cd9f41f915bddbb0d4fd8dd631078c69.png)个单位得直线![](https://ali-cdn.actwise.xyz/images/mirrors/5fd2915f30bb803a9a6cc25c9734a162040c7611615ddc3d2feeb2b105965641.png)，直线![](https://ali-cdn.actwise.xyz/images/mirrors/5fd2915f30bb803a9a6cc25c9734a162040c7611615ddc3d2feeb2b105965641.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴交于点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)，连接![](https://ali-cdn.actwise.xyz/images/mirrors/3a273695c27a24c2cd7db45185e756a0e4290cc1ea06950329e6adf2c8fc0944.png)，若点![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png)为![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴上一动点，是否存在点![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png)，使得![](https://ali-cdn.actwise.xyz/images/mirrors/f07edef8d72984093f3fbb5178600f58ccfb664fd8fd7260efeccac572a09e57.png)，若存在，请直接写出![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png)的坐标，若不存在，请说明理由．",
+        "fields": {
+          "difficulty_label": "较难",
+          "knowledge": [
+            "两直线的交点与二元一次方程组的解",
+            "一次函数与几何综合",
+            "求一次函数解析式",
+            "根据等角对等边求边长",
+            "一次函数图象与坐标轴的交点问题",
+            "一次函数图象平移问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·四川广安·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2024,
+      "mode": "rds",
+      "normalized_terms": [
+        "一次函数、二次函数图象综合判断",
+        "一次函数与一元一次不等式",
+        "一次函数与一元一次方程",
+        "一次函数与二元一次方程（组）",
+        "一次函数与几何综合",
+        "一次函数与反比例函数图象综合判断",
+        "一次函数与反比例函数的交点问题",
+        "一次函数与反比例函数的其他综合应用",
+        "一次函数与反比例函数的实际应用",
+        "一次函数图象与坐标轴的交点问题",
+        "一次函数图象与对称问题",
+        "一次函数图象与旋转问题",
+        "一次函数图象平移问题",
+        "一次函数的图象",
+        "一次函数的定义",
+        "一次函数的实际应用",
+        "一次函数的性质",
+        "一次函数的规律探究问题",
+        "其他问题(一次函数的实际应用)",
+        "分配方案问题(一次函数的实际应用)",
+        "列一次函数解析式并求值",
+        "列二次函数关系式",
+        "判断一次函数的图象",
+        "判断一次函数的增减性",
+        "反比例函数与一次函数的综合",
+        "最大利润问题(一次函数的实际应用)",
+        "根据一次函数增减性求参数",
+        "根据一次函数的增减性判断自变量的变化情况",
+        "根据一次函数的定义求参数",
+        "根据一次函数解析式判断其经过的象限",
+        "比较一次函数值的大小",
+        "求一次函数自变量或函数值",
+        "求一次函数解析式",
+        "求证同角三角函数关系式",
+        "用关系式表示变量间的关系",
+        "画一次函数图象",
+        "行程问题(一次函数的实际应用)",
+        "识别一次函数"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "一次函数",
+        "余额",
+        "消费",
+        "关系式"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

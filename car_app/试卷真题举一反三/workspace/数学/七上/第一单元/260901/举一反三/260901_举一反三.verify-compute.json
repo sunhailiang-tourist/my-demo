@@ -1,0 +1,1718 @@
+{
+  "wb_260901_q07:source": {
+    "canonical": "1句（只有④正确）",
+    "checks": [
+      {
+        "round": 1,
+        "type": "true_count",
+        "truths": [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "expect_count": 1
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "sum([1 if x else 0 for x in [0,0,0,1,0]])==1",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "sum([1 if x else 0 for x in [1,1,1,1,1]])==1",
+        "expect": false
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q07:variant:1": {
+    "canonical": "D",
+    "checks": [
+      {
+        "round": 1,
+        "type": "true_count",
+        "truths": [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "expect_count": 1
+      },
+      {
+        "round": 2,
+        "type": "mc_from_count",
+        "count": 1,
+        "map": {
+          "1": "D",
+          "2": "B",
+          "3": "C",
+          "4": "A"
+        },
+        "expect_option": "D"
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "sum([1 if x else 0 for x in [0,0,0,1,0]])==1",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q07:variant:2": {
+    "canonical": "C",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr_true",
+        "expr": "abs(-5)>=-5 and abs(3)>=3",
+        "expect": true
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "abs(0)>=0",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "not (abs(3)==3 and 3==-3)",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q07:variant:3": {
+    "canonical": "B",
+    "checks": [
+      {
+        "round": 1,
+        "type": "true_count",
+        "truths": [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "expect_count": 2
+      },
+      {
+        "round": 2,
+        "type": "mc_from_count",
+        "count": 2,
+        "map": {
+          "1": "D",
+          "2": "B",
+          "3": "C",
+          "4": "A"
+        },
+        "expect_option": "B"
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "sum([1 if x else 0 for x in [1,0,1,0,0]])==2",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q10:source": {
+    "canonical": "D",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "64",
+        "expect": 64
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "2**64",
+        "expect": 18446744073709551616
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "128//2",
+        "expect": 64
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q10:variant:1": {
+    "canonical": "B",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "3**16",
+        "expect": 43046721
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(3**4)**4",
+        "expect": 43046721
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(3**2)**8",
+        "expect": 43046721
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q10:variant:2": {
+    "canonical": "a^8",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2**8",
+        "expect": 256
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(2**4)**2",
+        "expect": 256
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "2**8",
+        "expect": 256
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q10:variant:3": {
+    "canonical": "B",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2**27",
+        "expect": 134217728
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(2**3)**9",
+        "expect": 134217728
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "2**(81//3)",
+        "expect": 134217728
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q13:source": {
+    "canonical": "-6-3+7-2",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-6-3+7-2",
+        "expect": -4
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-6+7-3-2",
+        "expect": -4
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "7-6-3-2",
+        "expect": -4
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q13:variant:1": {
+    "canonical": "-8-5-3+6",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-8-5-3+6",
+        "expect": -10
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-8-5+6-3",
+        "expect": -10
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "6-8-5-3",
+        "expect": -10
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q13:variant:2": {
+    "canonical": "2+4-7-1",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2+4-7-1",
+        "expect": -2
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "2-7+4-1",
+        "expect": -2
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-7+2+4-1",
+        "expect": -2
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q13:variant:3": {
+    "canonical": "10",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "5-2+3+4",
+        "expect": 10
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "5+3+4-2",
+        "expect": 10
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-2+5+3+4",
+        "expect": 10
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q14:source": {
+    "canonical": "负数的绝对值等于它的相反数",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(-5)",
+        "expect": 5
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "abs(-5)==-(-5)",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(-3)",
+        "expect": 3
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q14:variant:1": {
+    "canonical": "正数的绝对值等于它本身",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(5)",
+        "expect": 5
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "abs(5)==5",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(3)",
+        "expect": 3
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q14:variant:2": {
+    "canonical": "|a|=a",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(-3)",
+        "expect": 3
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "abs(0)",
+        "expect": 0
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "abs(-2)==2 and 2>=0",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q14:variant:3": {
+    "canonical": "100",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(-100)",
+        "expect": 100
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-(-100)",
+        "expect": 100
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(-100)",
+        "expect": 100
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q15:source": {
+    "canonical": "③④⑤",
+    "checks": [
+      {
+        "round": 1,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "-a",
+          "a+1",
+          "a-1",
+          "-a**2",
+          "a-abs(a)"
+        ],
+        "expect_negative_indices": [
+          2,
+          3,
+          4
+        ],
+        "test_a": [
+          -0.5,
+          -2,
+          -5
+        ]
+      },
+      {
+        "round": 2,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "-a",
+          "a+1",
+          "a-1",
+          "-a**2",
+          "a-abs(a)"
+        ],
+        "expect_negative_indices": [
+          2,
+          3,
+          4
+        ],
+        "test_a": [
+          -1,
+          -3,
+          -6
+        ]
+      },
+      {
+        "round": 3,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "-a",
+          "a+1",
+          "a-1",
+          "-a**2",
+          "a-abs(a)"
+        ],
+        "expect_negative_indices": [
+          2,
+          3,
+          4
+        ],
+        "test_a": [
+          -0.25,
+          -4,
+          -8
+        ]
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q15:variant:1": {
+    "canonical": "①④⑤",
+    "checks": [
+      {
+        "round": 1,
+        "type": "sign_when_a_neg_positive",
+        "exprs": [
+          "-a",
+          "a+1",
+          "-a-1",
+          "a**2",
+          "abs(a)-a"
+        ],
+        "expect_positive_indices": [
+          0,
+          3,
+          4
+        ],
+        "test_a": [
+          -0.5,
+          -2,
+          -5
+        ]
+      },
+      {
+        "round": 2,
+        "type": "sign_when_a_neg_positive",
+        "exprs": [
+          "-a",
+          "a+1",
+          "-a-1",
+          "a**2",
+          "abs(a)-a"
+        ],
+        "expect_positive_indices": [
+          0,
+          3,
+          4
+        ],
+        "test_a": [
+          -1,
+          -3,
+          -6
+        ]
+      },
+      {
+        "round": 3,
+        "type": "sign_when_a_neg_positive",
+        "exprs": [
+          "-a",
+          "a+1",
+          "-a-1",
+          "a**2",
+          "abs(a)-a"
+        ],
+        "expect_positive_indices": [
+          0,
+          3,
+          4
+        ],
+        "test_a": [
+          -0.25,
+          -4,
+          -8
+        ]
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q15:variant:2": {
+    "canonical": "②④",
+    "checks": [
+      {
+        "round": 1,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "a+2",
+          "a-2",
+          "(-a)**2",
+          "-abs(a)",
+          "a**2-a"
+        ],
+        "expect_negative_indices": [
+          1,
+          3
+        ],
+        "test_a": [
+          -0.5,
+          -2,
+          -5
+        ]
+      },
+      {
+        "round": 2,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "a+2",
+          "a-2",
+          "(-a)**2",
+          "-abs(a)",
+          "a**2-a"
+        ],
+        "expect_negative_indices": [
+          1,
+          3
+        ],
+        "test_a": [
+          -1,
+          -3,
+          -6
+        ]
+      },
+      {
+        "round": 3,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "a+2",
+          "a-2",
+          "(-a)**2",
+          "-abs(a)",
+          "a**2-a"
+        ],
+        "expect_negative_indices": [
+          1,
+          3
+        ],
+        "test_a": [
+          -0.25,
+          -4,
+          -8
+        ]
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q15:variant:3": {
+    "canonical": "②③",
+    "checks": [
+      {
+        "round": 1,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "a**2024",
+          "a**2025",
+          "-a**2024",
+          "(-a)**2025"
+        ],
+        "expect_negative_indices": [
+          1,
+          2
+        ],
+        "test_a": [
+          -2,
+          -5,
+          -10
+        ]
+      },
+      {
+        "round": 2,
+        "type": "sign_when_a_neg",
+        "exprs": [
+          "a**2024",
+          "a**2025",
+          "-a**2024",
+          "(-a)**2025"
+        ],
+        "expect_negative_indices": [
+          1,
+          2
+        ],
+        "test_a": [
+          -3,
+          -7,
+          -11
+        ]
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "(-2)**2025 < 0 and -(2**2024) < 0",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q16:source": {
+    "canonical": "-60",
+    "checks": [
+      {
+        "round": 1,
+        "type": "min_product",
+        "nums": [
+          2,
+          -1,
+          -6,
+          5,
+          -3
+        ],
+        "k": 3,
+        "expect": -60
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-60",
+        "expect": -60
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "-60<0",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q16:variant:1": {
+    "canonical": "-60",
+    "checks": [
+      {
+        "round": 1,
+        "type": "min_product",
+        "nums": [
+          3,
+          -2,
+          -5,
+          4,
+          -1
+        ],
+        "k": 3,
+        "expect": -60
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-60",
+        "expect": -60
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "-60<0",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q16:variant:2": {
+    "canonical": "-120",
+    "checks": [
+      {
+        "round": 1,
+        "type": "min_product",
+        "nums": [
+          2,
+          -4,
+          -3,
+          6,
+          -1,
+          5
+        ],
+        "k": 3,
+        "expect": -120
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-120",
+        "expect": -120
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "-120<0",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q16:variant:3": {
+    "canonical": "90",
+    "checks": [
+      {
+        "round": 1,
+        "type": "max_product",
+        "nums": [
+          2,
+          -1,
+          -6,
+          5,
+          -3,
+          4
+        ],
+        "expect": 90
+      },
+      {
+        "round": 2,
+        "type": "min_product",
+        "nums": [
+          2,
+          -1,
+          -6,
+          5,
+          -3,
+          4
+        ],
+        "expect": -120
+      },
+      {
+        "round": 3,
+        "type": "max_product",
+        "nums": [
+          2,
+          -1,
+          -6,
+          5,
+          -3,
+          4
+        ],
+        "expect": 90
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q17:source": {
+    "canonical": "-3",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2*(-3)+11",
+        "expect": 5
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(-3)*2+11",
+        "expect": 5
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "11-6",
+        "expect": 5
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q17:variant:1": {
+    "canonical": "-1.5",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2*(-1.5)+9",
+        "expect": 6
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "9-3",
+        "expect": 6
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(-1.5)*2+9",
+        "expect": 6
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q17:variant:2": {
+    "canonical": "-2",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(-8+4)/2",
+        "expect": -2
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(4-8)/2",
+        "expect": -2
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-4/2",
+        "expect": -2
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q17:variant:3": {
+    "canonical": "-2",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2*(-2)+11",
+        "expect": 7
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "11-4",
+        "expect": 7
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(-2)*2+11",
+        "expect": 7
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q18:source": {
+    "canonical": "81",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "3*5",
+        "expect": 15
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(2+7)**2",
+        "expect": 81
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(2+7)**2",
+        "expect": 81
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q18:variant:1": {
+    "canonical": "81",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(3+6)**2",
+        "expect": 81
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "9**2",
+        "expect": 81
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "3**2+2*3*6+6**2",
+        "expect": 81
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q18:variant:2": {
+    "canonical": "144",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(4+8)**2",
+        "expect": 144
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "12**2",
+        "expect": 144
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(4+8)*(4+8)",
+        "expect": 144
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q18:variant:3": {
+    "canonical": "49",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(-1-6)**2",
+        "expect": 49
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(-7)**2",
+        "expect": 49
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "7**2",
+        "expect": 49
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q20:source": {
+    "canonical": "-4 < -1 < 1.5 < 2.5",
+    "checks": [
+      {
+        "round": 1,
+        "type": "ordering",
+        "exprs": [
+          "-(-2.5)",
+          "1.5",
+          "(-1)**2025",
+          "-abs(-4)"
+        ],
+        "expect_order": [
+          -4,
+          -1,
+          1.5,
+          2.5
+        ]
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "min([-4, -1, 1.5, 2.5])",
+        "expect": -4
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "max([-4, -1, 1.5, 2.5])",
+        "expect": 2.5
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q20:variant:1": {
+    "canonical": "-2 < 1 < 2.5 < 3",
+    "checks": [
+      {
+        "round": 1,
+        "type": "ordering",
+        "exprs": [
+          "-(-3)",
+          "2.5",
+          "(-1)**2024",
+          "-abs(-2)"
+        ],
+        "expect_order": [
+          -2,
+          1,
+          2.5,
+          3
+        ]
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "min([-2, 1, 2.5, 3])",
+        "expect": -2
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "max([-2, 1, 2.5, 3])",
+        "expect": 3
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q20:variant:2": {
+    "canonical": "-3 < -2.5 < 1.5 < 4",
+    "checks": [
+      {
+        "round": 1,
+        "type": "ordering",
+        "exprs": [
+          "-(-1.5)",
+          "-2.5",
+          "(-2)**2",
+          "-abs(-3)"
+        ],
+        "expect_order": [
+          -3,
+          -2.5,
+          1.5,
+          4
+        ]
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "min([-3, -2.5, 1.5, 4])",
+        "expect": -3
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "max([-3, -2.5, 1.5, 4])",
+        "expect": 4
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q20:variant:3": {
+    "canonical": "B",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(-3)",
+        "expect": 3
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "min(abs(-3),abs(1),abs(2),abs(3))",
+        "expect": 1
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "min(abs(-3),abs(1),abs(2),abs(3))==abs(1)",
+        "expect": true
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q21:source": {
+    "canonical": "20",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "22+(-4)+(-2)+4",
+        "expect": 20
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "abs((-1/2-1/3+3/4)*(-60)-5)<1e-9",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-12*3/(-6/5)",
+        "expect": 30
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q21:variant:1": {
+    "canonical": "8",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "15+(-8)+(-7)+8",
+        "expect": 8
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "abs((-1/3-1/4+1/2)*(-36)-3)<1e-9",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-16*2.5/(-4/3)",
+        "expect": 30
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q21:variant:2": {
+    "canonical": "3",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-12+(-3)+15+3",
+        "expect": 3
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(1/2-2/3-1/4)*(-24)",
+        "expect": 10
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-9*4/(-3/2)",
+        "expect": 24
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q21:variant:3": {
+    "canonical": "15",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-(1**4)-2*((((-3)**2)-(3**2)))+((-2)**4)",
+        "expect": 15
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-1-2*(9-9)+16",
+        "expect": 15
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-1+0+16",
+        "expect": 15
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q23:source": {
+    "canonical": "-1",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "((3/2)*(-2/3))**2025",
+        "expect": -1
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(-1)**2025",
+        "expect": -1
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "((3/2)*(-2/3))*((3/2)*(-2/3))**2024",
+        "expect": -1
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q23:variant:1": {
+    "canonical": "1",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "((2/5)*(5/2))**2024",
+        "expect": 1
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "1**2024",
+        "expect": 1
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "((2/5)*(5/2))**2023*(2/5)*(5/2)",
+        "expect": 1
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q23:variant:2": {
+    "canonical": "1",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "((4/3)*(-3/4))**2026",
+        "expect": 1
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(-1)**2026",
+        "expect": 1
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "((4/3)*(-3/4))**2**1013",
+        "expect": 1
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q23:variant:3": {
+    "canonical": "-1",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "((3/4)*(-4/3))**2025*((-1)**2024)",
+        "expect": -1
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(-1)**2025",
+        "expect": -1
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "((3/4)*(-4/3))**2025",
+        "expect": -1
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q24:source": {
+    "canonical": "-125",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "4-1",
+        "expect": 3
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(-5)**3",
+        "expect": -125
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(-5)**3",
+        "expect": -125
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q24:variant:1": {
+    "canonical": "-32",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(-2)**5",
+        "expect": -32
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-(2**5)",
+        "expect": -32
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-32",
+        "expect": -32
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q24:variant:2": {
+    "canonical": "1/4",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2**(-2)",
+        "expect": 0.25
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "1/(2**2)",
+        "expect": 0.25
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "0.25",
+        "expect": 0.25
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q24:variant:3": {
+    "canonical": "3/4",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(7-1)/(7+1)",
+        "expect": 0.75
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "6/8",
+        "expect": 0.75
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "0.75",
+        "expect": 0.75
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q25:source": {
+    "canonical": "1248",
+    "checks": [
+      {
+        "round": 1,
+        "type": "list_stats",
+        "values": [
+          47,
+          54,
+          45,
+          64,
+          42,
+          57,
+          62
+        ],
+        "op": "diff",
+        "expect": 22
+      },
+      {
+        "round": 2,
+        "type": "subsidy_pay",
+        "base": 50,
+        "deviations": [
+          -3,
+          4,
+          -5,
+          14,
+          -8,
+          7,
+          12
+        ],
+        "daily_base": 60,
+        "expect_pay": 1248
+      },
+      {
+        "round": 3,
+        "type": "list_stats",
+        "values": [
+          47,
+          54,
+          45,
+          64,
+          42,
+          57,
+          62
+        ],
+        "op": "avg",
+        "expect": 53
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q25:variant:1": {
+    "canonical": "18",
+    "checks": [
+      {
+        "round": 1,
+        "type": "list_stats",
+        "values": [
+          38,
+          45,
+          34,
+          52,
+          36,
+          48,
+          50
+        ],
+        "op": "diff",
+        "expect": 18
+      },
+      {
+        "round": 2,
+        "type": "list_stats",
+        "values": [
+          38,
+          45,
+          34,
+          52,
+          36,
+          48,
+          50
+        ],
+        "op": "sum",
+        "expect": 303
+      },
+      {
+        "round": 3,
+        "type": "list_stats",
+        "values": [
+          38,
+          45,
+          34,
+          52,
+          36,
+          48,
+          50
+        ],
+        "op": "avg",
+        "expect": 43.285714285714285,
+        "approx": true,
+        "tol": 1e-09
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q25:variant:2": {
+    "canonical": "15",
+    "checks": [
+      {
+        "round": 1,
+        "type": "list_stats",
+        "values": [
+          8,
+          13,
+          6,
+          18,
+          4,
+          15,
+          19
+        ],
+        "op": "diff",
+        "expect": 15
+      },
+      {
+        "round": 2,
+        "type": "list_stats",
+        "values": [
+          8,
+          13,
+          6,
+          18,
+          4,
+          15,
+          19
+        ],
+        "op": "max",
+        "expect": 19
+      },
+      {
+        "round": 3,
+        "type": "list_stats",
+        "values": [
+          8,
+          13,
+          6,
+          18,
+          4,
+          15,
+          19
+        ],
+        "op": "min",
+        "expect": 4
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q25:variant:3": {
+    "canonical": "727",
+    "checks": [
+      {
+        "round": 1,
+        "type": "subsidy_v3",
+        "actual": [
+          38,
+          45,
+          34,
+          52,
+          36,
+          48,
+          50
+        ],
+        "daily_base": 50,
+        "expect_pay": 727
+      },
+      {
+        "round": 2,
+        "type": "subsidy_v3",
+        "actual": [
+          38,
+          45,
+          34,
+          52,
+          36,
+          48,
+          50
+        ],
+        "daily_base": 50,
+        "expect_pay": 727
+      },
+      {
+        "round": 3,
+        "type": "subsidy_v3",
+        "actual": [
+          38,
+          45,
+          34,
+          52,
+          36,
+          48,
+          50
+        ],
+        "daily_base": 50,
+        "expect_pay": 727
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q26:source": {
+    "canonical": "-15",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-10-5",
+        "expect": -15
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-15-10+200",
+        "expect": 175
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-10-10",
+        "expect": -20
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q26:variant:1": {
+    "canonical": "-12",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-8-4",
+        "expect": -12
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-(8+4)",
+        "expect": -12
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-12",
+        "expect": -12
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q26:variant:2": {
+    "canonical": "-2",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(-8+4)/2",
+        "expect": -2
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(4-8)/2",
+        "expect": -2
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-4/2",
+        "expect": -2
+      }
+    ],
+    "strict": "max"
+  },
+  "wb_260901_q26:variant:3": {
+    "canonical": "-16",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-4-12",
+        "expect": -16
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-(4+12)",
+        "expect": -16
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-16",
+        "expect": -16
+      }
+    ],
+    "strict": "max"
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2024
+    },
+    "query": "七年级 观察等式规律 平方差 第n个等式",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-ce7a7fafd564d2f7029a5ab07bff878b",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_d0857fc2ec535791d3786a33",
+        "title": "解答题：因式分解的应用",
+        "display_text": "如图，边长为a的大正方形中有一个边长为b的小正方形，把图①中的阴影部分拼成一个长方形（如图②所示）．![](https://ali-cdn.actwise.xyz/images/mirrors/7a59b7586e3fe22fbf80717f77a18b524522ca2fe26c022470a65d7026d7fe69.png)\n(1)上述操作能验证的乘法公式是________．\n(2)请应用（1）中的等式完成下列各题：\n①已知![](https://ali-cdn.actwise.xyz/images/mirrors/49b9402903b0547f2d0103fa03ebddb5523eace1400d27b12bd3ab135f86ebaa.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/032ea66b35f3befbf9726f4a8a01e524b7e2b63c8c1107b90a11815140e16e63.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/1603f77d4dca5fe05e01ac4e12eb3035b9cc022e386e9c5e16c01dbbecaeda07.png)________．\n②计算：![](https://ali-cdn.actwise.xyz/images/mirrors/728eeee860336d6af3ec2112494d3a3ed95f33490180e1f79670ae0346a569dc.png)．\n③计算：![](https://ali-cdn.actwise.xyz/images/mirrors/58984227191af7f96f161b2ddc068e2c0dd9633b630abfefc0e9a5edf494228b.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "因式分解的应用",
+            "平方差公式分解因式",
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·山东枣庄·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_fb9e286efbac33a9c7c7cb1e",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "如图1，一个边长为a的大正方形中有一个边长为b的小正方形，把图1中的阴影部分剪拼成一个长方形，如图2所示．![](https://ali-cdn.actwise.xyz/images/mirrors/d9be2c0850688b7f7fc0171c3baece827642a2193eafd4fbfaf131890c00bd41.png)\n(1)通过观察，图1阴影部分的面积是         ，图2中阴影部分的面积是        ，可以得到的乘法公式是            ；（用含a，b的等式表示）\n(2)应用上述乘法公式解答下列问题：\n①计算：![](https://ali-cdn.actwise.xyz/images/mirrors/df4e9eb7eece4ce6ed9c8036645cac2f1f992ca83b6af87222c181868e97d105.png)；\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/5f71e7a6067f5ef3cf3917dbdba3a029609e2158aaaecd6913fe7e0c3e0dcb5a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/f5f09e5ed15bfd1eeb9b5c1c7702db47e7a87c823a2c23971e0549e33356cb5f.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/00edfc53a3e47e8d76c47f3440d1938f794606f2c225ecc94f4d4719cef5cd1c.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形",
+            "运用完全平方公式进行运算",
+            "平方差公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·湖南郴州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_008c82ef33027cee9f99ee35",
+        "title": "填空题：运用平方差公式进行运算",
+        "display_text": "若![](https://ali-cdn.actwise.xyz/images/mirrors/44754c2c56759e850f2e419245ddfc6695c5c626959c71a1410fd3dd7fce2576.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/a2efc17e1ee2397172eb4148a427d73323c932e9e26f2eda80d3159eac93ba45.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/4f89b21a5b9261c5127e94a2e61705390a3610afc291add45011980cb9964d02.png)______．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·宁夏银川·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_01cffc67e9cde10851591d24",
+        "title": "解答题：综合提公因式和公式法分解因式",
+        "display_text": "如果一个正整数能表示为两个连续偶数的平方差，那么称这个正整数为“完美数”．例如：![](https://ali-cdn.actwise.xyz/images/mirrors/efcebb591de18806533f9cff39e9474ff5b5748e39be5bc462622d9de1c5fc2b.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/39d4f2b156aced47fe157447d54e607d47594edbdae0122a7b4ed434da1104b0.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/26c7be6efe643169f1e72991d92c9f30958c4e97391eb292bbe82ece614a99a9.png)；则12、20、28这三个数都是完美数．\n(1)按照上述规律，请你写出一个与上面不同的完美数，并表示成两个连续偶数的平方差形式（直接写出）________；\n(2)证明：任意一个完美数都能够被4整除；\n(3)如图所示，拼叠的正方形边长是从2开始的连续偶数……，按此规律拼叠到正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)，其边长为40，求阴影部分的总面积．![](https://ali-cdn.actwise.xyz/images/mirrors/0a234af4312c41bd126c7c678e4a127c2f7b45fe9120469f002c2ee4f4cf8453.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "综合提公因式和公式法分解因式",
+            "新定义下的实数运算",
+            "平方差公式分解因式",
+            "运用平方差公式进行运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·河南郑州·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_03bb180d6c983646c5d241bf",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "如图1，一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的大正方形中有一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的小正方形，把图1中的阴影部分剪拼成一个长方形，如图2所示．![](https://ali-cdn.actwise.xyz/images/mirrors/bf5e9c908abc3c60ce2ed1e23efb0cca6a22abb5b95476454868506c195ea953.png)\n(1)上述操作能验证的等式是________；\n(2)应用所得的公式计算：![](https://ali-cdn.actwise.xyz/images/mirrors/c8c10891c6a0e1b043df2498a707f78aab3243638bbac82c00e8cc51bdb9a77b.png)；\n(3)试利用这个公式化简：![](https://ali-cdn.actwise.xyz/images/mirrors/cc9906d62555106697d554a15cc8809dfb3c965da21f3d144149561a1ef49ff4.png)．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·安徽亳州·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_056ce91feaa32c7260ac375d",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "因式分解：\n(1)![](https://ali-cdn.actwise.xyz/images/mirrors/297f468d6398fc4ea393b7a2e7651b878b12f79b578c19394d99a231c776bdd1.png)；\n(2)![](https://ali-cdn.actwise.xyz/images/mirrors/633b2726b2e69141e0f2ecf8692301cda80c6737ffabb5b48010ad46cf690256.png)；\n(3)利用分解因式计算：![](https://ali-cdn.actwise.xyz/images/mirrors/7bdcd35b432800479df26c5942a35386a2ef2fe0d427c4ee100f51684b961817.png)．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "提公因式法分解因式",
+            "综合提公因式和公式法分解因式",
+            "十字相乘法",
+            "因式分解的应用",
+            "平方差公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·山东淄博·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_06a9caa271e958d6884dffad",
+        "title": "解答题：因式分解的应用",
+        "display_text": "如果一个正整数能表示为两个连续偶数的平方差，那么称这个正整数为“完美数”．例如：![](https://ali-cdn.actwise.xyz/images/mirrors/efcebb591de18806533f9cff39e9474ff5b5748e39be5bc462622d9de1c5fc2b.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/39d4f2b156aced47fe157447d54e607d47594edbdae0122a7b4ed434da1104b0.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/26c7be6efe643169f1e72991d92c9f30958c4e97391eb292bbe82ece614a99a9.png)；则12、20、28这三个数都是完美数．![](https://ali-cdn.actwise.xyz/images/mirrors/5bc9d46a04ad128da3ef289eb875c4a1813aa7379e7610984a6d59c9dcd19572.png)\n(1)按照上述规律，将完美数2028表示成两个连续偶数的平方差形式（直接写出）；\n(2)证明：任意一个完美数都能够被4整除；\n(3)如图所示，拼叠的正方形边长是从2开始的连续偶数．．．．．．，按此规律拼叠到正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)，其边长为28，求阴影部分的总面积．",
+        "fields": {
+          "difficulty_label": "较难",
+          "knowledge": [
+            "因式分解的应用",
+            "平方差公式分解因式",
+            "运用平方差公式进行运算",
+            "图形类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·辽宁阜新·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0756119adf829670f63a16c5",
+        "title": "解答题：因式分解的应用",
+        "display_text": "乘法公式的探究及应用．\n【探究】（1）将图![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)中的阴影部分裁剪下来，重新拼成一个如图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)的长方形，通过比较图![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)、图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)阴影部分的面积，可以得到整式乘法公式__________；\n【应用】（2）运用你所得到的乘法公式，完成下列试题：\n![](https://ali-cdn.actwise.xyz/images/mirrors/0346ebd851dacefbd423b9133f3bae653a8ca0003d336785979c5d95a4be8f15.png)若![](https://ali-cdn.actwise.xyz/images/mirrors/185124ea21ef8db3b04f0ce7c93da2bc90d944bb6503614668a3961db1eed54a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/ad1d0511b6ba404e200a894e42ad44f7a15e0e90de3706925f1941c45fb96a3b.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/06ac4d0c11a8b57ff1b75af7c202dcfc83fdd3b52dbdd15f8d75756317c964f6.png)的值\n【拓展】计算：![](https://ali-cdn.actwise.xyz/images/mirrors/87cf6099d5c5560a1eee7dc95a83ce055d76e667ec053ea47278ec11c77fe4ad.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/c35e9739f235cc4d62e0a64292df33178d0509b8e377de961c4962d617b71a94.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "因式分解的应用",
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形",
+            "数字类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·内蒙古呼和浩特·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_07c5f54ff5bbdaa4e790d5b8",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "【探究】如图![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)，从边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的大正方形中剪掉一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的小正方形，将阴影部分按如图方式剪开，拼成图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)的长方形．\n请你分别表示出这两个图形中阴影部分的面积：图![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)：      ，图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)：      ，比较两图的阴影部分面积，可以得到乘法公式      ；\n【应用】请应用这个公式完成下列各题：\n（1）已知![](https://ali-cdn.actwise.xyz/images/mirrors/5aaba668c67e381d94131a21730c9a939db647b370c42917defbc149c023bb33.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/d861a730f7085fa282af1abe56c767d5cd276fb894984605d876c35423574380.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/75601812f130cdafca71f76056da9ffc2cbe2996d56b728e2f60e4d3766dacb6.png)的值为      ；\n（2）计算：![](https://ali-cdn.actwise.xyz/images/mirrors/e3636d241814be14baeb2f2e18cfe098cfe82840b0516465d3e8d6a986a43ba9.png)；\n【拓展】计算：![](https://ali-cdn.actwise.xyz/images/mirrors/0a4f3ac2072fbd7b0a8d66feff534e45f719b9302fb3076c7d96feea32919814.png)的结果．![](https://ali-cdn.actwise.xyz/images/mirrors/b2772789d877c92bbca707d2b71f9cf5a0f1268a4a86135dab43f1317d5257f5.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·全国·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0939bc815d00612d95982553",
+        "title": "解答题：列代数式",
+        "display_text": "如图1是一张边长为a的正方形纸片，在它的一角剪去一个边长为b的小正方形，然后将图1剩余部分（阴影部分）剪拼成如图2的一个大长方形（阴影部分）．![](https://ali-cdn.actwise.xyz/images/mirrors/f5eeb8b306c6ae6d1f6bb533dd5c4c5ec0e08c5b58883c23b37c837a5d52988b.png)\n(1)将图1阴影部分的面积记为![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)，图2的面积记为![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)，若用含a、b的代数式表示![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/a8af4a2d48a1ad24b524527239aea962deaa3b996b0c42d9040e8f2d331a79a2.png)      ，![](https://ali-cdn.actwise.xyz/images/mirrors/91d66921db2f017545c1f07b0d08ae93929b3e2552272eb4a313b5c3c16f9ae1.png)      ；\n(2)请你判断![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)之间的大小关系：![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)       ![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)（填“![](https://ali-cdn.actwise.xyz/images/mirrors/a9b9a6f4ed7a9a810db9f0b538e2d5a3e8647b44a223b561df9ecd856f9c2dbf.png)”、“![](https://ali-cdn.actwise.xyz/images/mirrors/0e060c93325521c2b7b630063bf7bd9458011b9174902875bad2039301576789.png)”或“![](https://ali-cdn.actwise.xyz/images/mirrors/f0874726a3eec1b60320b76d8112551d0ebbc31b1e047de75f9ff3c00c5e2107.png)”）；\n(3)利用（2）中的结论，求![](https://ali-cdn.actwise.xyz/images/mirrors/397ae1d5940d8fcddf5de0e69ec8638f205a54c24274d2da6a82430a6c23cba6.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "列代数式",
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·江苏盐城·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0a3a10a06cc4aac984b74c06",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "如图，将一个边长为a的正方形，剪掉一个边长为b的小正方形后，剩余部分沿对角线分成I 和 II 两部分，剪开后的 I 和 Ⅱ 可以拼成一个长方形．![](https://ali-cdn.actwise.xyz/images/mirrors/22c4761ffba42ada23f82f3c01d50f9767961ac30172dd9724125d67fd0d2568.png)\n(1)以上操作过程可以验证的乘法公式是___________ ．（填正确选项的字母代号）\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/2e8bdb234c25d03f6711c8f8b9f59909d817e1605cbadc5ceafeb25fed3d0536.png)       B．![](https://ali-cdn.actwise.xyz/images/mirrors/5ace87bea7b3cdc2aaca9c9cbc9bcce1e229fe8b13e97b3825058d9cb0d4add0.png)        C．![](https://ali-cdn.actwise.xyz/images/mirrors/6954ad932a50900d72a92690069aae2461b10a6958d4a7c5b5dc5c87143709f4.png)\n(2)利用（1）中的结论，求![](https://ali-cdn.actwise.xyz/images/mirrors/9ea6b73ed49c72d706ba31489f4c56e29f78b6cec05682c82a5368771d7051da.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·江苏盐城·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0e0aff4c95e1eae016e09674",
+        "title": "选择题：运用平方差公式进行运算",
+        "display_text": "对于任何正整数m，多项式![](https://ali-cdn.actwise.xyz/images/mirrors/44a0ad62b675a5b6a57fd72ea13022e2accbfd0ddc4d707dd36792d37c6c49c9.png)都能（       ）A．被8整除B．被m整除C．被![](https://ali-cdn.actwise.xyz/images/mirrors/83aaa57add3733fdf6766fd4437c3a087ad61fd3361cf58eb8339822933f206d.png)整除D．被![](https://ali-cdn.actwise.xyz/images/mirrors/766b1a8fbd54c5c5a56a1269347f80d3e97e8d2ed7d68b7aa79376a41ad12618.png)整除",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式分解因式"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024·河北石家庄·模拟预测"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0e58efead5213ecdb754d599",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "如图，正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)的边长为![](https://ali-cdn.actwise.xyz/images/mirrors/c3f7888afb888b3185a492c189211a3216e3fab20fd42237c471f58daf6bb214.png)，正方形![](https://ali-cdn.actwise.xyz/images/mirrors/3977108377ad1e44083124ffe76c462f86a8f9c2b71879d93c47f3c1004182dd.png)的边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，图中阴影部分的面积可以用正方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)的面积与正方形![](https://ali-cdn.actwise.xyz/images/mirrors/3977108377ad1e44083124ffe76c462f86a8f9c2b71879d93c47f3c1004182dd.png)的面积的差来计算；也可以用长方形![](https://ali-cdn.actwise.xyz/images/mirrors/92396d0c565e116d1f3ebb2b5a72d9093cbfb91d4c74dd06e454103f0ee74470.png)的面积与长方形![](https://ali-cdn.actwise.xyz/images/mirrors/69a762c1532c63fe8e034750fb00e6e65c9cdc95d8bbb4bd00d4043959755ea1.png)的面积的和来计算．![](https://ali-cdn.actwise.xyz/images/mirrors/ae49e61b4dc2ad5a41f7256bfac7e521fcff11dccb17cfefb652b180d8b5afe6.png)\n(1)根据图中阴影面积的不同计算方式，请直接写成![](https://ali-cdn.actwise.xyz/images/mirrors/214a7a327edf9164b252b5b5e195e57a12d7b8245cc049f51817625ccfa705ce.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/fc4551e2d4308f573ef70c95a65a71e8dc04a35dedf6ff8c555e26eb284ef125.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/4c6e0f2d0bf61850cfff4da4497cfc6423b6f88cabd61b4e824408d4ae46dad1.png)之间的等量关系；\n(2)根据（![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)）中得到的等量关系，解决下面的问题：\n①计算：![](https://ali-cdn.actwise.xyz/images/mirrors/8bf6cce8e3fbc85b59343822ffc9d58480f1eaa2fe9fc61e7afcb88ee6d05b7f.png)；\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/fbe357a3bdfe069db9c0c592f2200fd5a809b1270d3e6b861c574137025158e5.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·辽宁大连·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_124b702de3d1dce8b7fe4456",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "小明同学将图![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)中的阴影部分（边长为![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的大正方形中有一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的小正方形），拼成了一个长方形（如图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)），比较两图阴影部分的面积，可以得到的等式是_____（用含![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的式子表示）运用所得到的公式，计算下列各题：![](https://ali-cdn.actwise.xyz/images/mirrors/a5c68e98a516215b90e4a931f2f9378dfc93bc7035744ca25690fce5bfa96656.png)\n（1）![](https://ali-cdn.actwise.xyz/images/mirrors/d85a11c9551cf886a6593b8bd34f4d42727db74ee359ac0686c5340276638939.png)（用乘法公式）\n（2）![](https://ali-cdn.actwise.xyz/images/mirrors/3ae8204384d761a383a057d0070201781a83add910cef9cf29f29a2980cb324e.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形",
+            "运用完全平方公式进行运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·江西吉安·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1253a2ef36fdde0ce26054ca",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "如图1，在边长为a的正方形中作一个边长为b（![](https://ali-cdn.actwise.xyz/images/mirrors/fb04333472324a849a388d3cb35867303114753a110492246949f3bfeff5e6a8.png)）的正方形，则余下的阴影部分面积等于一个以![](https://ali-cdn.actwise.xyz/images/mirrors/ed6448512ece9cb586248feb9ff3bd54bd782478531926dcd2aa0483a8e1b5bb.png)为长、![](https://ali-cdn.actwise.xyz/images/mirrors/8d53d02fb142a0105453ae71bdbefe490ae2259a056d745b069b0276cadd6e27.png)为宽的长方形面积，如图2．\n[探究]\n（1）请列式表示：根据两图中阴影面积相等，可以得到乘法公式\n[应用]\n（2）根据（1）中的公式解决如下问题：\n①![](https://ali-cdn.actwise.xyz/images/mirrors/44de721e0dd8bcafe4b825f30cca8b9d05d1fe29421230026a19cdf8594df0f4.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/4f71a451d21161494d32b0d37572dbe4f25b297f36264fd616763c359970caa9.png)\n②计算：![](https://ali-cdn.actwise.xyz/images/mirrors/462fb04a3cacbea63368ac0fd5ba7cad51e54898b05de06a9e83e45cd2518d53.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/839aa0803d5f75072360c9f868bbd90bb38912f9a30005032260b9ecc82c73ac.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·陕西汉中·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1532ad5a322d94ad8f34ee8c",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "如图1，一个边长为a的大正方形中有一个边长为b的小正方形，把图1中的阴影部分剪拼成一个长方形，如图2所示．![](https://ali-cdn.actwise.xyz/images/mirrors/6c15f6dd54e5165739b29ec6f6bdc12abd5c2145dedc17a3b284a9aa5e820d63.png)\n(1)通过观察图1和图2中阴影部分的面积，可以得到的乘法公式是______；（用含a，b的等式表示）\n(2)应用上述乘法公式解答下列问题：\n①计算：![](https://ali-cdn.actwise.xyz/images/mirrors/df4e9eb7eece4ce6ed9c8036645cac2f1f992ca83b6af87222c181868e97d105.png)；\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/580daab59f1cee43dc7f3c2ab7a99a083981105585b8dc0d871ee4720e58c96a.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/58bc9f39f61e9445b631dd9892012d4508cb6ba5699f7bcac1736d05ef736995.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形",
+            "运用完全平方公式进行运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·陕西延安·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_19fe2aaffa8a319b46238ed3",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "从边长为a的正方形中减掉一个边长为b的正方形（如图1），然后将剩余部分拼成一个长方形（如图2）．![](https://ali-cdn.actwise.xyz/images/mirrors/98512c3cd40aad2c69518d9b0ede530b1f9e52f0dcc7d442fd1956fec23db480.png)\n(1)上述操作能验证的等式是____．\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/46fe679e1bf0a9635a727d6711725c930e5aa41de875e380ccea6ce69a83bbd0.png)             B．![](https://ali-cdn.actwise.xyz/images/mirrors/c5ebb76898b032ab77154a724c6fba4ac50255d9b46a64ce96481596f3a4a221.png)             C．![](https://ali-cdn.actwise.xyz/images/mirrors/bcb43c3da639880b4f37e48a069a33107d5819a37b42aac30f70f1207b695152.png)\n(2)请你运用从（1）中得到的等式，进行简便计算：![](https://ali-cdn.actwise.xyz/images/mirrors/9ea6b73ed49c72d706ba31489f4c56e29f78b6cec05682c82a5368771d7051da.png)．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·山西大同·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1d40bd2ed351a5310066438c",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "从边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的正方形剪掉一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的正方形（如图1），然后将剩余部分拼成一个长方形（如图2）．![](https://ali-cdn.actwise.xyz/images/mirrors/c4b5906385bc14f3a2747fe8329d8b4a326ede986ce9cbc552eeb3d61694e3cd.png)\n(1)上述操作能验证的等式是_____（请选择正确的一个）\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/bcb43c3da639880b4f37e48a069a33107d5819a37b42aac30f70f1207b695152.png)，B．![](https://ali-cdn.actwise.xyz/images/mirrors/46fe679e1bf0a9635a727d6711725c930e5aa41de875e380ccea6ce69a83bbd0.png)，C．![](https://ali-cdn.actwise.xyz/images/mirrors/c5ebb76898b032ab77154a724c6fba4ac50255d9b46a64ce96481596f3a4a221.png)．\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/e1103f1d529b3d5ea54e056c4ffe8807d9ace33d7210bf6e05fed0d57ded6e10.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/39386809d4ca8d3bbd92843b5b063cbbd0448ec762590b881caac639f2b96e84.png)的值；\n(3)计算：![](https://ali-cdn.actwise.xyz/images/mirrors/99652aff409effbaebcb4bed5e35ada014db4b195203b63d2350e8371a959422.png)．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·重庆沙坪坝·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1dec926ece0dfcd6e4b1b11a",
+        "title": "解答题：运用平方差公式进行运算",
+        "display_text": "从边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的正方形中剪掉一个边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的正方形（如图1），然后将剩余部分拼成一个长方形（如图2）．![](https://ali-cdn.actwise.xyz/images/mirrors/9537c667e3c0723537acaaa24013b213c6f67e90bc8754329d004eff928c15c7.png)\n(1)上述操作能验证的等式是______．\n(2)应用你（1）中得出的等式，完成下列各题：\n①已知![](https://ali-cdn.actwise.xyz/images/mirrors/d7f9e4370b061fe704e0ccbbda095e80a10279bd82d18f45bed3697ce73f3eb3.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/3f2b7ad4f107d802e8cc3ee8faaf1dbfe19411f66f4812b85d4635377f03e8ea.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/452aa06d30a746dbbe7b61c64d42b1b8e3351e1d9c388d625a4ce087a0ff8790.png)的值．\n②计算：![](https://ali-cdn.actwise.xyz/images/mirrors/19efe8a51c20938156f089a323316f628b486c958da5ba49cc1b43b483ac8665.png)．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "运用平方差公式进行运算",
+            "平方差公式与几何图形"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·内蒙古包头·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1e97a4d9b9d1c772975eb36f",
+        "title": "解答题：整式的混合运算",
+        "display_text": "计算与因式分解：\n(1)计算![](https://ali-cdn.actwise.xyz/images/mirrors/c65821b0f6694fe70d9b0ad436401c25c4673dfa02fb1d2c350d9fc1400d341f.png)；\n(2)计算![](https://ali-cdn.actwise.xyz/images/mirrors/16cb3618df67e680e0e2d0a593390204a84ac0f6a4205f6c898ebbda310c6600.png)；\n(3)因式分解![](https://ali-cdn.actwise.xyz/images/mirrors/69d1a33acea784f3e2ac1fa594a620aafbb775b4cb441c2004bb2e41ddba5966.png).",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "整式的混合运算",
+            "运用平方差公式进行运算",
+            "运用完全平方公式进行运算",
+            "提公因式法分解因式",
+            "综合提公因式和公式法分解因式",
+            "平方差公式分解因式",
+            "整式四则混合运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·湖北襄阳·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2024,
+      "mode": "rds",
+      "normalized_terms": [
+        "平方差公式",
+        "平方差公式与几何图形",
+        "平方差公式分解因式",
+        "运用平方差公式进行运算"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "观察等式规律",
+        "平方差",
+        "第n个等式"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

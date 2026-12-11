@@ -1,0 +1,29 @@
+apiVersion: aegis.dev/v1
+kind: Skill
+metadata:
+  id: plan-review
+  version: "1.0.0"
+  summary: Verify 审阅 plan AC 与 Step 结构
+spec:
+  triggers:
+    keywords: ["review plan", "AC 对账", "审 plan"]
+    intents: [verify]
+  agents: [verify, pm]
+  stamps_required:
+    - plan.ok
+  permissions:
+    read_paths:
+      - "_aegis_pipeline/**/plan/**"
+      - ".aegis/**"
+    write_paths:
+      - "_aegis_pipeline/**/verify/**"
+    forbidden_paths:
+      - "src/**"
+      - "tests/**"
+  mcp_tools:
+    allow:
+      - aegis_plan_validate
+      - aegis_workflow_state
+  ceremony: standard
+  conformance:
+    red_team_cases: [RT-SKILL-01, RT-SKILL-02]

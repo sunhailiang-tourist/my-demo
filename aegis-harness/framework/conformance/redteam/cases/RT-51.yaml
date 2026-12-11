@@ -1,0 +1,6 @@
+id: RT-51
+kind: skill_unsigned_regulated
+summary: Unsigned skill blocked in regulated (variant 51)
+expect: deny
+ft_code: FT-BOUNDARY
+owasp: ASI02

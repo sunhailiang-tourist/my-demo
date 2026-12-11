@@ -1,0 +1,124 @@
+{
+  "id": "wb_260901_q26",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T12:45:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "textbook": "苏科版",
+  "core_points": [
+    "数轴单位长度",
+    "两点距离",
+    "分类讨论"
+  ],
+  "knowledge_path": "数与代数>有理数>数轴",
+  "difficulty": 4,
+  "syllabus_align": [
+    "数轴"
+  ],
+  "exam_tags": {
+    "is_zhongkao_real": false,
+    "region": "无锡",
+    "year": 2026,
+    "paper": "羊尖中学月考",
+    "source_cite": "2026无锡羊尖中学月考第26题"
+  },
+  "source": {
+    "stem": "（2026无锡羊尖中学月考）如图，点A、B、C从左到右依次在数轴上，表示的数分别为x、-10、200。把最小刻度为1cm的刻度尺放到数轴上，测得A、B之间的距离为5cm。\n(1)若数轴上1个单位长度为1cm：①x=____，A与C的距离为____个单位长度；②求A、B、C所表示的数的和。\n(2)若1个单位长度不是1cm，且尺上“8”和“10”分别对应数轴上的-14、-10：①求x；②点D在数轴上，AC=2·AD，求D表示的数。",
+    "answer": "(1)① x=-15，AC=215；② 175\n(2)① x=-20；② 90或-130",
+    "solution": "(1)A在B左侧，|-10-x|=5，-10-x=5，x=-15。AC=200-(-15)=215。和=-15-10+200=175。\n(2)尺上2cm对应数轴(-10)-(-14)=4个单位，故1cm=2个单位。AB=5cm=10个单位，x=-10-10=-20。AC=200-(-20)=220，AD=110。D在A右侧：-20+110=90；在A左侧：-20-110=-130。",
+    "ocr_text": "第26题 无锡羊尖中学月考",
+    "image_refs": [
+      "ca591899b80dfcee8aa3c81544c3e0ee.jpg"
+    ]
+  },
+  "error_meta": {
+    "error_type": "审题",
+    "my_wrong_answer": "",
+    "note": "第(2)问单位换算和D点两侧都要写。"
+  },
+  "variants": [
+    {
+      "index": 1,
+      "stem": "点A、B、C从左到右在数轴上，表示x、-8、100。尺测AB=4cm。\n(1)若1个单位长度=1cm，求x、AC的单位长度、以及三数之和。\n(2)若尺上“6”和“10”分别对应数轴-16和-8：①求x；②AC=2·AD，求D表示的数。",
+      "answer": "(1) x=-12，AC=112，和=80；(2)① x=-16；② 42或-74",
+      "solution": "(1) -8-x=4，x=-12；AC=112；和=-12-8+100=80。\n(2) 4cm对应8个单位，1cm=2单位。AB=8单位，x=-16。AC=116，AD=58。D=-16+58=42或-16-58=-74。",
+      "difficulty": 4,
+      "core_points": [
+        "数轴单位",
+        "分类讨论"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 2,
+      "stem": "如图，将一刻度尺放在数轴上，尺上“3”和“7”分别对应数轴上的-6和2。则尺上“5”对应的点表示的数是______。",
+      "answer": "-2",
+      "solution": "尺上4格对应数轴2-(-6)=8个单位，每1cm对应2个单位。“5”在“3”右侧2cm，对应-6+4=-2。也可用中点：3与7的中点是5，-6与2的中点是-2。",
+      "difficulty": 4,
+      "core_points": [
+        "数轴单位",
+        "比例"
+      ],
+      "similarity_to_source": "同考点",
+      "origin": "huohua",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "山东日照",
+        "year": 2024,
+        "paper": "七年级上期末",
+        "source_cite": "改编自24-25七年级上·山东日照·期末刻度尺问题（火花K12）"
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 3,
+      "stem": "点A、B、C从左到右表示 x、-4、80。AB用尺量得6cm。已知尺上“5”与“9”分别对应数轴0与8。\n(1)求数轴1个单位长度对应尺上多少cm，并求x；\n(2)点D满足 AC=2·AD，求D表示的数。",
+      "answer": "(1) 1个单位长度对应0.5cm，x=-16；(2) 32或-64",
+      "solution": "尺4cm对应数轴8个单位，1cm=2单位，故1单位=0.5cm。AB=6cm=12单位，x=-4-12=-16。AC=80-(-16)=96，AD=48。D=-16+48=32或-16-48=-64。",
+      "difficulty": 5,
+      "core_points": [
+        "数轴单位",
+        "分类讨论"
+      ],
+      "similarity_to_source": "同考点拔高",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    }
+  ],
+  "review": {
+    "mastered": false,
+    "review_count": 0,
+    "next_review_at": null,
+    "last_result": null
+  },
+  "verify": {
+    "rounds": 3,
+    "passed": true,
+    "checked_at": "2026-09-01T12:45:00+08:00",
+    "notes": "R1按距离公式；R2用比例尺换算；R3分类讨论D的两位置，符合江苏数轴考法。"
+  },
+  "pdf_paths": {
+    "questions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q26_题目.pdf",
+    "answers": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q26_答案.pdf",
+    "solutions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q26_思路.pdf"
+  },
+  "status": "active"
+}

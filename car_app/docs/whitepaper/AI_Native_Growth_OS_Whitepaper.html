@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Native Growth OS — AI时代成长操作系统</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --primary: #1a1a2e;
+      --secondary: #16213e;
+      --accent: #e94560;
+      --accent2: #533483;
+      --light: #f8f9fa;
+      --text: #2d3436;
+      --muted: #636e72;
+      --border: #dfe6e9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--text); line-height: 1.75; background: #f0f2f5;
+    }
+    .cover {
+      min-height: 70vh;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 50%, var(--accent2) 100%);
+      color: white; display: flex; flex-direction: column; justify-content: center;
+      align-items: center; text-align: center; padding: 3rem 2rem;
+    }
+    .cover h1 { font-size: 2.6rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .cover h2 { font-size: 1.25rem; font-weight: 400; opacity: 0.9; margin-bottom: 1.5rem; }
+    .cover .meta { font-size: 0.9rem; opacity: 0.75; line-height: 1.9; }
+    .container { max-width: 880px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+    .toc {
+      background: white; border-radius: 12px; padding: 2rem; margin-bottom: 1.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .toc h2 { font-size: 1.2rem; color: var(--primary); margin-bottom: 1rem;
+      border-bottom: 2px solid var(--accent); padding-bottom: 0.4rem; display: inline-block; }
+    .toc ol { padding-left: 1.4rem; }
+    .toc li { margin: 0.35rem 0; }
+    .toc a { color: var(--accent2); text-decoration: none; }
+    section {
+      background: white; border-radius: 12px; padding: 2rem; margin-bottom: 1.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    section h2 {
+      font-size: 1.35rem; color: var(--primary); margin-bottom: 1rem;
+      padding-bottom: 0.6rem; border-bottom: 3px solid var(--accent);
+    }
+    section h3 { font-size: 1.05rem; color: var(--secondary); margin: 1.25rem 0 0.6rem; }
+    p { margin-bottom: 0.75rem; }
+    blockquote {
+      border-left: 4px solid var(--accent); background: #fff5f7;
+      padding: 0.85rem 1.2rem; margin: 1rem 0; border-radius: 0 8px 8px 0;
+      color: var(--secondary);
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+    th { background: var(--primary); color: white; padding: 0.65rem 0.85rem; text-align: left; }
+    td { padding: 0.65rem 0.85rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:nth-child(even) td { background: var(--light); }
+    .diagram {
+      background: var(--light); border-radius: 8px; padding: 1.2rem; margin: 1rem 0; overflow-x: auto;
+    }
+    .diagram pre {
+      font-family: "SF Mono", "Fira Code", monospace; font-size: 0.82rem;
+      line-height: 1.65; white-space: pre; color: var(--secondary);
+    }
+    .mermaid { text-align: center; }
+    .highlight-box {
+      background: linear-gradient(135deg, var(--primary), var(--accent2));
+      color: white; border-radius: 12px; padding: 1.5rem; margin: 1.25rem 0; text-align: center;
+    }
+    .highlight-box p { font-size: 1.05rem; margin: 0; line-height: 1.75; }
+    .tag {
+      display: inline-block; background: var(--accent); color: white; border-radius: 4px;
+      padding: 0.1rem 0.5rem; font-size: 0.75rem; margin-right: 0.35rem;
+    }
+    .note {
+      background: #f8fafc; border: 1px solid var(--border); border-radius: 8px;
+      padding: 0.75rem 1rem; color: var(--muted); font-size: 0.85rem; margin: 1rem 0;
+    }
+    ul { padding-left: 1.3rem; margin-bottom: 0.75rem; }
+    li { margin: 0.3rem 0; }
+    footer { text-align: center; padding: 2.5rem 1.5rem; color: var(--muted); font-size: 0.85rem; }
+
+    /* Mobile only — desktop styles above unchanged */
+    @media (max-width: 768px) {
+      .cover {
+        min-height: 52vh;
+        padding: 2.25rem 1.25rem;
+      }
+      .cover h1 { font-size: 1.85rem; line-height: 1.25; }
+      .cover h2 { font-size: 1.05rem; margin-bottom: 1rem; }
+      .cover .meta { font-size: 0.82rem; line-height: 1.7; }
+
+      .container {
+        padding: 1.25rem 0.85rem 2rem;
+        max-width: 100%;
+      }
+
+      .toc,
+      section {
+        padding: 1.25rem 1rem;
+        margin-bottom: 1rem;
+        border-radius: 10px;
+      }
+
+      .toc h2 { font-size: 1.05rem; }
+      .toc ol { padding-left: 1.15rem; }
+      .toc li { margin: 0.45rem 0; font-size: 0.92rem; }
+
+      section h2 {
+        font-size: 1.15rem;
+        line-height: 1.35;
+        margin-bottom: 0.85rem;
+        padding-bottom: 0.5rem;
+      }
+      section h3 {
+        font-size: 1rem;
+        margin: 1.1rem 0 0.5rem;
+      }
+
+      p, blockquote, li { font-size: 0.95rem; }
+      blockquote {
+        padding: 0.75rem 0.9rem;
+        margin: 0.85rem 0;
+      }
+
+      .highlight-box {
+        padding: 1.15rem 1rem;
+        margin: 1rem 0;
+        border-radius: 10px;
+      }
+      .highlight-box p { font-size: 0.95rem; }
+
+      .tag {
+        margin-bottom: 0.25rem;
+        font-size: 0.72rem;
+      }
+
+      /* tables: keep structure, scroll horizontally on small screens */
+      .table-scroll,
+      section {
+        overflow-x: visible;
+      }
+      table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        font-size: 0.82rem;
+        margin: 0.85rem 0;
+      }
+      th, td {
+        padding: 0.55rem 0.65rem;
+        white-space: nowrap;
+      }
+      /* allow wrap on 2-col value tables that fit better wrapped */
+      table td:last-child,
+      table th:last-child {
+        white-space: normal;
+        min-width: 8.5rem;
+      }
+
+      .diagram {
+        padding: 0.85rem;
+        margin: 0.85rem 0;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      .diagram pre {
+        font-size: 0.72rem;
+        line-height: 1.55;
+      }
+      .mermaid {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      .mermaid svg {
+        max-width: 100%;
+        height: auto;
+      }
+
+      footer {
+        padding: 1.75rem 1rem;
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .cover { min-height: 46vh; padding: 1.75rem 1rem; }
+      .cover h1 { font-size: 1.6rem; }
+      .cover h2 { font-size: 0.95rem; }
+      .container { padding: 1rem 0.65rem 1.75rem; }
+      .toc, section { padding: 1.05rem 0.85rem; }
+      table { font-size: 0.78rem; }
+      th, td { padding: 0.5rem 0.55rem; }
+      .diagram pre { font-size: 0.68rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>AI Native Growth OS</h1>
+  <h2>AI时代成长操作系统</h2>
+  <div class="meta">
+    <div>核心理念 · 产品方向 · 商业价值</div>
+    <div>2026</div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="toc">
+    <h2>目录</h2>
+    <ol>
+      <li><a href="#s1">为什么重新定义教育</a></li>
+      <li><a href="#s2">第一性原理与 Growth Theory</a></li>
+      <li><a href="#s3">Growth OS 与 Growth Loop</a></li>
+      <li><a href="#s4">课堂创客：主战场与实操形态</a></li>
+      <li><a href="#s5">品类边界与教师角色</a></li>
+      <li><a href="#s6">成绩、产品骨架与机构价值</a></li>
+      <li><a href="#s7">待续：学生多维 Agent 与教师赋能 Agent</a></li>
+      <li><a href="#s8">教育观</a></li>
+    </ol>
+  </div>
+
+  <section id="s1">
+    <h2>一、为什么重新定义教育</h2>
+    <p>应试仍是现实门槛，我们不否定。但 AI 让知识几乎人人可得——教育竞争从「记住什么」转向「如何持续成长」。</p>
+    <blockquote>教育真正培养的，不只是知识，而是成长能力。</blockquote>
+    <p>我们做的不是一门课，而是一套<strong>教育操作系统</strong>：可运行、可复制、可进化。</p>
+  </section>
+
+  <section id="s2">
+    <h2>二、第一性原理与 Growth Theory</h2>
+    <p>人的自然成长路径：观察 → 好奇 → 提问 → 尝试 → 反馈 → 再尝试。AI 的意义，是让学习重新回到这条闭环。</p>
+    <p><span class="tag">命题</span>成长先于知识　<span class="tag">命题</span>反馈驱动成长　<span class="tag">命题</span>实践验证能力</p>
+    <table>
+      <tr><th>五大底层能力</th><th>一句话</th></tr>
+      <tr><td>主动学习</td><td>自己发现问题，不等安排</td></tr>
+      <tr><td>问题解决</td><td>会拆、会试、会迭代</td></tr>
+      <tr><td>AI 协作</td><td>会问、会验、不盲从</td></tr>
+      <tr><td>实践创造</td><td>把想法做成真实成果</td></tr>
+      <tr><td>持续成长</td><td>能自我反馈、越学越快</td></tr>
+    </table>
+    <blockquote>目标不是培养「会用 AI 的人」，而是培养「能借助 AI 持续成长的人」。AI = 成长陪练，不是答案机器。</blockquote>
+  </section>
+
+  <section id="s3">
+    <h2>三、Growth OS 与 Growth Loop</h2>
+    <div class="diagram">
+      <div class="mermaid">
+graph LR
+    A[发现问题] --> B[提出问题]
+    B --> C[拆解问题]
+    C --> D[AI协作]
+    D --> E[实践验证]
+    E --> F[成长反馈]
+    F --> A
+    style D fill:#e94560,color:#fff
+      </div>
+    </div>
+    <p><strong>孩子主导 · AI 放大 · 教师定方向。</strong>每一堂有效课，都应跑完这条闭环——不是讲完知识点就算交付。</p>
+    <table>
+      <tr><th>传统课</th><th>Growth OS 课</th></tr>
+      <tr><td>知识点 → 讲解 → 练习 → 考试</td><td>目标 → Growth Loop → 真实成果 → 能力反馈</td></tr>
+      <tr><td>统一进度</td><td>个性化节奏</td></tr>
+      <tr><td>教师为中心</td><td>孩子为中心，教师关键引导</td></tr>
+    </table>
+  </section>
+
+  <section id="s4">
+    <h2>四、课堂创客：主战场与实操形态</h2>
+    <div class="highlight-box">
+      <p>锁定目标 → AI 陪同一步步达成 → 做出可展示成果 → 学科被降维。<br>
+      <strong>学科是素材，目标是引擎，过程是训练，成就是燃料。</strong></p>
+    </div>
+
+    <h3>4.1 为什么「做出来」比刷题更狠</h3>
+    <table>
+      <tr><th>环节</th><th>课堂上真实发生什么</th></tr>
+      <tr><td>锁目标</td><td>孩子选定想做的：游戏 / App / 网站 / 工具…</td></tr>
+      <tr><td>拆与做</td><td>遇阻→分析→提问→验证，完整思维链由孩子走</td></tr>
+      <tr><td>AI 陪练</td><td>只推进下一步，禁止整包代做</td></tr>
+      <tr><td>当场结果</td><td>能跑、能玩、能给同学看</td></tr>
+      <tr><td>迁移</td><td>难的做成了 →「学习问题也能解决」</td></tr>
+    </table>
+
+    <h3>4.2 实操交付形态（可落地、可展示）</h3>
+    <table>
+      <tr><th>类型</th><th>课堂产出</th><th>机构可感知价值</th></tr>
+      <tr><td>数字创客</td><td>网站、App、游戏、互动、设计、AI 工具</td><td>招生展示、Demo Day、续费证据</td></tr>
+      <tr><td>学科创客</td><td>为做产品而必须搞懂的学科内容</td><td>能力与分数同向，不是对立</td></tr>
+      <tr><td>智能感知实操</td><td>显微镜 / 力学台 / 传感器等 AI 交互实验</td><td>在操作中学，差异化硬件课包</td></tr>
+    </table>
+    <p>课堂结构固定为五段：发现 → 拆解 → AI 协作制作 → 验证 → 反馈。硬标准只有两条：<strong>必须有可见成果，必须有过程引导</strong>。</p>
+
+    <h3>4.3 不是编程班，不是思维课</h3>
+    <table>
+      <tr><th></th><th>编程班</th><th>思维课</th><th>Growth OS</th></tr>
+      <tr><td>起点</td><td>语法</td><td>框架</td><td><strong>孩子的目标</strong></td></tr>
+      <tr><td>快感</td><td>慢</td><td>抽象</td><td>当场可见成果</td></tr>
+      <tr><td>定制</td><td>统一路径</td><td>统一模板</td><td>一人一目标</td></tr>
+      <tr><td>AI</td><td>多数未进过程</td><td>多数未进过程</td><td>全程陪练</td></tr>
+    </table>
+  </section>
+
+  <section id="s5">
+    <h2>五、品类边界与教师角色</h2>
+    <p><strong>AI 不替代老师。</strong>老师负责方向、判断、激励、关键点拨；AI 负责高频陪伴与状态可见。</p>
+    <table>
+      <tr><th>红线：允许</th><th>红线：禁止</th></tr>
+      <tr><td>引导拆解、验证、换角度</td><td>整包给答案 / 代做作品</td></tr>
+      <tr><td>过程可回顾</td><td>把监控当教育</td></tr>
+    </table>
+    <blockquote>从「按教材走」变成「按这个班、这个孩子真正卡住的地方走」。</blockquote>
+  </section>
+
+  <section id="s6">
+    <h2>六、成绩、产品骨架与机构价值</h2>
+    <p>成绩是成长能力的结果之一，不是唯一追求。主动学习、拆解能力、有效协作、深度实践——都会直接作用于应试表现。</p>
+
+    <h3>6.1 产品骨架（可落地的三层）</h3>
+    <div class="diagram">
+      <pre>① 过程采集：学科练习过程 + 创客协作过程 + 课堂/设备信号
+        ↓
+② 协同平台：成长档案 · 教师视图 · 家长摘要 · 机构看板
+        ↓
+③ 理解与反哺：卡点理解 → 下一课/下一次练习更准
+        ↓
+数据越多，对「这个机构的孩子」越懂（飞轮）</pre>
+    </div>
+    <p>原则：过程重于结果；学科与创客可打通；软件先行，设备按需延伸。</p>
+
+    <h3>6.2 机构值什么</h3>
+    <table>
+      <tr><th>抓点</th><th>一句话</th></tr>
+      <tr><td>招生</td><td>新品类：创客成果 + AI 陪练，可展示</td></tr>
+      <tr><td>续费</td><td>家长看见作品与进步，不是只听分数</td></tr>
+      <tr><td>人效</td><td>普通老师获得名师级「感知抓手」</td></tr>
+      <tr><td>复制</td><td>机制可跨班跨店，不靠单个明星老师</td></tr>
+      <tr><td>资产</td><td>过程与内容沉淀为机构经营资产</td></tr>
+    </table>
+    <p>验证只看四件事：课堂有没有发生？孩子有没有成果？老师有没有更强？家长有没有感知？</p>
+  </section>
+
+  <section id="s7">
+    <h2>七、待续：学生多维 Agent 与教师赋能 Agent</h2>
+    <div class="highlight-box">
+      <p>创客轨道练「会解决」；精准轨道练「打得准」。<br>
+      同一 OS 上的下一程能力——用 Agent 体系理解孩子、赋能老师。</p>
+    </div>
+
+    <h3>7.1 学生侧：多维感知 Agent → 因材施教与精准提分</h3>
+    <p>下一程核心不是「再上一套刷题产品」，而是让系统更完整地<strong>理解这个孩子</strong>：做题与错题、读写表达、与 AI 的对话、课堂中的状态信号，进入同一成长视图。</p>
+    <table>
+      <tr><th>能力方向</th><th>价值</th></tr>
+      <tr><td>多维理解</td><td>不止对错，看见过程与状态</td></tr>
+      <tr><td>薄弱定位</td><td>分清不会、不熟，还是状态问题</td></tr>
+      <tr><td>对症强化</td><td>少无效练习，提分路径更短</td></tr>
+      <tr><td>状态护栏</td><td>情绪、压力被看见，成长更健康</td></tr>
+    </table>
+    <blockquote>最短路径不是更凶的题海，而是更懂这个孩子。</blockquote>
+    <p>Agent 在这里的意义：把「理解孩子」拆成可持续增强的能力组合——用得越多，对个体与校区越准。</p>
+
+    <h3>7.2 教师侧：赋能 Agent → 知识数据化与策略定制</h3>
+    <p>下一程同样不是「用 AI 替换老师」，而是让老师拥有<strong>更强的策略能力</strong>：知识与好课经验沉淀为可调度资产；学情更清楚；能为不同孩子形成下一步学习策略。</p>
+    <table>
+      <tr><th>能力方向</th><th>价值</th></tr>
+      <tr><td>知识数据化</td><td>经验可沉淀，不随人走而清空</td></tr>
+      <tr><td>学情可见</td><td>班与个体卡点更清楚</td></tr>
+      <tr><td>策略支持</td><td>老师能为孩子定制「下一步怎么学」</td></tr>
+      <tr><td>人效与复制</td><td>普通老师获得更强抓手，机构战斗力可延续</td></tr>
+    </table>
+    <blockquote>AI 负责看见与建议；判断、点拨与育人仍在老师。</blockquote>
+
+    <h3>7.3 与主线的关系</h3>
+    <div class="diagram">
+      <pre>现在：创客 + Growth Loop + 过程看见  → 会想、会做、成果可见
+待续：学生多维 Agent + 教师赋能 Agent → 打得更准、老师更强
+同一操作系统，两条轨道，服务同一个孩子</pre>
+    </div>
+  </section>
+
+  <section id="s8">
+    <h2>八、教育观</h2>
+    <div class="highlight-box">
+      <p>教育是关于人成长的学问。<br>
+      AI 让教育重新遵循人类成长规律。<br>
+      过去让孩子适应课堂；未来让学习适应孩子。</p>
+    </div>
+    <blockquote>未来拉开差距的，不会只是知识——而是谁能持续成长。</blockquote>
+  </section>
+
+</div>
+
+<footer>
+  <p>AI Native Growth OS</p>
+  <p>文档中的效果判断为设计目标与理论假设，需通过试点验证支撑。</p>
+</footer>
+
+<script>
+  mermaid.initialize({ startOnLoad: true, theme: 'default', securityLevel: 'loose' });
+</script>
+</body>
+</html>

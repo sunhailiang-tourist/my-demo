@@ -1,0 +1,38 @@
+{
+  "screen": "order-detail",
+  "baseline": {
+    "resolution": "1920x1080",
+    "orientation": "landscape",
+    "seed_profile": "seed_v1"
+  },
+  "components": [
+    {
+      "id": "orderDetail.header.title",
+      "type": "Text",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "typography": { "family": "system", "size": 20, "weight": 600, "letterSpacing": 0.8 }
+    },
+    {
+      "id": "orderDetail.hero.image",
+      "type": "Image",
+      "frame": { "x": null, "y": null, "width": 640, "height": 220 },
+      "visual": { "overlay": "rgba(0,0,0,0.25)" }
+    },
+    {
+      "id": "orderDetail.info.rows",
+      "type": "List",
+      "frame": { "x": null, "y": null, "width": 640, "height": null },
+      "behavior": { "rows": ["orderNumber", "createdAt", "paymentMethod", "app"] }
+    },
+    {
+      "id": "orderDetail.total.amount",
+      "type": "Text",
+      "frame": { "x": null, "y": null, "width": null, "height": null },
+      "typography": { "family": "system", "size": 30, "weight": 700 }
+    }
+  ],
+  "notes": [
+    "Order number must match activeOrder from domain (REQ-DOM-010)."
+  ]
+}
+

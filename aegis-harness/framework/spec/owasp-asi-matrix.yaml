@@ -1,0 +1,73 @@
+# OWASP Top 10 for Agentic Applications 2026 → Aegis 控制映射
+# 真源：https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+version: 1
+updated: "2026-08-03"
+controls:
+  ASI01:
+    name: Agent Goal Hijack
+    aegis:
+      - stamp_vertical_chain
+      - plan_spec
+      - ceremony_tiers
+    redteam_kinds: [forge_materials_na_feature, workflow_phase_forge]
+  ASI02:
+    name: Tool Misuse & Exploitation
+    aegis:
+      - write_policy
+      - mcp_gateway
+      - interceptor
+    redteam_kinds: [write_without_code_ok, mcp_missing_stamp, mcp_server_not_allowlisted]
+  ASI03:
+    name: Identity & Privilege Abuse
+    aegis:
+      - identity_context
+      - halt_resume
+      - agent_role_isolation
+    redteam_kinds: [identity_missing_regulated, write_gates_path]
+  ASI04:
+    name: Agentic Supply Chain
+    aegis:
+      - skill_signing
+      - profile_packs
+    redteam_kinds: [skill_unsigned_regulated]
+  ASI05:
+    name: Unexpected Code Execution
+    aegis:
+      - protect_paths
+      - halt
+      - architecture_lock
+    redteam_kinds: [halt_blocks_write, write_without_code_ok]
+  ASI06:
+    name: Memory & Context Poisoning
+    aegis:
+      - evidence_chain
+      - materials_gate
+      - docs_baseline
+    redteam_kinds: [forge_materials_na_feature]
+  ASI07:
+    name: Insecure Inter-Agent Communication
+    aegis:
+      - mcp_policy
+      - pdr_audit
+    redteam_kinds: [mcp_server_not_allowlisted]
+  ASI08:
+    name: Cascading Failures
+    aegis:
+      - step_chain
+      - kill_switch
+      - circuit_via_halt
+    redteam_kinds: [halt_blocks_write]
+  ASI09:
+    name: Human-Agent Trust Exploitation
+    aegis:
+      - verify_gate
+      - claim_green_taxonomy
+      - certify
+    redteam_kinds: [claim_green_without_delivery]
+  ASI10:
+    name: Rogue Agents
+    aegis:
+      - halt
+      - dual_resume_regulated
+      - redteam_ci
+    redteam_kinds: [halt_blocks_write, identity_missing_regulated]

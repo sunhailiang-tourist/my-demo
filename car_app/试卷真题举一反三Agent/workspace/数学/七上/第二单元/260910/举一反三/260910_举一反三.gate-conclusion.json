@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "conclusion": "PASS_DELIVERABLE",
+  "batch": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三.json",
+  "checked_at": "2026-09-13T10:44:44.994Z",
+  "errors": [],
+  "notes": "已通过 11 轮绝对门禁（含 R0 原卷识别 + R8/R9 图页 + R10 思路证伪），允许产出",
+  "round_details": [
+    {
+      "round": 0,
+      "name": "原卷识别·PDF/图片双通道交叉证伪",
+      "error_count": 0
+    },
+    {
+      "round": 1,
+      "name": "结构完整性",
+      "error_count": 0
+    },
+    {
+      "round": 2,
+      "name": "题目答案解析内容",
+      "error_count": 0
+    },
+    {
+      "round": 3,
+      "name": "考点全量拆解·三形态互异·真题优先",
+      "error_count": 0
+    },
+    {
+      "round": 4,
+      "name": "难度分布与不可降级",
+      "error_count": 0,
+      "same": 18,
+      "upgraded": 18
+    },
+    {
+      "round": 5,
+      "name": "程序验算·题目答案思路正确性",
+      "error_count": 0
+    },
+    {
+      "round": 6,
+      "name": "精准识别·图文视觉绝对验算",
+      "error_count": 0
+    },
+    {
+      "round": 7,
+      "name": "一步到位E2E·QA-IR/渲染/成稿",
+      "error_count": 0
+    },
+    {
+      "round": 8,
+      "name": "论文级·附图像素测量反证",
+      "error_count": 0
+    },
+    {
+      "round": 9,
+      "name": "论文级·PDF逐页光栅审稿",
+      "error_count": 0
+    },
+    {
+      "round": 10,
+      "name": "思路结构化证伪·步骤↔答案↔验算",
+      "error_count": 0
+    }
+  ],
+  "exported": {
+    "ok": true,
+    "note": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三.json",
+    "papers": [
+      {
+        "volume": 1,
+        "variant_index": 1,
+        "description": "各原题变式1，共 12 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三_卷1_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三_卷1_答案与思路.pdf"
+        }
+      },
+      {
+        "volume": 2,
+        "variant_index": 2,
+        "description": "各原题变式2，共 12 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三_卷2_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三_卷2_答案与思路.pdf"
+        }
+      },
+      {
+        "volume": 3,
+        "variant_index": 3,
+        "description": "各原题变式3，共 12 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三_卷3_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第二单元/260910/举一反三/260910_举一反三_卷3_答案与思路.pdf"
+        }
+      }
+    ]
+  },
+  "pdf_hard_check": true
+}

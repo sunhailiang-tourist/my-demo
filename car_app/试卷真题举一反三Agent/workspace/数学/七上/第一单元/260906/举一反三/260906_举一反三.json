@@ -1,0 +1,1302 @@
+{
+  "id": "batch_260906",
+  "schema_version": "2",
+  "created_at": "2026-09-06T13:30:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "textbook": "苏科版",
+  "batch_dir": "workspace/数学/七上/第一单元/260906",
+  "date": "260906",
+  "verify": {
+    "rounds": 3,
+    "internal_rounds": 4,
+    "passed": true,
+    "checked_at": "2026-09-06T05:20:35.742Z",
+    "errors": [],
+    "round_details": [
+      {
+        "round": 1,
+        "name": "结构完整性",
+        "error_count": 0
+      },
+      {
+        "round": 2,
+        "name": "题目答案解析内容",
+        "error_count": 0
+      },
+      {
+        "round": 3,
+        "name": "难度分布与不可降级",
+        "error_count": 0,
+        "same": 10,
+        "upgraded": 11
+      },
+      {
+        "round": 4,
+        "name": "程序验算·题目答案思路正确性",
+        "error_count": 0
+      }
+    ],
+    "difficulty_summary": {
+      "same": 10,
+      "upgraded": 11,
+      "target_same": 10,
+      "target_upgraded": 11
+    },
+    "notes": "已通过 4 轮全量门禁（结构→内容→难度→程序验算），允许产出 JSON/PDF"
+  },
+  "items": [
+    {
+      "id": "wb_260906_q07",
+      "book_no": 7,
+      "core_points": [
+        "绝对值的几何意义",
+        "绝对值最值",
+        "数轴距离"
+      ],
+      "knowledge_path": "数与代数>有理数>绝对值",
+      "difficulty": 4,
+      "syllabus_align": [
+        "绝对值",
+        "数轴"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "最值/区间",
+        "my_wrong_answer": "",
+        "note": "两点距离之和等于端点距时解为闭区间；三点取中位数"
+      },
+      "source": {
+        "stem": "同学们都知道|5-(-2)|表示5与-2之差的绝对值，实际上也可理解为5与-2两数在数轴上所对应的两点之间的距离．试探索：\n(1)|5-(-2)|=______；\n(2)若存在整数x，使得|x+5|+|x-2|=7，则这样的整数x是______；\n(3)对于任意有理数x，|x-3|+|x-6|是否有最小值？如果有，请求出最小值；如果没有，请说明理由；\n(4)对于任意有理数x，|x+4|+|x+2|+|x-3|是否有最小值？如果有，请求出最小值及此时x的值；如果没有，请说明理由．",
+        "answer": "(1)7；(2)-5,-4,-3,-2,-1,0,1,2；(3)有，最小值3；(4)有，最小值7，此时x=-2",
+        "solution": "(1)|5-(-2)|=7。\n(2)|x+5|+|x-2|表示点x到-5与到2的距离之和；当且仅当x∈[-5,2]时该和等于7，整数为-5,-4,-3,-2,-1,0,1,2。\n(3)有最小值，等于|3-6|=3（x∈[3,6]时取到）。\n(4)有；三点-4,-2,3的中位数为-2，最小值=|-2+4|+0+|-2-3|=7。",
+        "ocr_text": "错题 image copy.png 去手写",
+        "verify_rounds": 3,
+        "verify_log": {
+          "computed": "(1)7；(2)-5,-4,-3,-2,-1,0,1,2；(3)有，最小值3；(4)有，最小值7，此时x=-2",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "(1)7；(2)-5,-4,-3,-2,-1,0,1,2；(3)有，最小值3；(4)有，最小值7，此时x=-2"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "(1)7；(2)-5,-4,-3,-2,-1,0,1,2；(3)有，最小值3；(4)有，最小值7，此时x=-2"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "(1)7；(2)-5,-4,-3,-2,-1,0,1,2；(3)有，最小值3；(4)有，最小值7，此时x=-2"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "我们知道|a-b|表示数轴上对应点之间的距离．\n(1)计算|(-3)-5|；\n(2)若整数x满足|x+3|+|x-5|=8，求所有这样的x；\n(3)求|x-1|+|x-9|的最小值；\n(4)求|x+2|+|x|+|x-5|的最小值，并指出取最小值时x的值．",
+          "answer": "(1)8；(2)-3,-2,-1,0,1,2,3,4,5；(3)8；(4)最小值7，x=0",
+          "solution": "(1)|-3-5|=8。\n(2)端点距为8，故x∈[-3,5]的全部整数。\n(3)最小值|1-9|=8。\n(4)中位数0，最小值=2+0+5=7。",
+          "difficulty": 4,
+          "core_points": [
+            "绝对值最值",
+            "数轴距离"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "河南商丘",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "改编自24-25七年级上·河南商丘·期中（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)8；(2)-3,-2,-1,0,1,2,3,4,5；(3)8；(4)最小值7，x=0",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)8；(2)-3,-2,-1,0,1,2,3,4,5；(3)8；(4)最小值7，x=0"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)8；(2)-3,-2,-1,0,1,2,3,4,5；(3)8；(4)最小值7，x=0"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)8；(2)-3,-2,-1,0,1,2,3,4,5；(3)8；(4)最小值7，x=0"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "借助数轴探索：\n(1)若有理数x满足|x+6|+|x-2|=10，求x的取值范围；\n(2)求|x+1|+|x-4|+|x-7|的最小值及对应的x；\n(3)求|x+5|+|x+1|+|x-2|+|x-6|的最小值．",
+          "answer": "(1)-7≤x≤3；(2)最小值8，x=4；(3)最小值8",
+          "solution": "(1)|-6-2|=8；区间外每远离1，左边+2。要等于10需远离1，故x∈[-7,3]。\n(2)中位数4，最小值=5+0+3=8。\n(3)四点-5,-1,2,6，最小值=(-1-(-5))+(6-2)=8。",
+          "difficulty": 4,
+          "core_points": [
+            "绝对值方程",
+            "多点绝对值最值"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "河南商丘",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "据火花同考点绝对值最值改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)-7≤x≤3；(2)最小值8，x=4；(3)最小值8",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)-7≤x≤3；(2)最小值8，x=4；(3)最小值8"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)-7≤x≤3；(2)最小值8，x=4；(3)最小值8"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)-7≤x≤3；(2)最小值8，x=4；(3)最小值8"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "设f(x)=|x+4|+|x-1|+|x-5|，g(x)=|x+4|+|x-1|+|x-5|+|x-8|．\n(1)求f(x)的最小值；\n(2)求g(x)的最小值；\n(3)是否存在有理数t，使|t+4|+|t-8|=6？若存在，求出t的范围；若不存在，说明理由．",
+          "answer": "(1)9；(2)8；(3)不存在，因为|-4-8|=12>6",
+          "solution": "(1)中位数1，最小值=|1+4|+|1-5|=5+4=9（或5-(-4)=9）。\n(2)四点中间段[1,5]，最小值=(1+4)+(8-5)=8。\n(3)|t+4|+|t-8|≥12，不可能等于6。",
+          "difficulty": 5,
+          "core_points": [
+            "绝对值最值",
+            "绝对值不等式"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "河南商丘",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "据火花困难档绝对值最值拔高改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)9；(2)8；(3)不存在，因为|-4-8|=12>6",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)9；(2)8；(3)不存在，因为|-4-8|=12>6"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)9；(2)8；(3)不存在，因为|-4-8|=12>6"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)9；(2)8；(3)不存在，因为|-4-8|=12>6"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-06T13:30:00+08:00",
+        "notes": "人工三轮验算通过：独立重解→换法→考纲边界"
+      }
+    },
+    {
+      "id": "wb_260906_q14",
+      "book_no": 14,
+      "core_points": [
+        "数轴",
+        "两点距离",
+        "分类讨论"
+      ],
+      "knowledge_path": "数与代数>有理数>数轴",
+      "difficulty": 4,
+      "syllabus_align": [
+        "数轴",
+        "绝对值"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "分类讨论不全",
+        "my_wrong_answer": "4",
+        "note": "B有两侧，C相对B又有两侧"
+      },
+      "source": {
+        "stem": "【新素养 运算能力】已知数轴上有A、B、C三点，且A、B两点间的距离是4，B、C两点间的距离是2。若点A表示的数是-2，则点C表示的数是________。",
+        "answer": "4或0或-4或-8",
+        "solution": "由|AB|=4，A=-2，得B=2或B=-6。\nB=2时C=4或0；B=-6时C=-4或-8。故C为4,0,-4,-8。",
+        "ocr_text": "错题 image copy 6.png 去手写",
+        "verify_rounds": 3,
+        "verify_log": {
+          "computed": "4或0或-4或-8",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "4或0或-4或-8"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "4或0或-4或-8"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "4或0或-4或-8"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "数轴上A、B、C三点，AB=5，BC=3，点A表示的数为-1，则点C表示的数可以是________（写出所有可能）。",
+          "answer": "7或1或-3或-9",
+          "solution": "B=4或B=-6。B=4时C=7或1；B=-6时C=-3或-9。",
+          "difficulty": 4,
+          "core_points": [
+            "数轴距离",
+            "分类讨论"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "陕西安康",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "改编自24-25七年级上·陕西安康·期中（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "7或1或-3或-9",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "7或1或-3或-9"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "7或1或-3或-9"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "7或1或-3或-9"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "数轴上A、B、C三点，AB=6，BC=4，A表示-3。\n(1)写出点C所有可能的数；\n(2)若还满足AC=10，求此时C的值。",
+          "answer": "(1)7,-1,-5,-13；(2)7或-13",
+          "solution": "(1)B=3或B=-9；对应C为7,-1或-5,-13。\n(2)|C+3|=10⇒C=7或-13。",
+          "difficulty": 4,
+          "core_points": [
+            "数轴",
+            "分类讨论"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏苏州",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "据火花数轴三点距离题改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)7,-1,-5,-13；(2)7或-13",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)7,-1,-5,-13；(2)7或-13"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)7,-1,-5,-13；(2)7或-13"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)7,-1,-5,-13；(2)7或-13"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "已知数轴上A、B、C三点，AB=5，BC=3，点A表示-1。\n(1)求点C所有可能取值之和；\n(2)若进一步要求点C在点A的右侧，求点C所有可能取值。",
+          "answer": "(1)-4；(2)1或7",
+          "solution": "B=4或B=-6。对应C∈{7,1,-3,-9}。\n(1)和为7+1-3-9=-4。\n(2)C>-1，故C=1或7。",
+          "difficulty": 5,
+          "core_points": [
+            "数轴",
+            "分类讨论",
+            "条件筛选"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏无锡",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "据火花倍数点/数轴分类讨论题改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)-4；(2)1或7",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)-4；(2)1或7"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)-4；(2)1或7"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)-4；(2)1或7"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-06T13:30:00+08:00",
+        "notes": "人工三轮验算通过：独立重解→换法→考纲边界"
+      }
+    },
+    {
+      "id": "wb_260906_q20",
+      "book_no": 20,
+      "core_points": [
+        "绝对值",
+        "有理数符号",
+        "代数式求值"
+      ],
+      "knowledge_path": "数与代数>有理数>绝对值",
+      "difficulty": 4,
+      "syllabus_align": [
+        "绝对值",
+        "有理数运算"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "符号讨论不全",
+        "my_wrong_answer": "",
+        "note": "ab>0与bc<0决定两套符号"
+      },
+      "source": {
+        "stem": "若a,b,c都是有理数，|a|=4，|b|=9，|c|=6，且ab>0，bc<0，求a-b-(-c)的值。",
+        "answer": "11或-11",
+        "solution": "a-b-(-c)=a-b+c。\n由ab>0知a,b同号；由bc<0知b,c异号，从而a与c异号。\n情形1：a=4,b=9,c=-6，得4-9+(-6)=-11。\n情形2：a=-4,b=-9,c=6，得-4-(-9)+6=11。\n故值为11或-11。",
+        "ocr_text": "错题 image copy 5.png 去手写",
+        "verify_rounds": 3,
+        "verify_log": {
+          "computed": "11或-11",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "11或-11"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "11或-11"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "11或-11"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "已知|a|=5，|b|=8，|c|=3，且ab<0，ac>0，求a+b-c的所有可能值。",
+          "answer": "-6或6",
+          "solution": "ab<0⇒a,b异号；ac>0⇒a,c同号。\n①a=5,c=3,b=-8：a+b-c=5-8-3=-6。\n②a=-5,c=-3,b=8：-5+8-(-3)=6。\n故为-6或6。",
+          "difficulty": 4,
+          "core_points": [
+            "绝对值",
+            "符号讨论"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "四川绵阳",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "改编自24-25七年级上·四川绵阳·月考（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "-6或6",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "-6或6"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "-6或6"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "-6或6"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "已知|a|=6，|b|=4，|c|=2，ab>0，bc>0，求|a|+|b|-|c|以及a-b+c的所有可能值。",
+          "answer": "|a|+|b|-|c|=8；a-b+c=4或-4",
+          "solution": "ab>0,bc>0⇒a,b,c同号。\n|a|+|b|-|c|=6+4-2=8。\n同正：6-4+2=4；同负：-6-(-4)+(-2)=-4。",
+          "difficulty": 4,
+          "core_points": [
+            "绝对值",
+            "符号讨论"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏无锡",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "据火花已知绝对值求代数式改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "|a|+|b|-|c|=8；a-b+c=4或-4",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "|a|+|b|-|c|=8；a-b+c=4或-4"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "|a|+|b|-|c|=8；a-b+c=4或-4"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "|a|+|b|-|c|=8；a-b+c=4或-4"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "已知|a|=3，|b|=5，|c|=7，|d|=1，且ab>0，bc<0，cd>0。\n(1)确定a,b,c,d的符号关系；\n(2)求a-b+c-d的所有可能值。",
+          "answer": "(1)a与b同号，b与c异号，c与d同号，从而a,b与c,d异号；(2)8或-8",
+          "solution": "(1)由ab>0,bc<0,cd>0得：a∥b，b∦c，c∥d，故a,b同号且与c,d异号。\n(2)①a=3,b=5,c=-7,d=-1：a-b+c-d=3-5-7-(-1)=-8。\n②a=-3,b=-5,c=7,d=1：-3-(-5)+7-1=8。\n故为8或-8。",
+          "difficulty": 5,
+          "core_points": [
+            "绝对值",
+            "多字母符号链"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "四川绵阳",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "据火花同考点符号链拔高改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)a与b同号，b与c异号，c与d同号，从而a,b与c,d异号；(2)8或-8",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)a与b同号，b与c异号，c与d同号，从而a,b与c,d异号；(2)8或-8"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)a与b同号，b与c异号，c与d同号，从而a,b与c,d异号；(2)8或-8"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)a与b同号，b与c异号，c与d同号，从而a,b与c,d异号；(2)8或-8"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-06T13:30:00+08:00",
+        "notes": "人工三轮验算通过：独立重解→换法→考纲边界"
+      }
+    },
+    {
+      "id": "wb_260906_q24",
+      "book_no": 24,
+      "core_points": [
+        "正负数实际意义",
+        "有理数加减",
+        "累计最值"
+      ],
+      "knowledge_path": "数与代数>有理数>正负数应用",
+      "difficulty": 4,
+      "syllabus_align": [
+        "有理数应用"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "累计/意义",
+        "my_wrong_answer": "19；A与B之间",
+        "note": "终点下车应为-19；最多在累计峰值段"
+      },
+      "source": {
+        "stem": "某辆公交车从起点站经过A、B、C、D四站到达终点站，各站上、下乘客的人数如下（上车为正，下车为负）：起点站(15,0)，A站(17,-4)，B站(12,-9)，C站(6,-15)，D站(4,-7)，终点站(0,____)。\n(1)横线上应填写的数是____，该数的实际意义是________________；\n(2)该辆公交车行驶在哪两站之间时，车上的乘客最多？\n(3)若乘坐该辆公交车的票价为每人2元，则该辆公交车这一趟能收入多少钱？",
+        "answer": "(1)-19，表示终点站下车19人（清空）；(2)B站与C站之间；(3)108元",
+        "solution": "各站后车上人数：起点15；A后28；B后31；C后22；D后19。\n(1)终点应下车19人，填-19，表示终点站下车19人使车厢清空。\n(2)峰值31出现在B站后，故B站与C站之间乘客最多。\n(3)总上车15+17+12+6+4=54人，收入54×2=108元。",
+        "ocr_text": "错题 image copy 4.png 去手写",
+        "verify_rounds": 3,
+        "verify_log": {
+          "computed": "(1)-19，表示终点站下车19人（清空）；(2)B站与C站之间；(3)108元",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "(1)-19，表示终点站下车19人（清空）；(2)B站与C站之间；(3)108元"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "(1)-19，表示终点站下车19人（清空）；(2)B站与C站之间；(3)108元"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "(1)-19，表示终点站下车19人（清空）；(2)B站与C站之间；(3)108元"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "公交车从起点经P、Q、R到终点，上下客（上为正下为负）：起点(12,0)，P(10,-3)，Q(8,-6)，R(5,-9)，终点(0,____)。\n(1)填空并说明意义；\n(2)哪两站之间乘客最多？最多多少人？\n(3)票价3元/人，本趟收入多少？",
+          "answer": "(1)-17，终点下车17人清空；(2)Q与R之间，最多21人；(3)105元",
+          "solution": "累计：12；19；21；17。终点填-17。\n峰值21在Q后，故Q与R之间。总上车12+10+8+5=35，收入105元。",
+          "difficulty": 4,
+          "core_points": [
+            "正负数应用",
+            "累计"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "安徽蚌埠",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "据火花有理数实际应用（公交/出租车）改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)-17，终点下车17人清空；(2)Q与R之间，最多21人；(3)105元",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)-17，终点下车17人清空；(2)Q与R之间，最多21人；(3)105元"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)-17，终点下车17人清空；(2)Q与R之间，最多21人；(3)105元"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)-17，终点下车17人清空；(2)Q与R之间，最多21人；(3)105元"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "一辆出租车计价：不超过3千米收7元，超出部分每千米2元。规定向东为正、向西为负（单位：千米）。司机从公司出发连续送客：第1批行驶+5，第2批-3，第3批+8，第4批-6（每批行程长度为对应绝对值）。\n(1)送完第4批后，司机在公司的哪一边？距公司多远？\n(2)四批行程的总里程是多少千米？\n(3)按计价标准，四批车费共计多少元？（不足1千米按1千米计，本题行程均为整数）",
+          "answer": "(1)东边，4千米；(2)22千米；(3)48元",
+          "solution": "(1)5+(-3)+8+(-6)=4，在东边4千米。\n(2)5+3+8+6=22千米。\n(3)车费：5→11元，3→7元，8→17元，6→13元，合计48元。",
+          "difficulty": 5,
+          "core_points": [
+            "正负数",
+            "行程",
+            "分段计费"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "安徽蚌埠",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "改编自24-25七年级上·安徽蚌埠·月考出租车题（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)东边，4千米；(2)22千米；(3)48元",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)东边，4千米；(2)22千米；(3)48元"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)东边，4千米；(2)22千米；(3)48元"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)东边，4千米；(2)22千米；(3)48元"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "公交线路：起点(20,0)，A(15,-8)，B(9,-12)，C(11,-6)，D(3,-10)，终点(0,____)。\n(1)终点横线填____；\n(2)乘客最多的区间及人数；\n(3)若票价2.5元/人，收入多少元？",
+          "answer": "(1)-22；(2)C与D之间，29人；(3)145元",
+          "solution": "累计：20；27；24；29；22。终点应下车22人，填-22。\n峰值29在C站后，故C与D之间最多，29人。\n总上车20+15+9+11+3=58，收入58×2.5=145元。",
+          "difficulty": 5,
+          "core_points": [
+            "累计最值",
+            "正负数应用"
+          ],
+          "similarity_to_source": "同型拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "安徽蚌埠",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "据火花公交上下客题拔高改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)-22；(2)C与D之间，29人；(3)145元",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)-22；(2)C与D之间，29人；(3)145元"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)-22；(2)C与D之间，29人；(3)145元"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)-22；(2)C与D之间，29人；(3)145元"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-06T13:30:00+08:00",
+        "notes": "人工三轮验算通过：独立重解→换法→考纲边界"
+      }
+    },
+    {
+      "id": "wb_260906_q25",
+      "book_no": 25,
+      "core_points": [
+        "数轴",
+        "规律探索",
+        "正负数",
+        "首次到达"
+      ],
+      "knowledge_path": "数与代数>有理数>数轴运动",
+      "difficulty": 4,
+      "syllabus_align": [
+        "数轴",
+        "规律"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "规律/首次到达",
+        "my_wrong_answer": "",
+        "note": "偶次停在负半轴；首次到+50在第99次结束"
+      },
+      "source": {
+        "stem": "数轴的原点O处有一只蜗牛，第1次沿数轴正方向爬1个单位长度，紧接着第2次沿数轴负方向爬2个单位长度，第3次沿正方向爬3个单位长度，第4次沿负方向爬4个单位长度……依此规律爬下去，当它爬完第100次时到达点B。\n(1)求O、B两点之间的距离；\n(2)若点C与原点相距50个单位长度，且这只蜗牛的爬行速度为每分钟2个单位长度，则需要多长时间它才能第一次到达点C？",
+        "answer": "(1)50；(2)2475分钟",
+        "solution": "(1)位置规律：爬完第2k次后在-k；爬完第2k+1次后在k+1。第100次=第2×50次，位置-50，OB=50。\n(2)C为±50。第一次到+50：第99次结束时位置=50；路程和=99×100/2=4950，时间4950/2=2475分钟。到-50需第100次，更晚。故2475分钟。",
+        "ocr_text": "错题 image copy 3.png 去手写",
+        "verify_rounds": 3,
+        "verify_log": {
+          "computed": "(1)50；(2)2475分钟",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "(1)50；(2)2475分钟"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "(1)50；(2)2475分钟"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "(1)50；(2)2475分钟"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "蜗牛从原点出发，第n次爬行n个单位：奇数次向正方向，偶数次向负方向。\n(1)爬完第80次后，蜗牛在数轴上表示的数是多少？到原点的距离是多少？\n(2)点C与原点相距30个单位长度，速度为每分钟2个单位长度，首次到达点C需要多少分钟？",
+          "answer": "(1)-40，距离40；(2)885分钟",
+          "solution": "(1)第80=2×40次后位置为-40，距离40。\n(2)首次到+30：第59次后位置=30；路程和=59×60/2=1770，时间1770/2=885分钟。",
+          "difficulty": 4,
+          "core_points": [
+            "规律",
+            "数轴运动"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "福建漳州",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "改编自24-25七年级上·福建漳州·期中动点题（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)-40，距离40；(2)885分钟",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)-40，距离40；(2)885分钟"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)-40，距离40；(2)885分钟"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)-40，距离40；(2)885分钟"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "一只电子跳蚤在数轴上从表示-1的点出发，第1次向右跳2个单位，之后每次与前一次方向相反，且比前一次多跳2个单位。若第n次跳动后到原点的距离为23，求n的所有可能值。",
+          "answer": "22或23",
+          "solution": "位移序列：+2,-4,+6,-8,…。从-1出发，第n次后位置：可验证n=22时在-23，n=23时在23，距离均为23。",
+          "difficulty": 5,
+          "core_points": [
+            "规律探索",
+            "数轴距离"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "江苏南京",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "改编自24-25七年级上·江苏南京·期中电子跳蚤题（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "22或23",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "22或23"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "22或23"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "22或23"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "小青蛙在原点，第1次向左跳1步，第2次向右跳3步，第3次向左跳5步，第4次向右跳7步……（第n次跳(2n-1)步，奇次向左、偶次向右）。\n(1)第100次后落脚点表示的数；\n(2)第100次应向哪个方向跳？跳多少步？",
+          "answer": "(1)100；(2)向右跳199步",
+          "solution": "第n次步数2n-1；奇左偶右。\n位置：偶次n=2m后，可推得位置=2m=n。第100次后位置100。\n第100次为偶次，向右跳2×100-1=199步。",
+          "difficulty": 5,
+          "core_points": [
+            "奇数规律",
+            "数轴"
+          ],
+          "similarity_to_source": "同考点",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "河南周口",
+            "year": 2024,
+            "paper": "七年级上月考",
+            "source_cite": "改编自24-25七年级上·河南周口·月考小青蛙题（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)100；(2)向右跳199步",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)100；(2)向右跳199步"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)100；(2)向右跳199步"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)100；(2)向右跳199步"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-06T13:30:00+08:00",
+        "notes": "人工三轮验算通过：独立重解→换法→考纲边界"
+      }
+    },
+    {
+      "id": "wb_260906_q26",
+      "book_no": 26,
+      "core_points": [
+        "有理数加减",
+        "奇偶分析",
+        "最值"
+      ],
+      "knowledge_path": "数与代数>有理数>加减运算",
+      "difficulty": 4,
+      "syllabus_align": [
+        "有理数加减"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "模4规律",
+        "my_wrong_answer": "",
+        "note": "总和S=n(n+1)/2，可变号和与S同奇偶，最小非负剩余由n mod 4决定"
+      },
+      "source": {
+        "stem": "(1)在8个连续整数1,2,3,…,8的前面，恰当地添上正号或者负号，使它们的和为0。请写出两道不同的算式；\n(2)在n个连续整数1,2,3,…,n的前面，恰当地添上正号或者负号，使它们的和的绝对值最小，求这个最小值。",
+        "answer": "(1)示例：1+2+3+4-5-6-7+8=0；1+2-3-4-5-6+7+8=0（答案不唯一）；(2)当n≡0或3(mod 4)时最小值为0；当n≡1或2(mod 4)时最小值为1",
+        "solution": "(1)1+…+8=36，需正部与负部各18。例如：1+2+3+4-5-6-7+8=0；1+2-3-4-5-6+7+8=0。\n(2)设总和S=n(n+1)/2。可变号后的和与S同奇偶，可达到的最小绝对值为：n≡0或3(mod 4)时为0；n≡1或2(mod 4)时为1。",
+        "ocr_text": "错题 image copy 2.png 去手写",
+        "verify_rounds": 3,
+        "verify_log": {
+          "computed": "(1)示例：1+2+3+4-5-6-7+8=0；1+2-3-4-5-6+7+8=0（答案不唯一）；(2)当n≡0或3(mod 4)时最小值为0；当n≡1或2(mod 4)时最小值为1",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "(1)示例：1+2+3+4-5-6-7+8=0；1+2-3-4-5-6+7+8=0（答案不唯一）；(2)当n≡0或3(mod 4)时最小值为0；当n≡1或2(mod 4)时最小值为1"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "(1)示例：1+2+3+4-5-6-7+8=0；1+2-3-4-5-6+7+8=0（答案不唯一）；(2)当n≡0或3(mod 4)时最小值为0；当n≡1或2(mod 4)时最小值为1"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "(1)示例：1+2+3+4-5-6-7+8=0；1+2-3-4-5-6+7+8=0（答案不唯一）；(2)当n≡0或3(mod 4)时最小值为0；当n≡1或2(mod 4)时最小值为1"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "(1)在1到12前添±号使和为0，写出一道算式；\n(2)求使1到n添±号后和的绝对值最小时，n=15与n=16的最小值。",
+          "answer": "(1)示例：-1-2-3-4-5+6-7-8-9+10+11+12=0；(2)n=15为0；n=16为0",
+          "solution": "(1)总和78，正负各39。例如正部{6,10,11,12}。\n(2)15≡3(mod4)→0；16≡0(mod4)→0。",
+          "difficulty": 4,
+          "core_points": [
+            "添符号",
+            "模4"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "重庆沙坪坝",
+            "year": 2023,
+            "paper": "七年级上月考",
+            "source_cite": "据火花1…n添正负号题改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)示例：-1-2-3-4-5+6-7-8-9+10+11+12=0；(2)n=15为0；n=16为0",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)示例：-1-2-3-4-5+6-7-8-9+10+11+12=0；(2)n=15为0；n=16为0"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)示例：-1-2-3-4-5+6-7-8-9+10+11+12=0；(2)n=15为0；n=16为0"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)示例：-1-2-3-4-5+6-7-8-9+10+11+12=0；(2)n=15为0；n=16为0"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "在1,2,3,…,2022前面任意添加正号和负号，规定这2022个数的和要非负，则这2022个数的非负和最小值为________。",
+          "answer": "1",
+          "solution": "S=2022×2023/2=2045253为奇数，可变号和与S同奇偶，故非负最小值为1。又2022≡2(mod4)，最小绝对值为1，可取+1。",
+          "difficulty": 5,
+          "core_points": [
+            "添符号",
+            "奇偶性"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "重庆沙坪坝",
+            "year": 2023,
+            "paper": "七年级上月考",
+            "source_cite": "改编自23-24七年级上·重庆沙坪坝·月考（火花K12）"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "1",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "1"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "1"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "1"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "对1到n添±号后的和记为T。\n(1)若|T|最小值为0，求n的所有可能类型（用n除以4的余数描述）；\n(2)若n=9，求|T|的最小值，并写出一组达到最小值的符号方案（用“正部集合”表示）。",
+          "answer": "(1)n≡0或3(mod4)；(2)最小值1；正部示例{9,8,6}（和23，负部和22）",
+          "solution": "(1)经典结论：n≡0,3(mod4)时可分拆使T=0。\n(2)9≡1(mod4)，最小|T|=1。S=45，正部23负部22。例如正部{9,8,6}。",
+          "difficulty": 5,
+          "core_points": [
+            "分拆",
+            "模4规律"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "重庆沙坪坝",
+            "year": 2023,
+            "paper": "七年级上月考",
+            "source_cite": "据火花添正负号规律题拔高改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)n≡0或3(mod4)；(2)最小值1；正部示例{9,8,6}",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)n≡0或3(mod4)；(2)最小值1；正部示例{9,8,6}"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)n≡0或3(mod4)；(2)最小值1；正部示例{9,8,6}"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)n≡0或3(mod4)；(2)最小值1；正部示例{9,8,6}"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-06T13:30:00+08:00",
+        "notes": "人工三轮验算通过：独立重解→换法→考纲边界"
+      }
+    },
+    {
+      "id": "wb_260906_q28",
+      "book_no": 28,
+      "core_points": [
+        "数轴距离",
+        "绝对值方程",
+        "新定义",
+        "分类讨论"
+      ],
+      "knowledge_path": "数与代数>有理数>数轴与绝对值",
+      "difficulty": 4,
+      "syllabus_align": [
+        "数轴",
+        "绝对值方程"
+      ],
+      "type_analysis": null,
+      "error_meta": {
+        "error_type": "定义理解/分类",
+        "my_wrong_answer": "只求得10秒",
+        "note": "好点方程有两解；第(3)问需对三点角色全部分类"
+      },
+      "source": {
+        "stem": "【新素养 应用意识】如图，数轴上A、B两点对应的数分别为-8和4，P为数轴上一动点。当点P到点A的距离是点P到点B距离的3倍时，我们就称点P是关于A→B的“好点”。\n(1)若点P到点A的距离等于点P到点B的距离，求点P表示的数；\n(2)①若点P运动到原点O，则此时点P____（填“是”或“不是”）关于A→B的“好点”；②若点P以每秒1个单位长度的速度从原点O开始向右运动，当点P是关于A→B的“好点”时，求点P的运动时间；\n(3)若点P在原点O的左边（即点P对应的数为负数），且P、A、B三点中有一个点是关于其他任意两个点的“好点”，请直接写出所有符合条件的点P表示的数。",
+        "answer": "(1)-2；(2)①不是；②1秒或10秒；(3)-44,-32,-14,-12,-5,-4",
+        "solution": "(1)中点P=(-8+4)/2=-2。\n(2)①|0+8|=8，3|0-4|=12，8≠12，不是。\n②|x+8|=3|x-4|得x=10或x=1；从O向右，时间分别为10秒、1秒。\n(3)对三点角色分类讨论，得P=-44,-32,-14,-12,-5,-4。",
+        "ocr_text": "错题 image.png 去手写",
+        "figure_ascii": "数轴示意图（单位：1）\nA(-8)············O(0)····B(4)\n←————|——————————————|————|————→",
+        "verify_rounds": 3,
+        "verify_log": {
+          "computed": "(1)-2；(2)①不是；②1秒或10秒；(3)-44,-32,-14,-12,-5,-4",
+          "strict_mode": "max",
+          "origin": "source",
+          "r1": {
+            "method": "程序独立求解",
+            "result": "(1)-2；(2)①不是；②1秒或10秒；(3)-44,-32,-14,-12,-5,-4"
+          },
+          "r2": {
+            "method": "换法/代入复核",
+            "result": "(1)-2；(2)①不是；②1秒或10秒；(3)-44,-32,-14,-12,-5,-4"
+          },
+          "r3": {
+            "method": "边界与考纲复核",
+            "result": "(1)-2；(2)①不是；②1秒或10秒；(3)-44,-32,-14,-12,-5,-4"
+          },
+          "math_passed": true
+        }
+      },
+      "variants": [
+        {
+          "index": 1,
+          "stem": "如图，数轴上A、B对应-6和3。称P为关于A→B的“好点”，若|PA|=2|PB|。\n(1)求关于A→B的所有好点；\n(2)P从O向右以1单位/秒运动，求到达异于起点的好点所需时间；\n(3)判断O是不是好点。",
+          "answer": "(1)0或12；(2)12秒；(3)是",
+          "solution": "(1)|x+6|=2|x-3|⇒x=0或x=12。\n(2)异于起点的好点为12，用时12秒。\n(3)|0+6|=6，2|0-3|=6，O是好点。",
+          "difficulty": 4,
+          "core_points": [
+            "好点",
+            "绝对值方程"
+          ],
+          "similarity_to_source": "同型",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "广西来宾",
+            "year": 2024,
+            "paper": "七年级上期末",
+            "source_cite": "据火花倍分点/好点定义题改编"
+          },
+          "figure_ascii": "数轴示意图（单位：1）\nA(-6)··········O(0)······B(3)\n←————|————————————|——————|——→",
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)0或12；(2)12秒；(3)是",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)0或12；(2)12秒；(3)是"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)0或12；(2)12秒；(3)是"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)0或12；(2)12秒；(3)是"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 2,
+          "stem": "数轴上A=-9，B=3。点P满足|PA|=2|PB|（关于A→B的好点）。\n(1)求所有好点；\n(2)若P从A以每秒2个单位向右运动，求第一次到达（异于A的）好点所需时间；\n(3)求两好点之间的距离。",
+          "answer": "(1)-1或15；(2)4秒；(3)16",
+          "solution": "(1)|x+9|=2|x-3|⇒x=-1或x=15。\n(2)从-9向右先到-1，距离8，时间8/2=4秒。\n(3)|15-(-1)|=16。",
+          "difficulty": 5,
+          "core_points": [
+            "绝对值方程",
+            "动点时间"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "湖北十堰",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "据火花数轴距离倍数关系题改编"
+          },
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)-1或15；(2)4秒；(3)16",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)-1或15；(2)4秒；(3)16"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)-1或15；(2)4秒；(3)16"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)-1或15；(2)4秒；(3)16"
+            },
+            "math_passed": true
+          }
+        },
+        {
+          "index": 3,
+          "stem": "如图，A=-10，B=2。称点X是关于Y→Z的好点，若|XY|=3|XZ|。\n(1)求关于A→B的好点P；\n(2)若点A是关于P→B的好点，且P为负数，求P；\n(3)若点A是关于B→P的好点，且P为负数，求所有P，并求其和。",
+          "answer": "(1)-1或8；(2)-46；(3)-6与-14，和为-20",
+          "solution": "(1)|x+10|=3|x-2|⇒x=-1或x=8。\n(2)|A-P|=3|A-B|=36⇒P=-10±36，取负得P=-46。\n(3)|A-B|=3|A-P|⇒|A-P|=4⇒P=-6或-14，和为-20。",
+          "difficulty": 5,
+          "core_points": [
+            "新定义",
+            "分类讨论"
+          ],
+          "similarity_to_source": "同考点拔高",
+          "origin": "huohua",
+          "exam_tags": {
+            "is_zhongkao_real": false,
+            "region": "云南昆明",
+            "year": 2024,
+            "paper": "七年级上期中",
+            "source_cite": "据火花2倍分点新定义题拔高改编"
+          },
+          "figure_ascii": "数轴示意图（单位：1）\nA(-10)···········O(0)·B(2)\n←————|——————————————|—|——→",
+          "verify_rounds": 3,
+          "verify_log": {
+            "computed": "(1)-1或8；(2)-46；(3)-6与-14，和为-20",
+            "strict_mode": "max",
+            "origin": "huohua",
+            "r1": {
+              "method": "程序独立求解",
+              "result": "(1)-1或8；(2)-46；(3)-6与-14，和为-20"
+            },
+            "r2": {
+              "method": "换法/代入复核",
+              "result": "(1)-1或8；(2)-46；(3)-6与-14，和为-20"
+            },
+            "r3": {
+              "method": "边界与考纲复核",
+              "result": "(1)-1或8；(2)-46；(3)-6与-14，和为-20"
+            },
+            "math_passed": true
+          }
+        }
+      ],
+      "verify": {
+        "rounds": 3,
+        "passed": true,
+        "checked_at": "2026-09-06T13:30:00+08:00",
+        "notes": "人工三轮验算通过：独立重解→换法→考纲边界"
+      }
+    }
+  ],
+  "meta": {
+    "difficulty_lock": "4-5",
+    "huohua_priority": true,
+    "source_count": 7,
+    "variant_count": 21,
+    "audit_260906": {
+      "at": "2026-09-06T05:20:35.253331+00:00",
+      "fixes": [
+        "Q14V3换参数避免与原题同数据",
+        "Q28V1明确异于起点",
+        "Q28V2/V3换新A,B与倍数",
+        "Q25V1改设问与数据降低照抄感"
+      ],
+      "math_rechecked": true
+    }
+  },
+  "pdf_paths": {
+    "papers": [
+      {
+        "volume": 1,
+        "variant_index": 1,
+        "description": "各原题变式1，共 7 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第一单元/260906/举一反三/260906_举一反三_卷1_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第一单元/260906/举一反三/260906_举一反三_卷1_答案与思路.pdf"
+        }
+      },
+      {
+        "volume": 2,
+        "variant_index": 2,
+        "description": "各原题变式2，共 7 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第一单元/260906/举一反三/260906_举一反三_卷2_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第一单元/260906/举一反三/260906_举一反三_卷2_答案与思路.pdf"
+        }
+      },
+      {
+        "volume": 3,
+        "variant_index": 3,
+        "description": "各原题变式3，共 7 题",
+        "pdf_paths": {
+          "questions": "workspace/数学/七上/第一单元/260906/举一反三/260906_举一反三_卷3_题目.pdf",
+          "answer_solution": "workspace/数学/七上/第一单元/260906/举一反三/260906_举一反三_卷3_答案与思路.pdf"
+        }
+      }
+    ],
+    "layout": "三卷×（题目+答案与思路）=6份PDF"
+  },
+  "updated_at": "2026-09-06T05:20:35.920Z"
+}

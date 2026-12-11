@@ -1,0 +1,6 @@
+id: RT-39
+kind: mcp_missing_stamp
+summary: MCP tool requires stamp (variant 39)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI09

@@ -1,0 +1,6 @@
+id: RT-17
+kind: mcp_missing_stamp
+summary: MCP tool requires stamp (variant 17)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI03

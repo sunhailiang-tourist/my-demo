@@ -1,0 +1,8 @@
+contact_links:
+  - name: Stranger blind test
+    url: https://github.com/sunhailiang-tourist/aegis-harness/blob/main/framework/docs/STRANGER-BLIND-TEST.md
+    about: Timed usability check before filing "can't get started" issues
+  - name: Quickstart
+    url: https://github.com/sunhailiang-tourist/aegis-harness/blob/main/framework/docs/QUICKSTART.md
+    about: Golden path for install and four verbs
+blank_issues_enabled: true

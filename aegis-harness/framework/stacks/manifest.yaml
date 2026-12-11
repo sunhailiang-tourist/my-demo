@@ -1,0 +1,24 @@
+# 官方业务栈模板 — 仅预置包；安装后落入 src/server 或 src/apps，受 path policy 托管
+version: "0.1.0"
+stacks:
+  fastapi:
+    id: fastapi
+    label: FastAPI 后端
+    target: src/server
+    lane: backend
+    summary: 最小 FastAPI 应用骨架（app/main.py）
+    conflicts: []
+  react-ts:
+    id: react-ts
+    label: React + TypeScript
+    target: src/apps/web
+    lane: frontend
+    summary: Vite + React + TS 最小前端
+    conflicts: [vue3-ts]
+  vue3-ts:
+    id: vue3-ts
+    label: Vue3 + TypeScript
+    target: src/apps/web
+    lane: frontend
+    summary: Vite + Vue3 + TS 最小前端
+    conflicts: [react-ts]

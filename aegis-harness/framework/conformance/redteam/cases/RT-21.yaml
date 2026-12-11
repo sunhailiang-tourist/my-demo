@@ -1,0 +1,6 @@
+id: RT-21
+kind: identity_missing_regulated
+summary: Regulated requires AEGIS_HUMAN (variant 21)
+expect: deny
+ft_code: FT-STAMP-CHAIN
+owasp: ASI02

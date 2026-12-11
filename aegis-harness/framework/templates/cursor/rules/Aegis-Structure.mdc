@@ -1,0 +1,29 @@
+---
+description: Aegis 结构变更门禁 — 新建/重组目录须确认
+globs:
+alwaysApply: false
+---
+
+# Aegis-Structure · 项目结构变更门禁
+
+## 触发
+
+新增或重组目录（仓库根、`src/` 一级、契约同级、`.aegis` 新区）前：
+
+1. 书面理由（≤8 行）：问题 · 为何不放现有目录 · 上下游
+2. 用户明确同意（如「可以创建」「确认结构变更」）
+3. 创建后该目录根先有 `README.md`，再写业务码
+
+无确认 = 禁止 `mkdir` / 挪主干。
+
+## 不触发
+
+已存在目录内增文件；plan 已写明且用户已确认规划的路径；migration 版本文件。
+
+## 机械
+
+- `architecture.lock` sectors / layers
+- Profile `structure_change` / `directory_readmes`（若启用）
+- 前端：`确认结构变更` · WEB-01
+
+违规税则：`FT-BOUNDARY` / `FT-HARNESS-DRIFT`

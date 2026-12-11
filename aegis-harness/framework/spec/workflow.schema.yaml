@@ -1,0 +1,37 @@
+# Aegis Harness workflow_state 机器可读 schema v0.1
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: AegisWorkflowState
+type: object
+required:
+  - phase
+  - agent
+properties:
+  phase:
+    enum:
+      - STEP0
+      - PLANNING
+      - CAN_TEST
+      - CAN_CODE
+      - DELIVERY
+      - READY_FOR_W5_PLAN
+    description: 当前工作流阶段（仅 gate CLI 与用户关键词可推进）
+  agent:
+    enum: [dev, test, pm, verify]
+  step:
+    type: integer
+    minimum: 0
+  plan:
+    type: [string, "null"]
+    description: 相对仓库根的 plan 路径
+  test_plan:
+    type: [string, "null"]
+  materials:
+    type: [string, "null"]
+  updated:
+    type: string
+    format: date
+  profile:
+    type: string
+  lane:
+    enum: [backend, frontend]
+    description: 并行轨 — backend SH-步步流 / frontend WEB-步步流

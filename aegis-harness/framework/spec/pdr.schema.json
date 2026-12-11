@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AegisPolicyDecisionRecord",
+  "description": "每次策略判决的 append-only 记录（PDR）",
+  "type": "object",
+  "required": [
+    "id",
+    "ts",
+    "verdict",
+    "action_type",
+    "policy_id",
+    "reason",
+    "input_hash",
+    "ceremony_tier",
+    "lane"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 8 },
+    "ts": { "type": "string", "format": "date-time" },
+    "verdict": { "type": "string", "enum": ["allow", "deny", "require_approval"] },
+    "action_type": {
+      "type": "string",
+      "enum": ["write", "delete", "mcp_call", "skill_load", "gate", "halt", "resume"]
+    },
+    "policy_id": { "type": "string" },
+    "reason": { "type": "string" },
+    "ft_codes": { "type": "array", "items": { "type": "string" } },
+    "path": { "type": ["string", "null"] },
+    "human_principal": { "type": ["string", "null"] },
+    "agent_id": { "type": ["string", "null"] },
+    "delegation_scope": { "type": ["string", "null"] },
+    "session_id": { "type": ["string", "null"] },
+    "required_stamp": { "type": ["string", "null"] },
+    "next_hint": { "type": ["string", "null"] },
+    "input_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "ceremony_tier": { "type": "string", "enum": ["hotfix", "standard", "regulated"] },
+    "lane": { "type": "string" },
+    "adapter": { "type": ["string", "null"] },
+    "plan_ref": { "type": ["string", "null"] },
+    "ac_ref": { "type": ["string", "null"] },
+    "override_kind": { "type": ["string", "null"] }
+  }
+}

@@ -1,0 +1,26 @@
+---
+description: WebDev — 【WebDev模式启动】· 前端 L4 步步流
+alwaysApply: false
+---
+
+# WebDev 工作流（frontend-react）
+
+> 真源：`docs/DEV-GATES.md` · `docs/STEP0.md` · 本 Profile `WEB-00` / `WEB-01`
+
+## 激活
+
+`【WebDev模式启动】` + 目标。pipeline = `_web_pipeline`。
+
+材料 → Step0 → plan → `确认规划` → `aegisctl gate plan` → Test → `可以开始` → `gate start --step N`。
+
+## 停机
+
+step-stop 须含：**层界自检** · **UI/追踪链** · **运行时证据**（vitest/playwright/activate/截图 或 N/A+理由）。
+
+全链：Test·Step N → Verify → `aegisctl gate step --step N`。
+
+## 终轮
+
+前端 delivery = Profile `delivery_cmd`（默认 `scripts/activate.sh`），**不是**后端 pytest 全量。
+
+结构变更 → `确认结构变更`；越权 → `确认越权`。

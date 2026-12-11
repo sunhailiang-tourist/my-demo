@@ -1,0 +1,52 @@
+id: finance
+name: Finance Regulated Pack
+ceremony_tier: regulated
+summary: 金融业 AI 研发治理 — 双归因、签名证据、双人 resume、红队必过
+controls:
+  - stamp_vertical_chain
+  - dual_identity
+  - evidence_sign
+  - dual_resume
+  - owasp_redteam
+  - mcp_stamp_binding
+  - skill_signing
+  - certify_gold
+crosswalk:
+  "EU AI Act Art.12":
+    - evidence_chain
+    - pdr
+    - audit_export
+  "EU AI Act Art.14":
+    - halt
+    - dual_resume
+    - human_principal
+  "SOC2 CC6.1":
+    - identity_context
+    - pdr
+  "SOC2 CC7":
+    - telemetry
+    - redteam
+retention_days: 2555  # ~7y
+runtime:
+  require_sandbox: true
+  missing_sandbox: warn
+# S1 收尾默认：pack apply 写入侧车；不把行业 DNA 塞进 kernel
+final_defaults:
+  runtime:
+    require_sandbox: true
+    missing_sandbox: warn
+    require_ring: true
+    min_ring: 2
+  independence:
+    enforce: true
+    require_dsse: true
+  managed_hooks:
+    enforce: true
+  circuit:
+    enforce: true
+    max_writes_per_session: 200
+    max_distinct_paths: 80
+  operating_model:
+    enforce: true
+  transparency:
+    method: sealed

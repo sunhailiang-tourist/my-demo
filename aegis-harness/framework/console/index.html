@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aegis Console · 驾驶舱</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <strong>Aegis Console</strong>
+    <nav>
+      <a class="active" href="/">驾驶舱</a>
+      <a href="/guide.html">命令毕业</a>
+    </nav>
+  </header>
+  <main>
+    <p class="muted">日常三条命令：<code>aegisctl solo</code> · <code>aegisctl next</code> · <code>aegisctl commit-check</code>。页面不写 stamp。</p>
+    <div class="grid two">
+      <section class="card">
+        <h2>当前状态</h2>
+        <div id="status" class="muted">加载中…</div>
+      </section>
+      <section class="card">
+        <h2>下一步 / 回灌</h2>
+        <div id="nextBox" class="muted">—</div>
+        <pre class="log compact" id="flowBox">flow…</pre>
+      </section>
+    </div>
+
+    <div class="grid two" style="margin-top:1rem">
+      <section class="card">
+        <h2>一步托管 setup</h2>
+        <div class="row">
+          <label>mode
+            <select id="mode">
+              <option value="solo" selected>solo (hotfix)</option>
+              <option value="hard-solo">hard-solo</option>
+            </select>
+          </label>
+          <label>profile
+            <select id="profile">
+              <option value="fullstack" selected>fullstack</option>
+              <option value="minimal">minimal</option>
+              <option value="frontend-react">frontend-react</option>
+            </select>
+          </label>
+        </div>
+        <div class="row" id="stackChoices"></div>
+        <div class="row">
+          <button id="btnSetup">一键 setup</button>
+          <button class="secondary" id="btnMcp">启用 MCP</button>
+          <button class="secondary" id="btnCockpit">刷新 cockpit</button>
+        </div>
+      </section>
+      <section class="card">
+        <h2>Guides / Sensors</h2>
+        <div id="coherence" class="muted">—</div>
+        <h2 style="margin-top:1rem">Recent denies</h2>
+        <ul id="denies" class="agents muted"><li>—</li></ul>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:1rem">
+      <h2>Agent 召唤（solo 可按路径自动推断角色）</h2>
+      <ul class="agents">
+        <li><strong>PM</strong> — <code>【PM模式启动】</code></li>
+        <li><strong>Dev</strong> — <code>【Dev模式启动】</code> · 须 <code>code.ok</code></li>
+        <li><strong>Test</strong> — <code>【Test模式启动】</code> · 只写 tests</li>
+        <li><strong>Verify</strong> — <code>【Verify回合】Step N</code></li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:1rem">
+      <h2>输出 / cockpit</h2>
+      <pre class="log" id="log">等待操作…</pre>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

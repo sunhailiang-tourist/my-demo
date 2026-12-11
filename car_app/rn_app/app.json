@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "极豆应用",
+    "slug": "极豆应用",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#11131a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.rn-app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#11131a"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.rn_app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#11131a"
+        }
+      ],
+      "./plugins/withAndroidFullscreenSplash.js",
+      "./plugins/withAndroidSplashLaunchFix.js",
+      "./plugins/withAndroidEdgeToEdgeLaunch.js"
+    ]
+  }
+}

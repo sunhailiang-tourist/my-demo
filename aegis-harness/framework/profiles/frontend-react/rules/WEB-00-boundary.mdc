@@ -1,0 +1,27 @@
+---
+description: 前端独立边界绝对门禁（WEB-00 · Profile frontend-react）
+alwaysApply: false
+---
+
+# WEB-00 · 前端独立边界
+
+本 Profile（`frontend-react`）治理 **前端 App 自身**，与后端步步流 **双轨并存**：
+
+| 轨 | pipeline | CLI |
+|----|----------|-----|
+| 后端 lane | `_aegis_pipeline` | `aegisctl` + manufacturing |
+| 前端 | `_web_pipeline` | `aegisctl`（本 Profile）或 `web_gate` 薄包装 |
+
+## 禁止（无「确认越权」）
+
+- 写后端 service / domain modules / API / integration / 宿主 `contracts/` 真源（除非用户明确「确认越权」）
+- 写后端 `.gates/*` 或伪造后端 phase
+- 用后端 pytest gate 冒充前端终轮
+
+## 允许
+
+- App `src/**`（须本轨 code.ok）
+- `_web_pipeline/**`（须本轨 stamp 链）
+- App `.cursor/` · `scripts/` 治理工具
+
+越权停机 → 用户当轮 `确认越权` 后仅本轮有效。

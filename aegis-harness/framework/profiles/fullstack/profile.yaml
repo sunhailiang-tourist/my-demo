@@ -1,0 +1,140 @@
+name: fullstack
+summary: 前后端双轨自动托管 — src/server + src/apps · 两套 pipeline/stamp
+version: "0.1.0"
+ceremony: standard
+lane: dual
+
+paths:
+  business_prefixes:
+    - "src/server/"
+    - "src/apps/"
+  business_extensions:
+    - ".py"
+    - ".ts"
+    - ".tsx"
+    - ".js"
+    - ".jsx"
+    - ".sql"
+  test_prefixes:
+    - "src/tests/"
+    - "tests/"
+    - "e2e/"
+  always_ok_prefixes:
+    - ".aegis/"
+    - ".cursor/"
+    - ".claude/"
+    - "_aegis_pipeline/"
+    - "_web_pipeline/"
+    - "docs/"
+    - "scripts/"
+    - "framework/"
+
+gate:
+  harness_eval: native
+  harness_gc: native
+  static_quality:
+    lint_targets:
+      - src/server
+      - src/tests
+      - tests
+  pr_traceability:
+    plan_re: "_aegis_pipeline/[^\\s)]+/plan/plan-[^\\s)]+\\.md"
+    plan_re_alt: "_web_pipeline/[^\\s)]+/plan/plan-[^\\s)]+\\.md"
+    ac_re: "\\b[A-Z][A-Z0-9]*-\\d{2}\\b"
+  pr:
+    extra_checks:
+      - id: architecture_lock
+        command: "{python} -m aegis_govern.core.checks.architecture_lock"
+      - id: pr_diff
+        command: "{python} -m aegis_govern.core.pipeline.pr_diff --base origin/main"
+      - id: static_quality
+        command: "{python} -m aegis_govern.core.checks.static_quality --allow-missing"
+      - id: deptry
+        command: "{python} -m aegis_govern.core.checks.deptry"
+
+approval_fatigue:
+  auto_low_risk: true
+  hitl_high_risk: false
+
+mcp:
+  allowlist:
+    - server: aegis
+      always: true
+  audit:
+    enabled: true
+    path: _aegis_pipeline/mcp
+
+agents:
+  - pm
+  - dev
+  - test
+  - verify
+
+keywords:
+  extra:
+    - 确认结构变更
+    - 确认越权
+
+hosting:
+  enabled: true
+  layout:
+    - src/server
+    - src/apps
+    - src/tests
+  default_stacks:
+    - fastapi
+    - react-ts
+  lanes:
+    backend:
+      pipeline_dir: _aegis_pipeline
+      profile: minimal
+      paths:
+        business_prefixes:
+          - "src/server/"
+        test_prefixes:
+          - "src/tests/"
+          - "tests/"
+        business_extensions:
+          - ".py"
+          - ".sql"
+        always_ok_prefixes:
+          - ".aegis/"
+          - ".cursor/"
+          - "_aegis_pipeline/"
+          - "docs/"
+          - "scripts/"
+    frontend:
+      pipeline_dir: _web_pipeline
+      profile: frontend-react
+      # 跨 lane：前端业务写前要求后端 materials.ok（不改 stamp 垂直语义）
+      depends_on: [backend]
+      require_stamps: [materials.ok]
+      paths:
+        business_prefixes:
+          - "src/apps/"
+        test_prefixes:
+          - "src/tests/"
+          - "e2e/"
+        business_extensions:
+          - ".ts"
+          - ".tsx"
+          - ".js"
+          - ".jsx"
+        always_ok_prefixes:
+          - ".aegis/"
+          - ".cursor/"
+          - "_web_pipeline/"
+          - "docs/"
+          - "scripts/"
+
+init:
+  pipeline_dir: _aegis_pipeline
+  enable_lanes: true
+  notes: |
+    用 `aegisctl setup --profile fullstack` 一步打满：init(solo) + 双轨 lanes + 骨架 + 可选栈。
+    写 src/server → backend lane stamp；写 src/apps → frontend lane stamp。
+    Agent：后端 【Dev模式启动】；前端 【WebDev模式启动】。
+
+notes: |
+  自动托管条件：setup/init 已完成 + IDE hooks 生效。
+  见 docs/HOSTED-CODING.md

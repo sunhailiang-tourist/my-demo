@@ -1,0 +1,14 @@
+---
+description: 前端架构版图锁死门禁（WEB-01 · Profile frontend-react）
+alwaysApply: false
+---
+
+# WEB-01 · 架构版图锁死
+
+新增顶层目录、改路由分区、换 UI 栈、挪动 `src/` 主干前：
+
+1. 书面理由（≤8 行）
+2. 用户明确 `确认结构变更`
+3. 先更新架构锁文件（若有 `architecture.lock.yaml`）再落代码
+
+无确认 = 禁止 mkdir / 重组。创建后该目录须先有 `README.md`。

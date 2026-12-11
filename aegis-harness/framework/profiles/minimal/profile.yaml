@@ -1,0 +1,55 @@
+name: minimal
+summary: 最小 Profile — 单包 Python · pytest · 无 contracts
+version: "0.1.0"
+ceremony: standard
+
+# standard 默认疲劳：低风险自动放行；高风险业务写仍靠 regulated / config 覆盖
+# 不可逆路径 + DELETE 的 HITL 由引擎内建（standard+）
+approval_fatigue:
+  auto_low_risk: true
+  hitl_high_risk: false
+
+paths:
+  business_prefixes:
+    - "src/"
+  test_prefixes:
+    - "tests/"
+    - "src/tests/"
+  checks: []
+
+gate:
+  harness_eval: native
+  harness_gc: native
+  pr_traceability:
+    plan_re: "_aegis_pipeline/[^\\s)]+/plan/plan-[^\\s)]+\\.md"
+    ac_re: "\\b[A-Z][A-Z0-9]*-\\d{2}\\b"
+  pr:
+    extra_checks:
+      - id: architecture_lock
+        command: "{python} -m aegis_govern.core.checks.architecture_lock"
+      - id: pr_diff
+        command: "{python} -m aegis_govern.core.pipeline.pr_diff --base origin/main"
+      - id: static_quality
+        command: "{python} -m aegis_govern.core.checks.static_quality --allow-missing"
+      - id: deptry
+        command: "{python} -m aegis_govern.core.checks.deptry"
+
+mcp:
+  allowlist:
+    - server: aegis
+      always: true
+  audit:
+    enabled: true
+    path: _aegis_pipeline/mcp
+
+skills:
+  bundled:
+    - skills/plan-review.skill.yaml
+    - skills/step-stop.skill.yaml
+    - skills/test-plan.skill.yaml
+
+agents:
+  - dev
+  - test
+  - verify
+  - pm

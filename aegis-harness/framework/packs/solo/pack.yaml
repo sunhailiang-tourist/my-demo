@@ -1,0 +1,44 @@
+id: solo
+name: Solo Army Pack（单人成军封顶）
+ceremony_tier: hotfix
+summary: 一人可控极速生产 — hotfix 低仪式 · hooks enforce · pre-commit · behaviour · 不强制双人 DSSE
+controls:
+  - stamp_vertical_chain
+  - managed_hooks_enforce
+  - commit_check
+  - behaviour_fixtures
+  - one_person_loop
+crosswalk:
+  "ONE-PERSON-LOOP":
+    - next
+    - solo_cockpit
+    - commit_check
+  "SOLO-CLOSURE O1-O7":
+    - default_hard
+    - situation
+    - semantic_left
+    - host_trio
+retention_days: 365
+final_defaults:
+  managed_hooks:
+    enforce: true
+    hooks:
+      - id: protect-paths
+        path: .cursor/hooks/protect-paths.py
+        required: true
+      - id: protect-paths-claude
+        path: .claude/hooks/protect-paths.py
+        required: false
+      - id: protect-paths-aegis
+        path: .aegis/cursor/hooks/protect-paths.py
+        required: false
+  solo:
+    enabled: true
+    require_pre_commit: true
+    require_behaviour_on_step: true
+    require_behaviour_on_delivery: true
+    inject_instinct_tips: true
+  reach:
+    radius_enforce: false
+  transparency:
+    method: sealed

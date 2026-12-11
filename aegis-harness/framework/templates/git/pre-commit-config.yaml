@@ -1,0 +1,42 @@
+# Aegis pre-commit（复制到宿主仓库根 `.pre-commit-config.yaml` 后按 Profile 裁剪）
+# 依赖：pip install pre-commit · aegis-govern[dev] · 宿主 .venv
+repos:
+  - repo: local
+    hooks:
+      - id: aegis-uv-lock-check
+        name: uv lock sync (pyproject ↔ uv.lock)
+        entry: scripts/check_uv_lock.sh
+        language: system
+        files: ^(pyproject\.toml|uv\.lock)$
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: aegis-comments-staged
+        name: Aegis comments (staged · CMNT-C interactive)
+        entry: scripts/venv_exec.sh -m aegis_govern.core.checks.comment_commit_hook
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: aegis-harness-auto
+        name: Aegis harness (auto)
+        entry: scripts/venv_exec.sh -m aegis_govern.cli.main harness --tier auto --skip-pytest
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: aegis-static-quality
+        name: Aegis ruff + pyright (no comments)
+        entry: scripts/venv_exec.sh -m aegis_govern.core.checks.static_quality --allow-missing --no-comments
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: aegis-comments-full
+        name: Aegis comments (full · CMNT-C)
+        entry: scripts/venv_exec.sh -m aegis_govern.core.checks.comment_cli --full
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+      - id: aegis-gate-pr-lite
+        name: Aegis taxonomy validate
+        entry: scripts/venv_exec.sh -m aegis_govern.cli.main taxonomy validate
+        language: system
+        pass_filenames: false
+        stages: [pre-push]

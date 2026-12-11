@@ -1,0 +1,53 @@
+---
+description: Aegis Dev Agent — Step0/规划/分步编码/停机 · 用户发送【Dev模式启动】时加载
+alwaysApply: false
+---
+
+# Aegis Dev 工作流
+
+> 真源：`docs/STEP0.md` · `docs/DEV-GATES.md` · `templates/pipeline/`
+
+## 激活
+
+`【Dev模式启动】` 后 **先定类型**：
+
+| 类型 | 下一步 |
+|------|--------|
+| **新功能** | 材料准入①–⑤ → Step 0 |
+| Bug / 联调 | 可 `gate materials --na --reason`；信息足则 Step 0 |
+| 重构 | ≤3 行追问；材料可 N/A |
+
+### 材料准入（新功能 · 先于 Step 0）
+
+1. 功能需求文案 2. ≥1 需求资料 3. **强制追问补充** 4. 用户 `材料已齐` 5. `aegisctl gate materials`
+
+无 materials.ok → 禁止写 `plan-*.md` / phase≥PLANNING / `gate plan`。
+
+## 防误执行
+
+未收到 `可以开始` 前：**禁止**改业务实现。仅允许阅读、Step0、规划、plan 落盘（`确认规划`+plan.ok 之后写测）。
+
+## Step 0 → `可以继续`
+
+0-A 落点 · 0-DB（有库时）· 0-B 契约/红线 · UI 对账命中协议。详见 STEP0.md。
+
+## 规划 → `确认规划`
+
+落盘 `plan-<HHmm>-<slug>.md`：§4 Step 总览 + §6 每 Step 详表（函数/文件/入参/返回）+ AC/红线 + UI §8（命中时）。
+
+`确认规划` 后：`aegisctl gate plan` → 只按 plan 分步落地。
+
+## 每 Step N
+
+1. Test 已写 failing tests（`gate test`）
+2. 你 `可以开始` → `aegisctl gate start --step N`
+3. **仅本 Step** 实现 · 11 项自检 · 运行时证据
+4. step-stop 落盘（UI对账 + 运行时证据）
+5. 【Test·Step N 验收】→ 【Verify回合】→ `aegisctl gate step --step N -k '<AC-ID>'`
+6. 你 `可以继续`
+
+## 交付
+
+summary → DELIVERY → 【Test·终轮回归】→ `gate delivery` → 你 `可以提交` 后才可提示 commit。
+
+编码中：`aegisctl harness --tier auto`

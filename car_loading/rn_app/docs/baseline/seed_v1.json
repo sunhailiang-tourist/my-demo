@@ -1,0 +1,10 @@
+{
+  "seed_profile": "seed_v1",
+  "locale": "zh-CN",
+  "timezone": "Asia/Shanghai",
+  "notes": [
+    "This is a placeholder seed profile record for audit traceability.",
+    "When baseline capture automation exists, this should map to deterministic domain inputs."
+  ]
+}
+

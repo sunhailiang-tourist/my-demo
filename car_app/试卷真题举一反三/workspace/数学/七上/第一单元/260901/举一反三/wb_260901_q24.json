@@ -1,0 +1,124 @@
+{
+  "id": "wb_260901_q24",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T12:45:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "textbook": "苏科版",
+  "core_points": [
+    "新定义",
+    "有理数方程",
+    "乘方"
+  ],
+  "knowledge_path": "数与代数>有理数>有理数的运算",
+  "difficulty": 4,
+  "syllabus_align": [
+    "有理数"
+  ],
+  "exam_tags": {
+    "is_zhongkao_real": false,
+    "region": "江苏",
+    "year": null,
+    "paper": "",
+    "source_cite": ""
+  },
+  "source": {
+    "stem": "【新考法】观察 2-1/3=2×(1/3)+1，5-2/3=5×(2/3)+1。把满足 a-b=ab+1 的有理数对(a,b)叫做“共生有理数对”。例如(2,1/3)、(5,2/3)。\n(1)判断(1,2)是不是共生有理数对；\n(2)若(m,n)是共生有理数对，则(-n,-m) ____（填“是”或“不是”）共生有理数对；\n(3)若(m,n)是共生有理数对且 m-n=4，求(-5)^{mn}的值。",
+    "answer": "(1)不是；(2)是；(3) -125",
+    "solution": "(1)左边1-2=-1，右边1×2+1=3，不相等，不是。\n(2)左边(-n)-(-m)=m-n，右边(-n)(-m)+1=mn+1。因为m-n=mn+1，所以左边=右边，是。\n(3)由定义 m-n=mn+1，又m-n=4，故mn=3。(-5)^3=-125。",
+    "ocr_text": "新考法第24题",
+    "image_refs": [
+      "bfd0d7a5a3a6251ec6a2ac610c98a78d.jpg"
+    ]
+  },
+  "error_meta": {
+    "error_type": "方法",
+    "my_wrong_answer": "",
+    "note": "先由定义转化成mn，再代入乘方。"
+  },
+  "variants": [
+    {
+      "index": 1,
+      "stem": "仍用“共生有理数对”定义 a-b=ab+1。\n(1)判断(0,-1)是不是共生有理数对；\n(2)若(m,n)是共生有理数对，则(n,m)是不是共生有理数对？说明理由；\n(3)若(m,n)是共生有理数对且 m-n=6，求(-2)^{mn}。",
+      "answer": "(1)是；(2)一般不是；(3) -32",
+      "solution": "(1)0-(-1)=1，0×(-1)+1=1，是。\n(2)需要n-m=mn+1，但已知m-n=mn+1，于是n-m=-(mn+1)，只有mn=-1/2时才相等，故一般不是。\n(3)mn+1=6，mn=5，(-2)^5=-32。",
+      "difficulty": 4,
+      "core_points": [
+        "新定义",
+        "乘方"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 2,
+      "stem": "定义：若有理数a、b满足 a-b=ab+1，称(a,b)为共生对。若(m,n)是共生对且mn=-3，求 m-n 的值，以及 2^{m-n} 的值。",
+      "answer": "m-n=-2；2^{m-n}=1/4",
+      "solution": "由定义 m-n=mn+1=-3+1=-2。2^{-2}=1/4。",
+      "difficulty": 4,
+      "core_points": [
+        "新定义",
+        "乘方"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "huohua",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏南京",
+        "year": 2024,
+        "paper": "七年级上月考",
+        "source_cite": "题型对齐24-25七年级上·江苏南京·月考新定义（火花K12）"
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 3,
+      "stem": "共生对定义同前。已知(m,n)是共生对。\n(1)求证：m≠-1，且 n=(m-1)/(m+1)；\n(2)当m=7时求n，并检验(7,n)是否为共生对。",
+      "answer": "(1)见思路；(2) n=3/4，是",
+      "solution": "(1)由 m-n=mn+1 移项得 m-1=n(m+1)。若m=-1，则左边-1-n，右边(-1)n+1=-n+1，变成-1-n=-n+1，即-1=1，矛盾，故m≠-1，从而 n=(m-1)/(m+1)。\n(2)m=7时 n=6/8=3/4。检验：7-3/4=25/4，7×3/4+1=21/4+1=25/4，相等，是共生对。",
+      "difficulty": 5,
+      "core_points": [
+        "新定义",
+        "变形"
+      ],
+      "similarity_to_source": "同考点拔高",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    }
+  ],
+  "review": {
+    "mastered": false,
+    "review_count": 0,
+    "next_review_at": null,
+    "last_result": null
+  },
+  "verify": {
+    "rounds": 3,
+    "passed": true,
+    "checked_at": "2026-09-01T12:45:00+08:00",
+    "notes": "R1代入定义；R2用a=(b+1)/(1-b)（b≠1）验证对称；R3运算未超有理数。"
+  },
+  "pdf_paths": {
+    "questions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q24_题目.pdf",
+    "answers": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q24_答案.pdf",
+    "solutions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q24_思路.pdf"
+  },
+  "status": "active"
+}

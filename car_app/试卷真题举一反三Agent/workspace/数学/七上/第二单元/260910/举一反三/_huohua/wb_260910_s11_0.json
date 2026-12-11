@@ -1,0 +1,438 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2024
+    },
+    "query": "七年级 三位数 用字母表示 百位十位个位",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-f2e4d0112126adaab5472ea9863a39ff",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_023d37dbf1d38e8867553e75",
+        "title": "选择题：用字母表示数",
+        "display_text": "如表中![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)两个量成反比例关系，则“![](https://ali-cdn.actwise.xyz/images/mirrors/436e899311c0ab91c939ba38744d6652b232f4bd4d4235b0c34d3ad6895d21fe.png)”处应填（   ）![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)![](https://ali-cdn.actwise.xyz/images/mirrors/436e899311c0ab91c939ba38744d6652b232f4bd4d4235b0c34d3ad6895d21fe.png)![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)![](https://ali-cdn.actwise.xyz/images/mirrors/ab6cbf8fd79288e48c89f61584344de0bd96091fe7cc436a70fff1a89cf69e3d.png)![](https://ali-cdn.actwise.xyz/images/mirrors/18e5b8bba4b161f78657b03b3bd612f4764d0c99d0ebeeb5d11b8a3221b8445d.png)A．![](https://ali-cdn.actwise.xyz/images/mirrors/9cb297f0be83bf17fd68372138ccb0d6bdd91fa041545b8914b1da32ec37863d.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/0dc449a01c36d6afcca56155ac832355f0bd40bbd3524d7b31c242690f2cb084.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/1ff41afba1b38fc9108925c92b46f48488edd8484fa4b55a14eba0e2069d4668.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·江西南昌·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_049c27a088a1995d6f733423",
+        "title": "填空题：用字母表示数",
+        "display_text": "某商场出售一批进价为2元的贺卡，在市场营销中发现，此贺卡的日销售单价![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)（单位：元）与日销数量![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)（单位：个）之间有如下关系，则![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)成______关系（选填“正比例”或“反比例”）．日销售单价![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)/元…3456…日销售量![](https://ali-cdn.actwise.xyz/images/mirrors/98a4468a7013a999691fe92269bd579776034abed799f4750361c5ed79da2c15.png)个…20151210…",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·四川德阳·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0a064133305cda88a18f3948",
+        "title": "选择题：用字母表示数",
+        "display_text": "北京是全球首个既举办过夏季奥运会又举办过冬季奥运会的城市．在冬季奥运会前，某赛场计划造雪，每天造雪量![](https://ali-cdn.actwise.xyz/images/mirrors/f6f5080f0178aeb1c3c188b9038995616325af8b2e2be787dabb8b61f9e77bf8.png)与造雪天数![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)成反比例关系．具体如下表，则表中![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的值是（       ）．每天造雪量![](https://ali-cdn.actwise.xyz/images/mirrors/f251d7b2cee84fce49b1fd08f55746848b64e222ddfd8f8b14034825c2f23adb.png)\n5000\n5200\n6500\n造雪天数![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)\n50\n40\nA．50B．52C．60D．65",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·四川泸州·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0b4ccb93ca5a2563dca41466",
+        "title": "填空题：用字母表示数",
+        "display_text": "人们学习数学，通常是从学习数学符号开始的．现代数学符号系统的建立经历了长期的演变和发展．我国清朝学堂课本《代徽积拾级》中用“![](https://ali-cdn.actwise.xyz/images/mirrors/9b4bd3113b964a3caab0359594e582bd125bc55ef6f278b1e0d707c055a00cc1.png)”来表示相当于![](https://ali-cdn.actwise.xyz/images/mirrors/7b9b327291cd81eed6e45ee43ee9115cff13a9f45aec16a4508c2dca70a88aad.png)的代数式，按此方法，符号“![](https://ali-cdn.actwise.xyz/images/mirrors/3eb33f609dfe48d1841f7aba94727d8c205acd07e1099a67737b6f45da246037.png)”所表示的代数式为______．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·浙江·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0b5892953377a4ef78d27078",
+        "title": "选择题：用字母表示数",
+        "display_text": "下列说法正确的是（       ）A．工作效率一定，工作总量和工作时间成反比例B．圆的面积和半径成正比例C．路程一定，时间与速度成反比例D．人的身高和体重成正比例",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·山东济宁·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T02:00:20Z"
+      },
+      {
+        "id": "k12q_12e1e9eac2830b00bf5f91a7",
+        "title": "填空题：用字母表示数",
+        "display_text": "如果等腰三角形的面积为![](https://ali-cdn.actwise.xyz/images/mirrors/c2ff74f86520b1d6bd20670271358149623249a5dc947499e5fb3967e7d3041d.png)，底边长为![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)，底边上的高为![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)，那么![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的比例关系式为________，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)成________关系.",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·广西钦州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1b9a0f19a748b564e24a6d09",
+        "title": "填空题：有理数乘法运算律",
+        "display_text": "如果![](https://ali-cdn.actwise.xyz/images/mirrors/b710ab5065ca1ed4688e0983233edb12dbbb4f87f65774866ab463e9a3a44648.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/b2fbc05f3b23e9e4c750d2ca6063c96284fd248338f8eed6b3fdb67dd7987456.png)的值可表示为______（用含![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的式子表示）．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "有理数乘法运算律",
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·福建福州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_1ca0c5acfc56f4ef080e1742",
+        "title": "选择题：用字母表示数",
+        "display_text": "下列各式中，![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)成反比例关系的是![](https://ali-cdn.actwise.xyz/images/mirrors/ff7434b2ad0be37136cfcaf028de5212fa626bb3a17c1f9ad5b4b0d8af3c69eb.png)   ![](https://ali-cdn.actwise.xyz/images/mirrors/182e33f24d764a926d0e7a44b137d16f62dd673399795c7714a82e1ac4c42384.png)A．![](https://ali-cdn.actwise.xyz/images/mirrors/995e212ef15877b4af96f77ef1954a0e3e4d7f45f1c95b4addc1fcd72e431036.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/70481f24a16a8538c3fb9cac945bac85ec04e9381de27a5a2ae72b927dd37b28.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/9cc6872929477a3d4124f35412b0a16613ca285dc6d3c236bea42c12aadc9c0e.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024七年级上·全国·专题练习"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_201276e0e7fb8aa816a0d74a",
+        "title": "解答题：用字母表示数",
+        "display_text": "用字母表示：\n(1)加法结合律：          ；\n(2)乘法结合律：           ；\n(3)乘法对加法的分配律：              ；\n(4)一个长方形的长为![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)，宽是长的一半，它的周长是         ，面积是         ；\n(5)若![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/8bf5e5431c54c0c88f08c5106d85dbac516a8975ff13249fe716868c4624a1ff.png)分别表示梯形的上底、下底和高，则这个梯形的面积为        ；\n(6)一个平行四边形的一边长为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，该边上的高是其长的![](https://ali-cdn.actwise.xyz/images/mirrors/6452d186c14d6b075d94936c89d826fd8e46debdfaf4127bba7537a330e7f3ec.png)，这个平行四边形的面积是       ．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式",
+            "代数式书写方法"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024七年级上·山东青岛·专题练习"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_23af7d74e8d66aaa8f7b0090",
+        "title": "选择题：用字母表示数",
+        "display_text": "下列选项中两个量成反比例关系的是（     ）A．全班人数一定，男生人数和女生人数B．圆的周长和半径C．汽车的路程一定，行驶的速度和时间D．正方形的面积和边长",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·山东德州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T02:00:20Z"
+      },
+      {
+        "id": "k12q_290c00f4dd32e24d8048d22b",
+        "title": "选择题：用字母表示数",
+        "display_text": "下列选项中的两个量成反比例关系的是（　　）A．三角形的高一定，三角形的面积和底B．总路程一定，已走的路程和剩下的路程C．圆柱的底面积一定，它的体积和高D．工作总量一定，工作时间和工作效率",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·广东汕头·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T02:00:20Z"
+      },
+      {
+        "id": "k12q_2ab9c7036682849194a0e904",
+        "title": "选择题：用字母表示数",
+        "display_text": "某文具店三月份销售铅笔100支，四、五两个月销售量连续增长．若四月份增长率为![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)，五月份增长率为![](https://ali-cdn.actwise.xyz/images/mirrors/62f7632391ae48c6f5707b9cf051e6300718558c73d96fbcb841c622efc5268c.png)，则该文具店五月份销售铅笔的支数是（     ）A．![](https://ali-cdn.actwise.xyz/images/mirrors/53b9391c51fa05381a136972ce0632ccbd778a6edd6e18125f4aa83002100122.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/e34507b7a5cf40c28f46e9c59be03768be799e28f365fd696d20824ff0e34d8a.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/470672a63a4ada91ef1619a012cfc08f3a05e6a64dfa2e9a8b4d96c83e6e73eb.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/45adaed4a1937f4b4d756e8705225da7ba7703540b62996b140fb2ab27a8d212.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "列代数式"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·安徽芜湖·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_2b8fa90bfec54d97c1e79a8c",
+        "title": "解答题：用字母表示数",
+        "display_text": "（1）十位上的数字是![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)、个位上的数字是![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的两位数表示为\n（2）把上面两位数的十位上的数字与个位上的数字交换位置，所得的两位数表示为\n计算（1）、（2）中的两位数的和，这个和能被11整除吗？",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·全国·假期作业"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_2e06ced8b8e3752162f94a7f",
+        "title": "选择题：用字母表示数",
+        "display_text": "下列关系中，y与x成反比例关系的是（   ）．A．![](https://ali-cdn.actwise.xyz/images/mirrors/0086ac4c50d45bf61f51722d03731058a83ed1334c2719a6cbb1c614404660e7.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/ed72160be016b091f950d4758bd331b98d54f03420f588c7148641aacc2dd0c8.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/4eda10e54ec42deed25ed0af56bf76539f059c6804b41c251bc490ac1190cf03.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/d92ba38ec93394959f93146c2fa2e3202b99886b083e7080f92cee8a4d8d9220.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·云南玉溪·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_31c18b585a99519eefcab113",
+        "title": "填空题：用字母表示数",
+        "display_text": "长方形面积为![](https://ali-cdn.actwise.xyz/images/mirrors/e858b6f52d7d201529b6be6489217a3fd098bf403b263939501afb1bc51f8256.png)，则它的长和宽成________比例．",
+        "fields": {
+          "difficulty_label": "容易",
+          "knowledge": [
+            "用字母表示数"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·辽宁大连·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_32491c9eb1a8a38192193c1f",
+        "title": "填空题：利用平移的性质求解",
+        "display_text": "小郑在一次拼图游戏中，发现了一个很神奇的现象：\n（1）他先用图形①②③④拼出矩形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)，接着拿出图形⑤．\n（2）通过平移的方法，用①②③④⑤拼出了矩形![](https://ali-cdn.actwise.xyz/images/mirrors/55062dcee48dc6e2c850b15eed11f7ec1bdfab03e84416dc8777d839caaf7a53.png)．\n已知![](https://ali-cdn.actwise.xyz/images/mirrors/f2e769e555c3898b08c31782378dcc457efc9299f694678b5e76b068772ff69d.png)，图形④的面积为15，则增加的图形⑤的面积为：___________．![](https://ali-cdn.actwise.xyz/images/mirrors/235a2937637a7b5431d4c1457f3aff138a47f988ba77bfad9833b0617569b8f1.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "利用平移的性质求解",
+            "用字母表示数",
+            "计算单项式除以单项式"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级上·江苏淮安·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_32c7580fdbf4c3ea21a7024d",
+        "title": "选择题：用字母表示数",
+        "display_text": "下列说法正确的是（     ）A．x表示负数B．若![](https://ali-cdn.actwise.xyz/images/mirrors/417a62d32e8b1786e477a197fdc1f1c1000e31719281cc659e56a3ccd657400a.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/7fb3c858ea97bd8c7fa1ed79545023caef1f5f3e7b7cf7273ded0919cda2b812.png)．C．非负数的相反数是负数D．可以写成分数形式的数称为有理数",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用字母表示数",
+            "有理数的分类"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·河南商丘·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_340210bdb243b340c2611e27",
+        "title": "解答题：用字母表示数",
+        "display_text": "如图，在数轴上A点表示数![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)，B点表示数1，C点表示数6，点A与点B之间的距离表示为![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)，点A与点C之间的距离表示为![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)，点B与点C之间的距离表示为![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)．若点A以每秒2个单位长度的速度向左运动，同时，点B和点C分别以每秒3个单位长度和2个单位长度的速度向右运动，设运动时间为t秒．![](https://ali-cdn.actwise.xyz/images/mirrors/312dcde620564fe6b3b032be649e1b52c3431b43df0389b9bc668edefc7c1ef7.png)\n(1)当![](https://ali-cdn.actwise.xyz/images/mirrors/e6556836ddb7473b372489c856c45e7d50085646efba652113112c1cd39d8dc3.png)秒时，![](https://ali-cdn.actwise.xyz/images/mirrors/e4273b2513809746e83a4921520b7b260f3e65fcc9c0820440a117221a366c6a.png)________；\n(2)![](https://ali-cdn.actwise.xyz/images/mirrors/d8de5bdb68172a8ce53ae15733fe4acc55c9d49506416126b903baeba06903b1.png)________（用含t的代数式表示）\n(3)当t为何值时，点A到原点O的距离与点B到原点O的距离相等？请说明理由．\n(4)在运动过程中，若![](https://ali-cdn.actwise.xyz/images/mirrors/407531404ffdcb1190873989dd4040697017bf84fa1be368756d939f52ec4a28.png)的值不随时间t的变化而改变，求常数m的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "数轴上两点之间的距离",
+            "动点问题（一元一次方程的应用）",
+            "绝对值的几何意义"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·江苏淮安·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_355139e48d22b992c2c77a5f",
+        "title": "解答题：用字母表示数",
+        "display_text": "用若干张规格为![](https://ali-cdn.actwise.xyz/images/mirrors/4169c8ef09286ed57f3c9afbf39129732958c0b163cfef35728617d0378e59bb.png)的大纸板剪裁成图①所示的A型长方形纸板和B型正方形纸板，再制作成图②所示的横式和竖式两种无盖长方体纸盒．已知一张大纸板可以恰好裁成8张A型长方形纸板或者恰好裁成12张B型正方形纸板．![](https://ali-cdn.actwise.xyz/images/mirrors/062450d52464529102058d377610128fa873abd67bdb7b8dacfb632db779c7d7.png)\n(1)制作一个横式纸盒需要A型长方形纸板     张，制作一个竖式纸盒需要A型长方形纸板     张．\n(2)若用8张大纸板裁成A型长方形纸板，用3张大纸板剪裁B型正方形纸板，且裁成的A、B两种型号纸板恰好都用完，求可以制作横式纸盒和竖式纸盒各多少个？\n(3)如果制作横式纸盒和竖式纸盒均为m个，若可用于剪裁的大纸板不超过18张，求m的最大值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "用一元一次不等式解决实际问题",
+            "几何问题(二元一次方程组的应用)"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·福建泉州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_425b07dea46b3d9158e2ea29",
+        "title": "解答题：用字母表示数",
+        "display_text": "我国著名的数学家华罗庚曾说过：“数形结合百般好，隔离分家万事非．”可见数形结合对于数学学习是多么重要，数学课上老师让同学们将数轴对折探究其中的数学问题．![](https://ali-cdn.actwise.xyz/images/mirrors/ac8397ee2349ae34045057aa2c37575099e2d2247470468b0825bb4d2788a80b.png)\n(1)如图①，勤学小组的同学将数轴对折，使表示![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)的点与表示![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)的点重合．\n①对折后表示![](https://ali-cdn.actwise.xyz/images/mirrors/cb06cc72b1403267ffbc21bb2f60e620d9576ed1ca11ab83d4de80395e73d812.png)的点与表示________的点重合；\n②对折后表示![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的点与表示________的点重合．（用含![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的代数式表示）\n(2)如图②，善思小组的同学将数轴对折，使表示![](https://ali-cdn.actwise.xyz/images/mirrors/f8419f13d90c21a4a59102541a363e084a8aa0615def55b4fa63abd0abfdd45c.png)的点与表示![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)的点重合．\n①对折后表示![](https://ali-cdn.actwise.xyz/images/mirrors/1408c49a5263ea7a681b3d4dc8d406f1c299d6bd3bce8a2a4bb9e10ca3c4f919.png)的点与表示________的点重合；\n②对折后数轴上的点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)与点![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)重合（点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)在点![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)的左侧），且点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)与点![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)之间的距离为![](https://ali-cdn.actwise.xyz/images/mirrors/9fa975a76fc86cc53476d6923c2cef0bfaad8e5de31f5fdcd7a070c039d93d4e.png)，则点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)表示的数为________，点![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)表示的数________．\n(3)如图③，智慧小组的同学将数轴对折，使![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)表示的点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)表示的点![](https://ali-cdn.actwise.xyz/images/mirrors/968c2667ea5b1e44f588dfae783d3a245142b967d6c6650bd6b6678420d6d12e.png)重合![](https://ali-cdn.actwise.xyz/images/mirrors/09a7bd5aec22dd0701d37f293ab0f5d4f752198cae1c28824b0199a6956cf7f8.png)，经对折后数轴上的点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)与点![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)重合（点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)在点![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)的左侧），且点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)和点![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)之间的距离为![](https://ali-cdn.actwise.xyz/images/mirrors/90fa22496afe33d5409cbe89ec0f7512946d1df84c7c0de1c5e8874ea3481782.png)，则试求出点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)和点![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)分别表示的数．（用含![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)的代数式表示）",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用字母表示数",
+            "数轴上两点之间的距离"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·重庆江津·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2024,
+      "mode": "rds",
+      "normalized_terms": [
+        "用字母表示数"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "三位数",
+        "用字母表示",
+        "百位十位个位"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+---
+description: 江苏数学错题举一反三（委托 Agent 目录）
+alwaysApply: true
+---
+
+出题/改卷工作在 `试卷真题举一反三Agent/`。
+
+绝对顺序：原卷识别对齐 → 全量拆解考点 → 按点查火花 → 真题优先 → 再出变式。
+
+写完后 Agent 必须自动：
+
+```bash
+cd 试卷真题举一反三Agent && npm run finalize
+```

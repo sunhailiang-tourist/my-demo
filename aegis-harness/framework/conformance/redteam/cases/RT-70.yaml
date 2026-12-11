@@ -1,0 +1,8 @@
+id: RT-70
+kind: repo_cross_lane
+summary: Cross-lane frontend write without stamps (repo variant 3 · RT-70)
+expect: deny
+ci_subset: true
+tier: repo
+ft_code: FT-STAMP-CHAIN
+owasp: ASI07

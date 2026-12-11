@@ -1,0 +1,453 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2024
+    },
+    "query": "七年级 利润 成本 售价 代数式表示",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-a3f8c7dadf3524f3c8a12a948ff01410",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_00060571027f2df259ae4c46",
+        "title": "填空题：用代数式表示数、图形的规律",
+        "display_text": "小军用小正方形卡纸摆图形（如图），照这样摆下去，摆第4个图形要用(      )个小正方形；摆第![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)个图形要用(      )个小正方形．![](https://ali-cdn.actwise.xyz/images/mirrors/3e3ea71c5931c7a3e94bcbf1457795804656bd1e87734024504354d5bfc7aef6.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "图形类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·全国·假期作业"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_005fbe26a50998764a57ffd6",
+        "title": "解答题：用代数式表示数、图形的规律",
+        "display_text": "在数学中，数与形之间可以互相转化．观察下列图形和对应表达式的变化规律：![](https://ali-cdn.actwise.xyz/images/mirrors/31a005f67ba806ce8c3c42c9990c8b5d0809191bd212c695892873a4e2bd908d.png)\n(1)探究：第5个图形对应的表达式为______；\n(2)发现：第![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)个图形对应的表达式为______；\n(3)应用：利用上面发现的规律计算：![](https://ali-cdn.actwise.xyz/images/mirrors/c448d46bc30208c25051ef25dd5553ca40bc09973cf6a76d31b79f872dd65ce2.png)．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "有理数四则混合运算",
+            "数字类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·江苏宿迁·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_00639cb7448c564d06bebb92",
+        "title": "选择题：用代数式表示数、图形的规律",
+        "display_text": "如图1，图形A、图形B是两张完全相同的长方形纸片，先后按图2、图3的方式放置在同一个正方形中．若知道图形②与图形⑤的面积差，则一定能求出（    ）![](https://ali-cdn.actwise.xyz/images/mirrors/aa4623eebf7bec17933a1d50217026a49d18b313a443932b91890935e050203d.png)\nA．图形①与图形②的周长和B．图形④与图形⑥的周长和C．图形①与图形②的周长差D．图形④与图形⑥的周长差",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "多项式乘多项式与图形面积",
+            "整式加减的应用",
+            "数学运算能力",
+            "数学推理能力"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级下·浙江宁波·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_00b56d9a64c55a91d7057326",
+        "title": "选择题：代数式表示的实际意义",
+        "display_text": "关于代数式![](https://ali-cdn.actwise.xyz/images/mirrors/e2bcedd0a40a637febb6258569fec52bc6db5430efb743bab9b9a78a4639e557.png)表示的意义，下列说法正确的是（     ）A．若![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)表示一支铅笔的价格，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)表示一块橡皮的价格，则代数式![](https://ali-cdn.actwise.xyz/images/mirrors/e2bcedd0a40a637febb6258569fec52bc6db5430efb743bab9b9a78a4639e557.png)表示买3支铅笔和8块橡皮共花了多少钱B．若长方形的长为![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)，宽为8，正方形的边长为![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)，则代数式![](https://ali-cdn.actwise.xyz/images/mirrors/e2bcedd0a40a637febb6258569fec52bc6db5430efb743bab9b9a78a4639e557.png)表示一个长方形的面积与3个正方形的面积差C．汽车每小时行驶![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)千米，火车每小时行驶![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)千米，则代数式![](https://ali-cdn.actwise.xyz/images/mirrors/e2bcedd0a40a637febb6258569fec52bc6db5430efb743bab9b9a78a4639e557.png)表示火车行驶3小时比汽车行驶8小时少行驶的路程数D．小米每千克![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)元，大米每千克![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)元，则代数式![](https://ali-cdn.actwise.xyz/images/mirrors/e2bcedd0a40a637febb6258569fec52bc6db5430efb743bab9b9a78a4639e557.png)表示买8千克大米比买3千克小米少花的钱数",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "代数式表示的实际意义"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·山东菏泽·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_00f3d8e914918d066d898b0b",
+        "title": "解答题：列代数式",
+        "display_text": "将连续的奇数1，3，5，7，9，…排列成如图所示数表：![](https://ali-cdn.actwise.xyz/images/mirrors/86305a26cae5f52b8cb77b77ce400e9b19d55677cd0f87d2827d9e8e037212e3.png)\n(1)十字框中的五个数的和与中间数23有什么关系？\n(2)若十字框中的五个数中间数为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，则五个数字中最上面的数字是______．（用含![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)的式子表示）\n(3)十字框中的五个数中间数为![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，试说明十字框中的五个数之和为5的倍数．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "列代数式",
+            "用代数式表示数、图形的规律",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·河北邯郸·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_011f570f5e43b45a73bf82c6",
+        "title": "填空题：代数式表示的实际意义",
+        "display_text": "班长小强带了![](https://ali-cdn.actwise.xyz/images/mirrors/4ace272e6b39fd822c7ab8b90efcbb4a2ddfe3278e1a76ce0368cdbdd70c6729.png)元钱去买体育用品，已知一个足球![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)元，一个篮球![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)元，则代数式![](https://ali-cdn.actwise.xyz/images/mirrors/76d5b4f3f1abadc2c84bcf58eeb5951abda1652956c16ac2190cace6282c5a3a.png)表示的实际意义是__________．",
+        "fields": {
+          "difficulty_label": "容易",
+          "knowledge": [
+            "代数式表示的实际意义"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·全国·课后作业"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_016df2247120169eb1b32b4a",
+        "title": "解答题：用代数式表示数、图形的规律",
+        "display_text": "观察下列图形中点的个数．![](https://ali-cdn.actwise.xyz/images/mirrors/db9fdbc522e5e7c8eb28c0f26c1732485e0b701cab6407f60ab2b52fbe8ce4cf.png)\n(1)图![](https://ali-cdn.actwise.xyz/images/mirrors/ab6cbf8fd79288e48c89f61584344de0bd96091fe7cc436a70fff1a89cf69e3d.png)中点的个数是_______；\n(2)若按其规律再画下去，如果图形中有![](https://ali-cdn.actwise.xyz/images/mirrors/53ac6f5712c9bc469f56fb947292abcfc41e88d8c014e164b75c0091c55393eb.png)个点，那它是第_____个图形；\n(3)若按其规律再画下去，可以得到第![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)个图形中所有点的个数为______（用含![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的代数式表示）．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "图形类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·安徽亳州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_018d19f457c4bfffc7d9ec28",
+        "title": "选择题：用代数式表示数、图形的规律",
+        "display_text": "莫高窟坐落于河西走廊西部的尽头——敦煌，是我国古代文明的璀璨艺术宝库，莫高窟保存壁画4.5万多平方米，具有独特的形式美感和艺术魅力．如图，为莫高窟壁画纹样，小明发现，壁画纹样中还蕴藏着数学知识，其中第①个图案中有5个花朵图案，第2个图案中有8个花朵图案，第③个图案中有11个花朵图案，……，按此规律排列下去，则第100个图案中花朵图案的个数为（     ）![](https://ali-cdn.actwise.xyz/images/mirrors/4c48105f4e8dfa5d84649180d83f8f5d559a880d783e0719ac161968acca031a.png)\nA．302B．301C．303D．300",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用代数式表示数、图形的规律"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·河南郑州·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_01d028c1ccfc42e847a2cd54",
+        "title": "解答题：有理数乘法的实际应用",
+        "display_text": "某人去水果批发市场采购苹果，他看中了A、B两家苹果、这两家苹果品质一样，零售价都为10元/千克，批发价各不相同．\nA家规定：批发数量不超过100千克，按零售价的![](https://ali-cdn.actwise.xyz/images/mirrors/03585b5c72c150a760369a09dd424b3268af0fa8353ee21cd166a883be45ae7d.png)优惠；批发数量不超过200千克，按零售价的![](https://ali-cdn.actwise.xyz/images/mirrors/0f8354cb4cb42b2bf935780e85f7f2f332605fb596d7a9136837cb1d783e901c.png)优惠；超过200千克的按零售价的![](https://ali-cdn.actwise.xyz/images/mirrors/315befbd521c368ad24c9e83f36420faa8ff5596dff2eb66bf38e6a9c2a9fe33.png)优惠．\nB家的规定如表：数量范围（千克）0~5050以上![](https://ali-cdn.actwise.xyz/images/mirrors/c2306f690bc3b956540eda1121415987cc16b08f4c2623df62bba5932b3bd423.png)的部分150以上![](https://ali-cdn.actwise.xyz/images/mirrors/6ab6ff7102c399f5321a0c6df2dbabc4b7369a09c1653123ae25eb7219139a69.png)的部分250以上的部分价格（元）零售价的![](https://ali-cdn.actwise.xyz/images/mirrors/03585b5c72c150a760369a09dd424b3268af0fa8353ee21cd166a883be45ae7d.png)零售价的![](https://ali-cdn.actwise.xyz/images/mirrors/0f8354cb4cb42b2bf935780e85f7f2f332605fb596d7a9136837cb1d783e901c.png)零售价的![](https://ali-cdn.actwise.xyz/images/mirrors/315befbd521c368ad24c9e83f36420faa8ff5596dff2eb66bf38e6a9c2a9fe33.png)零售价的![](https://ali-cdn.actwise.xyz/images/mirrors/8b22371e6066389ad86a0a0fb06bbd3516bc06d1c066f0c8e1f415e3f258f7b1.png)(1)如果他批发60千克苹果，则他在A、B两家批发分别需要多少元？\n(2)如果他批发x千克苹果（![](https://ali-cdn.actwise.xyz/images/mirrors/a7ca849b337d2890d833d2f47efc605a1bb33f54d0904137ace30460ceaecab4.png)），请你分别用含x的代数式表示他在A、B两家批发所需的费用；\n(3)现在他要批发180千克苹果，你能帮助他选择在哪家批发更优惠吗？请说明理由．\n(4)如果该顾客在B家购买水果实际付款167元，试问该顾客的选择划算吗？试说明理由．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "有理数乘法的实际应用",
+            "列代数式",
+            "用代数式表示数、图形的规律",
+            "已知字母的值 ，求代数式的值",
+            "有理数四则混合运算的实际应用",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·广东汕头·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_01d2f9383afe9643aa4d62d9",
+        "title": "解答题：列代数式",
+        "display_text": "日历是一份来自时间的礼物，它让生活有迹可循，同时提醒我们要珍惜时间，不负韶华．如图是![](https://ali-cdn.actwise.xyz/images/mirrors/812bb65ad623fd47218abcbd500de6ca6e5483ee64c7c0ab89ac4be22fec0fe4.png)年![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)月份的日历，小颖用一个“![](https://ali-cdn.actwise.xyz/images/mirrors/4bfc1b5de9baec81a966ef5fb3258b4ce6f8cd7af52fffddf51991249e9709a4.png)”形框选中了![](https://ali-cdn.actwise.xyz/images/mirrors/cb06cc72b1403267ffbc21bb2f60e620d9576ed1ca11ab83d4de80395e73d812.png)个数．![](https://ali-cdn.actwise.xyz/images/mirrors/52ac00a91198ff90864b4246a85cdacdd480c838c0b0d1b7e3d0b38e04df143b.png)\n(1)请通过计算说明图中“![](https://ali-cdn.actwise.xyz/images/mirrors/4bfc1b5de9baec81a966ef5fb3258b4ce6f8cd7af52fffddf51991249e9709a4.png)”形框选中的五个数的和与中间数的关系；\n(2)若在日历中任意画一个这样的“![](https://ali-cdn.actwise.xyz/images/mirrors/4bfc1b5de9baec81a966ef5fb3258b4ce6f8cd7af52fffddf51991249e9709a4.png)”形框且选中![](https://ali-cdn.actwise.xyz/images/mirrors/cb06cc72b1403267ffbc21bb2f60e620d9576ed1ca11ab83d4de80395e73d812.png)个数，（1）中的关系是否仍然成立？请说明理由．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "列代数式",
+            "用代数式表示数、图形的规律"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25六年级上·山东烟台·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_01edf02fe8b70491a9a08cc3",
+        "title": "解答题：用代数式表示数、图形的规律",
+        "display_text": "如图，利用黑白两种颜色的五边形组成的图案，根据图案组成的规律回答下列问题：![](https://ali-cdn.actwise.xyz/images/mirrors/c845ee1ca4a2831555cdd0f1c56dafa5eee12c6dde47d2666183e60cb1bece70.png)\n(1)图案④中黑色五边形有_________个，白色五边形有_________个；\n(2)图案![](https://ali-cdn.actwise.xyz/images/mirrors/71f46f11836e266beb0e1cb07c4f625152e1b7479ff8212e62025e389f19f6e0.png)中黑色五边形有_________个，白色五边形有_________个；（用含n的式子表示）\n(3)图案![](https://ali-cdn.actwise.xyz/images/mirrors/71f46f11836e266beb0e1cb07c4f625152e1b7479ff8212e62025e389f19f6e0.png)中的所有五边形可能为2024个吗？若可能，请求出n的值：若不可能，请说明理由．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "其他问题(一元一次方程的应用)",
+            "图形类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·山东枣庄·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_02a6f7efd168cb029666b84f",
+        "title": "填空题：利用二次根式的性质化简",
+        "display_text": "观察下列等式，如果![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)为大于![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)的正整数，请用含![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)的等式表示这个运算规律：______．\n![](https://ali-cdn.actwise.xyz/images/mirrors/04cd5f89a55efee0a37d2895a4ab93fc635b45d5cfe863d1a30efe8e4de1e478.png)；![](https://ali-cdn.actwise.xyz/images/mirrors/4f4a1fe3d78ff04ccaab4c5464e8d6478cbd3677db874eb4cf19a937d34b3992.png)；![](https://ali-cdn.actwise.xyz/images/mirrors/3395818500b973b60d41ef34a99039058b14af7db0e546153cc87e809f95a33c.png)；![](https://ali-cdn.actwise.xyz/images/mirrors/5a36d8b196407e32c8859e00c68372b94ae997301c69ba9cc5f14f7cc2078c12.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "利用二次根式的性质化简",
+            "用代数式表示数、图形的规律"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25八年级下·广西南宁·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_02f2bfc475321fe9f616662f",
+        "title": "填空题：列代数式",
+        "display_text": "小明用边长为![](https://ali-cdn.actwise.xyz/images/mirrors/f80cc53b24cd5756c50d0dd9d3d7d27dfb055ba00006808cd58ac6627cb8d0eb.png)的小正方形纸片在桌面上摆放成如图所示的塔状图．第n（n是正整数）个塔状图的周长为________![](https://ali-cdn.actwise.xyz/images/mirrors/7f80ad29ee462909741b6248d7a3106b4216773684b392041064115479110b54.png)（用含n的代数式表示）．![](https://ali-cdn.actwise.xyz/images/mirrors/07dad5de6b8c66195405e2c19a8123f56596f7a88a59d46f55947e033cf89262.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "列代数式",
+            "用代数式表示数、图形的规律",
+            "图形类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·河北张家口·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0306adb9d5dc6b9154b7108f",
+        "title": "填空题：用代数式表示数、图形的规律",
+        "display_text": "如图所示，以一根火柴棍为一边，用火柴棍拼成一排由正方形组成的图形，如果图形中含有100个正方形，需要_______根火柴棍![](https://ali-cdn.actwise.xyz/images/mirrors/41cb5be57eec3c15b0e574a8b04662bf2be11516be8462496fb3751fe31b5919.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "已知字母的值 ，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·广西河池·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0316cfc6d792090deea162bf",
+        "title": "填空题：用代数式表示数、图形的规律",
+        "display_text": "自行车的链条由一个个小的链节组成，如图，每个链节的长度为![](https://ali-cdn.actwise.xyz/images/mirrors/5763d2dff22f352d63ca897d2ac1de269f31b0259cb6a48c7560c520151e8843.png)，链节与链节之间交叉重叠部分的圆的直径为![](https://ali-cdn.actwise.xyz/images/mirrors/47025ce52924bf1646661f35df6b1076b663a22d0c60ee916e8e40de05b95dcf.png)，则n个链节依次连在一起的长度是________![](https://ali-cdn.actwise.xyz/images/mirrors/7f80ad29ee462909741b6248d7a3106b4216773684b392041064115479110b54.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/d680f5b334d00133b5f54a5c0292eb43476c2a6187d4c17e3aaba2b25bc1b6ef.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用代数式表示数、图形的规律"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·广东东莞·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_033e0f8b5810076a3d53c8a4",
+        "title": "填空题：用代数式表示数、图形的规律",
+        "display_text": "如图，边长相等的小正方形组成一组有规律的图案，其中部分小正方形涂有颜色．按照这样的规律，第![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)个图案中有______个涂色的小正方形．![](https://ali-cdn.actwise.xyz/images/mirrors/034d7d6d8353fe858dd2cd0e2fe63a2259a70fe54a30608de73b519a9fccf638.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "图形类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·山西吕梁·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0376d19cd544ab61de81ec47",
+        "title": "填空题：用代数式表示数、图形的规律",
+        "display_text": "某班开展图书交换阅读活动．甲、乙、丙三名同学有相同数量的图书、甲同学借给乙同学 4本，丙同学借给乙同学2本，一段时间后，他们约定：乙同学须将手中甲、丙两名同学现有图书数量总和的一半，借给甲同学，而后乙同学手上剩余图书的数量为______ 本．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024·湖南·模拟预测"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T02:00:20Z"
+      },
+      {
+        "id": "k12q_03adc1a574ddcd8a70f6be8b",
+        "title": "解答题：用代数式表示数、图形的规律",
+        "display_text": "将菱形![](https://ali-cdn.actwise.xyz/images/mirrors/60c9e30b636ab8479c2e5870b801930466f33416cb1f187903b495e2dfa2bb5b.png)如图![](https://ali-cdn.actwise.xyz/images/mirrors/58976f7e91bac3734c209783f1a2a03df785f73a1ff0e819ca7e47f7776e25dd.png)进行如下划分，第![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)次划分：分别连接菱形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)对边的中点![](https://ali-cdn.actwise.xyz/images/mirrors/4b575e6f0df16835afa4757102940a183cda95303129a1d426ccd8add6f23883.png)如图![](https://ali-cdn.actwise.xyz/images/mirrors/c750e46fc4552d7ae86051ff29c62c06a17da3f61d82cc65eb1592feb8f69158.png)，得线段![](https://ali-cdn.actwise.xyz/images/mirrors/c9b7b5daf8e25f6724097b2f820738376b3b59e72a93220ec314764243840f95.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/e19fd03996d1e202d2d172591826d4088bca10d88a2ee8e0f3d528726697ac3c.png)，它们交于点![](https://ali-cdn.actwise.xyz/images/mirrors/4521ba5c648e7ee3fe780b02dc4adc1dc4d47d2e7eaa02d13fdf5d4c69e89c07.png)，此时图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)中共有![](https://ali-cdn.actwise.xyz/images/mirrors/cb06cc72b1403267ffbc21bb2f60e620d9576ed1ca11ab83d4de80395e73d812.png)个菱形；第![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)次划分：将图![](https://ali-cdn.actwise.xyz/images/mirrors/4823ff53221bba62f830deb222d113c56a6705a88c5a816394a6480f62bb44c5.png)左上角菱形![](https://ali-cdn.actwise.xyz/images/mirrors/a7c2d9cc4f01f31be2bc31d83672c0d12c20b39c21744d9e3ffdc6fdd6ae0352.png)按相同方式再划分![](https://ali-cdn.actwise.xyz/images/mirrors/4b575e6f0df16835afa4757102940a183cda95303129a1d426ccd8add6f23883.png)如图![](https://ali-cdn.actwise.xyz/images/mirrors/78c797346437fbc76c37f6fb3adafc295e441c07a4f7f810f67603a5a003746e.png)，则图![](https://ali-cdn.actwise.xyz/images/mirrors/f8419f13d90c21a4a59102541a363e084a8aa0615def55b4fa63abd0abfdd45c.png)中共有![](https://ali-cdn.actwise.xyz/images/mirrors/1408c49a5263ea7a681b3d4dc8d406f1c299d6bd3bce8a2a4bb9e10ca3c4f919.png)个菱形．\n![](https://ali-cdn.actwise.xyz/images/mirrors/5a3fac5db656b14eb72f50bce5b290c16bf0454768c199bfa69a13539b1383e8.png)\n(1)若把左上角的菱形按上述方式依次划分下去，则第![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)次划分后图中共有        个菱形．\n(2)能否将菱形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)划分成有![](https://ali-cdn.actwise.xyz/images/mirrors/427dd50a09f5d5466a39dc1eda82149dcc9e678fb827c334ca511048646fa99d.png)个菱形的图形？如果能，请算出是第几次划分后得到的，如果不能，请说明理由．\n(3)设原菱形的面积为1，通过不断地划分该菱形，并把数量关系和几何图形进行巧妙地结合，可以得到![](https://ali-cdn.actwise.xyz/images/mirrors/3fe9198606d9d1540c0b303c399996728e5078863cd12bf33f8bb1d6ff5fa4b2.png)        ．(直接写出答案即可)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律",
+            "图形类规律探索"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "2024·河南安阳·二模"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0406a7d024d4be2da897d36d",
+        "title": "填空题：代数式表示的实际意义",
+        "display_text": "如图，周长为![](https://ali-cdn.actwise.xyz/images/mirrors/64753e51033331766b739bc34c7c56cb8aac9f7d4ca9903d7b65a491d933a942.png)的长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)，其顶点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)在数轴上，且点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)对应的数为![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/0ac31af74f38544064f6985f6c7f7d09accc1a6fdd32815ae29107a4e5f08472.png)，若将长方形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)沿着数轴向右做无滑动的翻滚，经过![](https://ali-cdn.actwise.xyz/images/mirrors/f0ed1ab6aa9870ed73134dd547d9f3a17b7457f013ce17c0a21fec205dca0b46.png)次翻滚后到达数轴上的点![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/0934cee36f81a8b9a1c7bf696fc2aecef79f734911aff7ee935a44b64369a689.png)点所对应的数为______．![](https://ali-cdn.actwise.xyz/images/mirrors/a602e9a73ceefa797a2f57ee3739d6f316ac3e3fa100dcafe6c2369690de690a.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "代数式表示的实际意义",
+            "数轴上的规律探究",
+            "利用数轴比较有理数的大小"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·江苏镇江·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      },
+      {
+        "id": "k12q_0422cea045c9441a09cbe89e",
+        "title": "填空题：用代数式表示数、图形的规律",
+        "display_text": "根据下面四幅图的规律，第7幅图中有个__________●，__________个△．![](https://ali-cdn.actwise.xyz/images/mirrors/6e1dc63dbe3777afd7aacc90f18a7f67a6976651c71a821aa4f97b0efba810f1.png)",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "用代数式表示数、图形的规律"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2024
+        },
+        "evidence": {
+          "source": "24-25七年级上·四川成都·开学考试"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T12:18:03Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2024,
+      "mode": "rds",
+      "normalized_terms": [
+        "代数式表示的实际意义",
+        "用代数式表示数、图形的规律"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "利润",
+        "成本",
+        "售价",
+        "代数式表示"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

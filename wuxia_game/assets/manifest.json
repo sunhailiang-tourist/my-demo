@@ -1,0 +1,29 @@
+{
+  "note": "只改 PNG，不要改文件名。逻辑全看这些路径。可用同名立绘/场景整张替换。",
+  "virtual": { "w": 1600, "h": 900 },
+  "bg": {
+    "title": "bg/title.png",
+    "gender": "bg/gender.png",
+    "grab": "bg/grab.png",
+    "yard": "bg/yard.png",
+    "fight": "bg/fight.png"
+  },
+  "char": {
+    "male": "char/male.png",
+    "female": "char/female.png",
+    "baby": "char/baby.png",
+    "child_male": "char/child_male.png",
+    "child_female": "char/child_female.png",
+    "mother": "char/mother.png",
+    "bully": "char/bully.png",
+    "bandit": "char/bandit.png"
+  },
+  "item": {
+    "farm": "item/farm.png",
+    "money": "item/money.png",
+    "book": "item/book.png",
+    "office": "item/office.png",
+    "martial": "item/martial.png",
+    "fate": "item/fate.png"
+  }
+}

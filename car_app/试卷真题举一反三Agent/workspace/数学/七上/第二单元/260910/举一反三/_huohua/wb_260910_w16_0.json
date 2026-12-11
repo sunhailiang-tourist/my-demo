@@ -1,0 +1,477 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2023
+    },
+    "query": "七年级 已知a-b c+d 求代数式的值",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-c508aeacefa593407d28303995ea99dc",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_0f79e5df39ece0510763e01d",
+        "title": "解答题：计算单项式乘多项式及求值",
+        "display_text": "（1）先化简，再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/bd053ecdc5f00535b1d52e9c3cce536f0140244eabb884bb83a01f177053cb92.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/80574bcae4b3d1a7fe8e5296693f1662b518aa03a16f975199760c1c8722fc8c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/ee7df56959333ae7dc662f460ce47428584c08ac1b69dc9eb2976962ffb2c28d.png)．\n（2）若![](https://ali-cdn.actwise.xyz/images/mirrors/631c163e74b85a4f81c5a475b99947d125195418911b7613911e5cc08ec0b9f0.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/118230d0dd6d234d2038b85cf4ee3254e78a4e81edfa9907970b2e779ad1948b.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/0e6555203dd9e1e81e8c48f195013bc9fd36cff3e1844e76faa920dd034c1d32.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "计算单项式乘多项式及求值",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "通过对完全平方公式变形求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·广西贵港·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0fd2a5e4404bee25b7023299",
+        "title": "解答题：已知字母的值 ，求代数式的值",
+        "display_text": "（1）先化简，再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/92adaa20de7f1405ec305e65192586e80252bd9e09aeb704084163f302655113.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/f1aa50c66f1c4984983c33a407fa678ae184b5b097e2b97ebcbbffacec9a9bfd.png)．\n（2）已知![](https://ali-cdn.actwise.xyz/images/mirrors/e4ff6afee7654fdf59b5f35518c03aa730a42d83f6896ff591326000b9a7222e.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/7b45760dc45bfe51d056096443b30be25b2c3e378ac0f51de6ab29ab82d70c70.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/cf362effddb1530b8c8de5ca449353be392b89add736576ac881ddffc8e33dbd.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "整式的混合运算",
+            "运用完全平方公式进行运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·浙江杭州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_1478bc13859606e3e5152ee9",
+        "title": "解答题：有理数的乘方运算",
+        "display_text": "观察下面的三行单项式：\nx，![](https://ali-cdn.actwise.xyz/images/mirrors/c38c6d299031e265aaf86dc81aaee11ee3a70becc6c17cb1b673a8cee76455f5.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/eb4ff54b09556e88e0be405d3108fa1e326b3e3686138d6fb08015062bbcc188.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/3a37d8d271e40454b76dcfb426e4568d929f497f647b0aeca92de845409ed2d9.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/bacde952c90dd630e3428e83bda82bab6efb28f8f41909d0e81e4a48c29ecfe7.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/4897697bf56cd9d27db476b609c421bd5f796a80f36da4c9954fdcd2ee74344f.png)…\n![](https://ali-cdn.actwise.xyz/images/mirrors/46e12013a7b3c95367e7539aaa8181d3856a40c088558feb6bcef21a0fe074ff.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/c5aaac423e39293f8545d540b988bcbd303b6265d1db13fc6794d0b5998a901d.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/40c41558d257e95efee1f0bdcee80d059954a3e99724b1f7117f8f157c1155b7.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/3fda9b5a0985307c0981631523f483cf9ea6edfadc48c739686b604b2637b9ce.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/f4b5e3530686afd0abf285854b445237aba917c9a1266aa000d2372ea54a2474.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/ef7261a60b2021ff29c581389c2f6c68846a17209a6572b2e065b8e694a07051.png)…\n![](https://ali-cdn.actwise.xyz/images/mirrors/c38c6d299031e265aaf86dc81aaee11ee3a70becc6c17cb1b673a8cee76455f5.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/031ffe2cc0f80d3602c5c7c20ee6ca7d95dde2140ad8d3939dd6cff3de3e3fd3.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/a70faa55f68b989eb45d01b229ac489e9e200a4701c37a90136049ad0555ac90.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/68c30ace1111d969294429250b4e513f52e3583af34d57dede0e5f55d4a33526.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/904230fc8bc5ba4768b3f4e4216d720e30215b76e0372ad070636fe5875920d2.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/ad91c4f2c1f38a4289e65875e1fc050518b9cce96196df191f887da3e7926812.png)…\n(1)第一行第8个单项式为__________；\n(2)第二行第n个单项式为__________；\n(3)第三行第11个单项式为__________；\n(4)取每行的第9个单项式，令这三个单项式的和为A，计算当![](https://ali-cdn.actwise.xyz/images/mirrors/d17b858d0caeda45610ecc01d3de001ed90fb38c1c11605a9ad9d9787d4e7147.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/8a843dfc68e396bec242391b7f3a91d478a8c780f8713d7c9801fe1ef79316f9.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "有理数的乘方运算",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "单项式规律题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·湖北武汉·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_148d7206e45682efd9109835",
+        "title": "解答题：列代数式",
+        "display_text": "两个边长分别为a和b的正方形按如图1放置，记未叠合部分（阴影）的面积为![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)．在图1大正方形的右下角再摆放一个边长为b的小正方形（如图2），记两个小正方形叠合部分（阴影）的面积![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/19167c177a2adbca6c169714199cdfa48b5a4cd632f6453a06ec1fc6f59a372a.png)\n(1)用含a，b的代数式分别表示![](https://ali-cdn.actwise.xyz/images/mirrors/6db1bae4c77be220716daef9bc27c285233f07d05d02243ebb0f6e267c816639.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/da2dce96f0c4530cd763cf7200f5d6fa796c36f47ee6175df821be3e5d5b45c9.png)．\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/fe480f378c340660d01fcfd2e6703bac2ec3f6dcf0e87a0a6a99f9d8377d3778.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/41f0958fbd37c45a9af807f60485d851e3bde67f5fc253bdf37aa3f23c0adac7.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/17e4516d297f0d2aaa6703ce94ae536b9a07bfc3088f4b1f5f980d0fe143cb50.png)的值．\n(3)若![](https://ali-cdn.actwise.xyz/images/mirrors/58447ce46bfe7143d6ec1fa0e00c5145243f1eb2f498b2d095c92a7dfb067c2f.png)，求图3中阴影部分的面积![](https://ali-cdn.actwise.xyz/images/mirrors/f1da307acc22a803878dd846a20ea69a75e9fecd36e6fb953972731341156c33.png)．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "列代数式",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·浙江杭州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_168b835a1e5d5056e9fde651",
+        "title": "填空题：已知字母的值 ，求代数式的值",
+        "display_text": "已知当![](https://ali-cdn.actwise.xyz/images/mirrors/22b0767e0226c0fea0b43ed276adb04af2fa2aaf2a01695fbe9484843949c5c4.png)时，代数式![](https://ali-cdn.actwise.xyz/images/mirrors/d4e349f153f8908fbf5e717006f7ac405cebff2181ffff3ea52ef3a00c810df4.png)的值为12，则当![](https://ali-cdn.actwise.xyz/images/mirrors/80574bcae4b3d1a7fe8e5296693f1662b518aa03a16f975199760c1c8722fc8c.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/d4e349f153f8908fbf5e717006f7ac405cebff2181ffff3ea52ef3a00c810df4.png)的值为__________．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24八年级下·重庆·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_1709ae0310953cda48c2affa",
+        "title": "解答题：已知字母的值 ，求代数式的值",
+        "display_text": "求值：\n(1)![](https://ali-cdn.actwise.xyz/images/mirrors/5e282a8f8cf565fcc904a7762419bd3b11499d8e6c369b02b599dd735df5ebca.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/d12a903f97c4dd230aad503c4af5a89bf47f3bb089d60d2e503a280fc9f802b0.png)．\n(2)已知![](https://ali-cdn.actwise.xyz/images/mirrors/ecc12247503d2e0b7e81401c47f371b523a4dc8f00bc099eea3e8131122b9d06.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e44224319cbcbbcb7cbd12a9f6e4e9c7ed99580365635788ad693ea732bca266.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/b65a16735dfc92223bfb3b517489bd1b630c591fef274ec687be55b46d83c865.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "整式的加减中的化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·浙江金华·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_1e85a915145abd265a20155e",
+        "title": "选择题：已知字母的值 ，求代数式的值",
+        "display_text": "当![](https://ali-cdn.actwise.xyz/images/mirrors/f12eec77077f4e7e6ef51fcb23e84fa5ad3a54ebb360c22c418ee966cb4e1c96.png)时，代数式![](https://ali-cdn.actwise.xyz/images/mirrors/fbbf6c3342b1b35571dcb9d1182929d6dd0b59e6e1c1709042fad1ef79275ebd.png)的值为2024，则当![](https://ali-cdn.actwise.xyz/images/mirrors/d28a541143b8b1d8336285aafb833e3c7d7e9132d34f0cef4adac1e56cacabed.png)时，代数式![](https://ali-cdn.actwise.xyz/images/mirrors/fbbf6c3342b1b35571dcb9d1182929d6dd0b59e6e1c1709042fad1ef79275ebd.png)的值为（　　）A．2022B．![](https://ali-cdn.actwise.xyz/images/mirrors/2a0177110103a3f48ecd6091022f7be2b7d43ad132661ac17020c680f5a1a90f.png)C．2021D．![](https://ali-cdn.actwise.xyz/images/mirrors/faa66b897b86dddc0d0ed8eb41bea4ff482240186e7e40bddb643ac64b67306b.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河北石家庄·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_1fd3ccd6342ec91c486b30eb",
+        "title": "解答题：已知字母的值 ，求代数式的值",
+        "display_text": "先化简，再求值：\n(1)![](https://ali-cdn.actwise.xyz/images/mirrors/a08bba23bb1e9a2e7e1041e1ee96b50a660f4649e9ef376d76fae442520f3f89.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/ab07876d08a9f7b91fd5c8b28da572c09eb245e760d5d4591b56cd95339d6816.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/80e65c9e24e2f76be2681c8f37b46109a4aa7b85d4c5acab8b03435e71e0b11f.png)．\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/1d5942631d3f6186ba894cda7afe20acbc2a6a99f952a697557212fe9c64ccaa.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/14ee6d18400e7a7c692636b48a95140e6415ff4a1fc427afe977bcddc6246c71.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "整式的加减中的化简求值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·北京西城·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_21db317a845b5a4f1611c1c6",
+        "title": "解答题：计算多项式乘多项式",
+        "display_text": "一个长方形的长、宽分别为![](https://ali-cdn.actwise.xyz/images/mirrors/9f9000bc5daa3ef9f8bd63fa590eef0e6a60e6e35674715bcf0edc9b77b08687.png)，如果将长方形的长和宽分别增加![](https://ali-cdn.actwise.xyz/images/mirrors/53aa3bf803670dee1b6c09a602e6231a7636ecd44ac87b25e23089568066acb2.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/1139a13be42dfd370d3e0d140d6b04ff876436131e9a145887fc8468f6ecbf22.png)．\n(1)新长方形的面积比原长方形的面积增加了多少？\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/9c0a01800cad75b043567988bdbce896428d322838eb8bf42272e881030dd8b3.png)，求长方形增加的面积．\n(3)如果新长方形的面积是原长方形面积的2倍，求![](https://ali-cdn.actwise.xyz/images/mirrors/fc480fe6530920a31a24f4769dff49e1c3fea63f1cfcea3b37f8c51cf0a604e9.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "计算多项式乘多项式",
+            "多项式乘多项式与图形面积",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·浙江金华·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_2b8a33f1a0e76ab7b73bc665",
+        "title": "解答题：列代数式",
+        "display_text": "“双减”政策减轻了学生的课业负担，学校里的社团活动更加受到学生们的青睐．为满足学生课外活动需要，学校决定添置一批某品牌的足球和跳绳．已知足球每个定价为80元，跳绳每条定价为20元．现有![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)两家网店提供包邮服务，并提出了各自的优惠方案．具体如下：\n![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)网店：足球和跳绳都按定价的90%付款．\n![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)网店：买一个足球送一条跳绳．\n已知该校计划从上述网店中购买足球50个，跳绳x条![](https://ali-cdn.actwise.xyz/images/mirrors/db89a6384d052dcf43bc139d2e8d7aadf2b814a648f74cb8a7c3d2db4b6dcf72.png)．\n(1)求在![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)网店、![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)网店购买各付款多少元；（只能选择一家购买，用含x的式子表示）\n(2)若只选择一家网店购买，当![](https://ali-cdn.actwise.xyz/images/mirrors/bd361809e9fe807f8fc82ff90a70e13627e812823f811d0bde4a09a316bb7e30.png)时，通过计算说明学校选哪家较合算；\n(3)当![](https://ali-cdn.actwise.xyz/images/mirrors/bd361809e9fe807f8fc82ff90a70e13627e812823f811d0bde4a09a316bb7e30.png)时，你能给出一种更为省钱的方法吗？试写出你的购买方法和所需费用．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "列代数式",
+            "已知字母的值 ，求代数式的值",
+            "有理数四则混合运算",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河南新乡·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_307e0a1471d29fe5981c6290",
+        "title": "解答题：已知字母的值 ，求代数式的值",
+        "display_text": "已知 ![](https://ali-cdn.actwise.xyz/images/mirrors/2c765782ab0a46495498a9384123fc309dcecc216a3c07ab062ee3bb527b3fa4.png)．\n(1)若m的倒数等于它本身，且![](https://ali-cdn.actwise.xyz/images/mirrors/58f8e1cb523e65f3995c6026ad43e97e88fcbfe3a74c612e766aab2972b10d8b.png)，求当![](https://ali-cdn.actwise.xyz/images/mirrors/365014311f0ed1db0a1df272150c380b319ab3f3cddbc24f4a1318183824fb97.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/a33fb6ec7075286ec0cae905698a01b8b272b266e2502b90471dba683da55aad.png)的值；\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/a33fb6ec7075286ec0cae905698a01b8b272b266e2502b90471dba683da55aad.png)的结果中不含一次项和常数项，求![](https://ali-cdn.actwise.xyz/images/mirrors/74091b6518a66316c5ad90530d0e9039e826c17fb5899a89b599c61934fb9577.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "整式的加减运算",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·湖北黄冈·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_318595656207f4b4a22e2f14",
+        "title": "解答题：已知字母的值 ，求代数式的值",
+        "display_text": "（1）已知![](https://ali-cdn.actwise.xyz/images/mirrors/f6b536d1ae1cd455ace1f6417fd7df558de1f373a88024d2a87bf863376ac313.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/552e99410b0894d8acf8011a28da0e38fd328337f63c325f4515849df50e1b9e.png)   ，![](https://ali-cdn.actwise.xyz/images/mirrors/fd4f5dda514a925a40da71260598f016318b5e1348d91348a4ea1b3989b3c8a2.png)   ．\n（2）已知![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)互为相反数，![](https://ali-cdn.actwise.xyz/images/mirrors/572931d094c8c357798e57070ebf50e7919dafc10ed369319c0e8ef263981d42.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/4fc438a78145ab934f8183884f4fd8f48636d69a90ba3f5dea00c4b42c9d9208.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "绝对值非负性"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·湖南长沙·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_32635985059629ecde04b9e9",
+        "title": "解答题：倒数",
+        "display_text": "求下列各式的值．\n(1)已知![](https://ali-cdn.actwise.xyz/images/mirrors/d4f8b0cb36fd4d54d190022756994dd58f7c2503b2254003eea5c9c935f5fc7c.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/c034beff8af63bb2ee751644395f61697014e4118622e40ab5f8f74afa31ec07.png)，且m，n异号，求![](https://ali-cdn.actwise.xyz/images/mirrors/6a398cb6560ff05cf3403e4c3916191c915244b655fab68843265158fd3bcdfc.png)的值；\n(2)若a与b互为相反数，c与d互为倒数，x的绝对值等于5，且![](https://ali-cdn.actwise.xyz/images/mirrors/aa7cc4df804608e5bb6fd916a04c8df7e2ac1b7ebbcb9ef54858f2cfd0aad917.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/473b6ac79dc99eac7a6a7d647ca70eb702374a5e362b9ca8ae801f59ce6fb8b7.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "倒数",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "相反数的定义",
+            "绝对值的几何意义"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·广东惠州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_34a0acad39a2abef67018ff8",
+        "title": "填空题：已知字母的值 ，求代数式的值",
+        "display_text": "数学上把关于x的代数式用记号![](https://ali-cdn.actwise.xyz/images/mirrors/7f6692edb0490f5c2b4aef30105e0d52c9ee90d93362d56fb132b8a20701ee54.png)来表示。当![](https://ali-cdn.actwise.xyz/images/mirrors/a80de40aa226e021b5a8e6f937a27cde21009246121936da4734afc99e3fcd93.png)时，代数式的值用![](https://ali-cdn.actwise.xyz/images/mirrors/d3dd21cc4636a115022be33ad9d62c1d6accb67e0ca419c0f97bf764d38e5df3.png)表示。例如代数式![](https://ali-cdn.actwise.xyz/images/mirrors/cb29d7ed7858f78618352abc3180b899415bcf3b81312b5e29be5f7b2760892e.png)，当![](https://ali-cdn.actwise.xyz/images/mirrors/273965afd9647b821d7af3880bfa5f225d0f1103a0bf89182e6866a69998ab3f.png)时，代数式的值为![](https://ali-cdn.actwise.xyz/images/mirrors/7dddbd0928a28c43a71af8273594fa3eb5cbb9802c6eb627d6f93a61bab21ccd.png)．已知代数式![](https://ali-cdn.actwise.xyz/images/mirrors/2cfb19d6d0fc4a5cd5982fddacb4e13b8adaf161c7e815d2375dd7de2e4d6baa.png)，若![](https://ali-cdn.actwise.xyz/images/mirrors/6521a8a32583dcdf42d4c6e1739b7a54d71b862717f2c4f0aafe884e098238ca.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/a6219f2e2154322c53d583fb344ec424f853d3896e5595cc2f376f2206fa1a08.png)的值为______．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "添括号"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·江苏苏州·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_36d1e411782c9b2dcf827017",
+        "title": "选择题：已知字母的值 ，求代数式的值",
+        "display_text": "已知当![](https://ali-cdn.actwise.xyz/images/mirrors/365014311f0ed1db0a1df272150c380b319ab3f3cddbc24f4a1318183824fb97.png)时，代数式![](https://ali-cdn.actwise.xyz/images/mirrors/4b8f1b7840eff688a53e36aa65607f28727cfbd697d32d971fd349b87c5e7c08.png)的值是5，则当![](https://ali-cdn.actwise.xyz/images/mirrors/33dcc9a216e5641bb5dff8e38b66c7566e642759588527dc04f2e3d6ccecffe9.png)时，这个代数式![](https://ali-cdn.actwise.xyz/images/mirrors/4b8f1b7840eff688a53e36aa65607f28727cfbd697d32d971fd349b87c5e7c08.png)的值是（　　）A．![](https://ali-cdn.actwise.xyz/images/mirrors/d045190b2a1985c87c3c07abc9001dbf1cc0ee1a1472d61308ad279dd4e4af46.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/dd83d25e8af03c8aa9e5fe50873dfde384bba33ccc096385b10fac6e8059b573.png)C．3D．![](https://ali-cdn.actwise.xyz/images/mirrors/18e5b8bba4b161f78657b03b3bd612f4764d0c99d0ebeeb5d11b8a3221b8445d.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·宁夏银川·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_373232471b35aa8ed1090884",
+        "title": "解答题：列代数式",
+        "display_text": "近年来，某地全面实行新型农村合作医疗，得到了广大农民的积极响应，很多农民看病贵、看病难的问题在合作医疗中得到了缓解．参加医保的农民可在规定的医院就医并按规定标准报销部分医疗费用，表一是医疗费用分段报销的标准；表二是甲、乙、丙三位农民今年原本应付的医疗费和按标准报销的总金额．\n表一医疗费用范围\n门诊费\n住院费（元![](https://ali-cdn.actwise.xyz/images/mirrors/182e33f24d764a926d0e7a44b137d16f62dd673399795c7714a82e1ac4c42384.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/ccb9cbdf7c6418f75d6b41a5e107aedf9402601376669fa56de55455aae83505.png)的部分\n![](https://ali-cdn.actwise.xyz/images/mirrors/199493560ffb3433b1ba72599ac0045db543be5fc23fc7f6ad19fd50cd7e246d.png)的部分\n20000以上的部分\n报销比例\n![](https://ali-cdn.actwise.xyz/images/mirrors/52e304042d42346e934ddb37c20e38faac6df904dd271cb7ef5bffd4f70f4404.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/afb962fce194ac0d9821815ec6901036315b8294f7d9a545bf86a6118ef587c2.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/30b9c2b638496ef5b00de3368771826853ed366d1161fb4446fb1c48c79e381b.png)\n![](https://ali-cdn.actwise.xyz/images/mirrors/5ecd77ca2bcd6e235ef09e9bbd9461925deb20d0857edd8050714c5748935bae.png)\n表二\n原本应付的门诊费\n原本应付的住院费\n报销的总金额\n甲\n![](https://ali-cdn.actwise.xyz/images/mirrors/64486e9897ffafc5a4e348ee80dfbe986106842ff8c2fc1912d5f3175a2f3cf1.png)元\n![](https://ali-cdn.actwise.xyz/images/mirrors/49492b21cab505b508a58c5574aefb60779f7733ab81641f74a6ba13e97b9e21.png)元\n![](https://ali-cdn.actwise.xyz/images/mirrors/7ca074b1e84280053be0bed2b8b59436ca797aaeee498086d06ebdc241941a0d.png)元\n乙\n![](https://ali-cdn.actwise.xyz/images/mirrors/40c433776dfa093f5c67ad042ae2a3db16c6cdb69a939ef89dede0f1ae876ef4.png)元\n![](https://ali-cdn.actwise.xyz/images/mirrors/060739264cefd0b8bb125b7db7f09a65098b88366a1ac35550b60b7785e260e3.png)元\n![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)元\n丙\n![](https://ali-cdn.actwise.xyz/images/mirrors/9eac0c7cf8a1c7e294c400a9db71c0fd1b418e3aae494dcdb5717dbcb4ed7cc4.png)元\n![](https://ali-cdn.actwise.xyz/images/mirrors/1a790eaaf37f845c4470ad5e223cb06bcafa8831b86fe1b275a71a8ab8fa6c85.png)元\n![](https://ali-cdn.actwise.xyz/images/mirrors/e15515aaae8f51f3744b5a172f6fbda7fcddd9a6dd83537255adfa8a164f4a73.png)元\n注明：①个人承担的总费用![](https://ali-cdn.actwise.xyz/images/mirrors/f0874726a3eec1b60320b76d8112551d0ebbc31b1e047de75f9ff3c00c5e2107.png)原本应付的医疗费![](https://ali-cdn.actwise.xyz/images/mirrors/63e757de31ebde6288c6468568609c386bd2eaf1917a675847e698145576f497.png)按标准报销的总金额；②报销的总金额![](https://ali-cdn.actwise.xyz/images/mirrors/f0874726a3eec1b60320b76d8112551d0ebbc31b1e047de75f9ff3c00c5e2107.png)门诊费的报销金额![](https://ali-cdn.actwise.xyz/images/mirrors/50f5cb63468b4396e282f4168afe95cc61b19260e7f998baaa53c0e7bb1251e8.png)住院费的报销金额．请根据上述信息，解答下列问题：\n(1)填空：![](https://ali-cdn.actwise.xyz/images/mirrors/7e8c77b41c7ea5074a211c950c037fe2e5af9f2c9719d5d0c2bb7fedd81a6d37.png)　　，![](https://ali-cdn.actwise.xyz/images/mirrors/3b0cc98b6ee06b812f55fdb4ab00fe79e093cf37e83a71ce0462ce80a6b8e31c.png)　　；\n(2)由表二根据丙报销的总金额，求![](https://ali-cdn.actwise.xyz/images/mirrors/3ee11db68747e7a85f2518afad197a2758f83f342b909af38d7f757f3a8de552.png)的值；\n(3)如果用![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)元表示某人原本应付的门诊费，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)元表示他原本应付的住院费且![](https://ali-cdn.actwise.xyz/images/mirrors/167b5a8747f8d4ebb564fe2da35214ab9e770221c199b85e5bb823ee7a87f0ba.png)，求他个人承担的总费用是多少元？（用含![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的代数式表示）",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "列代数式",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·浙江杭州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_38d92e8b3eb75b11ef1075cc",
+        "title": "解答题：已知字母的值 ，求代数式的值",
+        "display_text": "（1）先化简，再求值：![](https://ali-cdn.actwise.xyz/images/mirrors/38b994f10be0cef481f0ee29bd456bfe9575993b3da7a87e572f21ba01ad6384.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/365014311f0ed1db0a1df272150c380b319ab3f3cddbc24f4a1318183824fb97.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/a35d409c53f5a5883009a35b1d8ce322392d0e1b61e46edef743268d04c58565.png)．\n（2）已知![](https://ali-cdn.actwise.xyz/images/mirrors/17bb58b21778284c65bfaf558e529a3612b52287edecb865d920332d7b2fed6a.png)，求代数式![](https://ali-cdn.actwise.xyz/images/mirrors/1d1c99546fa76ca802c2947df9243fc263b75b2c17722324e32df8d2b0be3984.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "整式的混合运算",
+            "运用完全平方公式进行运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·山东济南·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_39bd3f6b3ab5a88745ffcaf9",
+        "title": "解答题：倒数",
+        "display_text": "分别求下列代数式的值：\n(1)当![](https://ali-cdn.actwise.xyz/images/mirrors/4d85ae4dc4c5510a28ce65348fccb45b687a15b9f0015cb1e689f1d2f9c1a2b2.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/fb99cd026a4e8acc1d724c1bed70456f203d76f7762e359c46116b310d7fad2f.png)时，求代数式![](https://ali-cdn.actwise.xyz/images/mirrors/34cfc7cb23c7759965e21e63efc1c7786c1a7c53d1ba6f736ce7a4e53ed01a93.png)的值；\n(2)已知![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)互为倒数，![](https://ali-cdn.actwise.xyz/images/mirrors/3ee11db68747e7a85f2518afad197a2758f83f342b909af38d7f757f3a8de552.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/d8cf5c8e9b4c532d11f6052998773c3f5ffac2fb5de0d470e884c869ec31f465.png)互为相反数，且![](https://ali-cdn.actwise.xyz/images/mirrors/6ffd3b82caf02d011e71b6c234902556b3d2413ff32ed327af81c267afad068f.png)是最大的负整数，求代数式![](https://ali-cdn.actwise.xyz/images/mirrors/0205ddf6e633ef29dafccc508c76677dc36236535d78b39f90799bf9b3b3d336.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "倒数",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "含乘方的有理数混合运算",
+            "有理数的分类",
+            "相反数的定义"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·福建泉州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_3ab502ceeb2227b82e7344c6",
+        "title": "填空题：已知字母的值 ，求代数式的值",
+        "display_text": "当![](https://ali-cdn.actwise.xyz/images/mirrors/f12eec77077f4e7e6ef51fcb23e84fa5ad3a54ebb360c22c418ee966cb4e1c96.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/7dc90e0054b4c5f57b611f45a382eb75ebd409f11b1c3a228344b032664d0f00.png)的值是![](https://ali-cdn.actwise.xyz/images/mirrors/9ef0e77537bc36882d10c7790b4b491ec223e2e960953bd48bf47129d69d41c8.png)；当![](https://ali-cdn.actwise.xyz/images/mirrors/d28a541143b8b1d8336285aafb833e3c7d7e9132d34f0cef4adac1e56cacabed.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/7dc90e0054b4c5f57b611f45a382eb75ebd409f11b1c3a228344b032664d0f00.png)的值_____",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·湖南长沙·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_3f4bdcc231e3f3ec53bf55bb",
+        "title": "解答题：列代数式",
+        "display_text": "已知![](https://ali-cdn.actwise.xyz/images/mirrors/738b2a414d904b539719c5f1ac5fb55fbeaf91d876ebc167da3a7430302c657b.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2ddb5b2470602ff133926f5e3e7e76e3e60f1b4a170a162e25cb34e23fc16b72.png)．\n(1)若![](https://ali-cdn.actwise.xyz/images/mirrors/21f9e78af374685577d841cc9b52bd0bfd6574415709a91dc2c400ae12bee4f7.png)，请用含x的代数式表示y．\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/cb66f684fd4e5eb25af84a00ea0ec15f0a65e7b1f597590d853039b378675f8f.png)，求![](https://ali-cdn.actwise.xyz/images/mirrors/6403612929a824a39c2939f8ea93b2b003ee556b510f030687d3e97d76a1948d.png)的值．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "列代数式",
+            "计算单项式除以单项式",
+            "已知字母的值 ，求代数式的值",
+            "已知式子的值，求代数式的值",
+            "整式的混合运算",
+            "运用完全平方公式进行运算"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·浙江杭州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2023,
+      "mode": "rds",
+      "normalized_terms": [
+        "已知字母的值 ，求代数式的值",
+        "已知式子的值，求代数式的值"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "已知a-b",
+        "c+d",
+        "求代数式的值"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

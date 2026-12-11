@@ -1,0 +1,112 @@
+{
+  "id": "wb_EXAMPLE_001",
+  "created_at": "2026-09-01T12:00:00+08:00",
+  "updated_at": "2026-09-01T12:00:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "textbook": "苏科版",
+  "core_points": ["示例考点"],
+  "knowledge_path": "数与代数>示例",
+  "difficulty": 3,
+  "syllabus_align": ["方程"],
+  "type_analysis": {
+    "core_points": "示例考点（可写一句话概括此类题型）",
+    "is_zhongkao_high_freq": true,
+    "zhongkao_note": "江苏中考选择题/填空几乎每年必考（示例说明）"
+  },
+  "exam_tags": {
+    "is_zhongkao_real": false,
+    "region": "江苏",
+    "year": null,
+    "paper": "",
+    "source_cite": ""
+  },
+  "source": {
+    "stem": "（示例原错题题干）",
+    "answer": "（示例答案）",
+    "solution": "（示例解析）",
+    "ocr_text": "",
+    "image_refs": ["example.jpg"]
+  },
+  "error_meta": {
+    "error_type": "概念",
+    "my_wrong_answer": "",
+    "note": ""
+  },
+  "variants": [
+    {
+      "index": 1,
+      "stem": "变式1题干",
+      "answer": "变式1答案",
+      "solution": "变式1思路",
+      "difficulty": 3,
+      "core_points": ["示例考点"],
+      "similarity_to_source": "同型",
+      "origin": "huohua",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 2,
+      "stem": "变式2题干",
+      "answer": "变式2答案",
+      "solution": "变式2思路",
+      "difficulty": 4,
+      "core_points": ["示例考点"],
+      "similarity_to_source": "同考点拔高",
+      "origin": "web",
+      "exam_tags": {
+        "is_zhongkao_real": true,
+        "region": "南京",
+        "year": 2023,
+        "paper": "中考",
+        "source_cite": "2023·南京中考"
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 3,
+      "stem": "变式3题干",
+      "answer": "变式3答案",
+      "solution": "变式3思路",
+      "difficulty": 3,
+      "core_points": ["示例考点"],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    }
+  ],
+  "review": {
+    "mastered": false,
+    "review_count": 0,
+    "next_review_at": null,
+    "last_result": null
+  },
+  "verify": {
+    "rounds": 3,
+    "passed": true,
+    "checked_at": "2026-09-01T12:00:00+08:00",
+    "notes": "三轮验算通过（示例）"
+  },
+  "pdf_paths": {
+    "questions": "",
+    "answers": "",
+    "solutions": ""
+  },
+  "status": "active"
+}

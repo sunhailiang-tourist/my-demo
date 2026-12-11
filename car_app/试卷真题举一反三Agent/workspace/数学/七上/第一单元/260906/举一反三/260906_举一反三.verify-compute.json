@@ -1,0 +1,690 @@
+{
+  "wb_260906_q07:source": {
+    "canonical": "(1)7；(2)-5,-4,-3,-2,-1,0,1,2；(3)有，最小值3；(4)有，最小值7，此时x=-2",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(5-(-2))",
+        "expect": 7
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "abs(3-6)",
+        "expect": 3
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(-2+4)+abs(-2+2)+abs(-2-3)",
+        "expect": 7
+      }
+    ]
+  },
+  "wb_260906_q07:variant:1": {
+    "canonical": "(1)8；(2)-3,-2,-1,0,1,2,3,4,5；(3)8；(4)最小值7，x=0",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs((-3)-5)",
+        "expect": 8
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "abs(1-9)",
+        "expect": 8
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(0+2)+abs(0)+abs(0-5)",
+        "expect": 7
+      }
+    ]
+  },
+  "wb_260906_q07:variant:2": {
+    "canonical": "(1)-7≤x≤3；(2)最小值8，x=4；(3)最小值8",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr_true",
+        "expr": "abs(-7+6)+abs(-7-2)==10 and abs(3+6)+abs(3-2)==10",
+        "expect": true
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "abs(4+1)+abs(4-4)+abs(4-7)",
+        "expect": 8
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(-1-(-5))+(6-2)",
+        "expect": 8
+      }
+    ]
+  },
+  "wb_260906_q07:variant:3": {
+    "canonical": "(1)9；(2)8；(3)不存在，因为|-4-8|=12>6",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(1+4)+abs(1-1)+abs(1-5)",
+        "expect": 9
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(1-(-4))+(8-5)",
+        "expect": 8
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(-4-8)",
+        "expect": 12
+      }
+    ]
+  },
+  "wb_260906_q14:source": {
+    "canonical": "4或0或-4或-8",
+    "checks": [
+      {
+        "round": 1,
+        "type": "list_stats",
+        "values": [
+          4,
+          0,
+          -4,
+          -8
+        ],
+        "op": "sum",
+        "expect": -8
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "abs(2-(-2))==4 and abs(4-2)==2 and abs(0-2)==2",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "abs(-6-(-2))==4 and abs(-4-(-6))==2 and abs(-8-(-6))==2",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q14:variant:1": {
+    "canonical": "7或1或-3或-9",
+    "checks": [
+      {
+        "round": 1,
+        "type": "list_stats",
+        "values": [
+          7,
+          1,
+          -3,
+          -9
+        ],
+        "op": "sum",
+        "expect": -4
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "abs(4-(-1))==5 and abs(7-4)==3 and abs(1-4)==3",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "abs(-6-(-1))==5 and abs(-3-(-6))==3 and abs(-9-(-6))==3",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q14:variant:2": {
+    "canonical": "(1)7,-1,-5,-13；(2)7或-13",
+    "checks": [
+      {
+        "round": 1,
+        "type": "list_stats",
+        "values": [
+          7,
+          -1,
+          -5,
+          -13
+        ],
+        "op": "sum",
+        "expect": -12
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "abs(7-(-3))==10 and abs(-13-(-3))==10",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "abs(3-(-3))==6 and abs(7-3)==4",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q14:variant:3": {
+    "canonical": "(1)-4；(2)1或7",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "7+1+(-3)+(-9)",
+        "expect": -4
+      },
+      {
+        "round": 2,
+        "type": "list_stats",
+        "values": [
+          7,
+          1,
+          -3,
+          -9
+        ],
+        "op": "sum",
+        "expect": -4
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "1>(-1) and 7>(-1) and (-3)<(-1)",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q20:source": {
+    "canonical": "11或-11",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "4-9+(-6)",
+        "expect": -11
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-4-(-9)+6",
+        "expect": 11
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "(4*9)>0 and (9*(-6))<0 and ((-4)*(-9))>0 and ((-9)*6)<0",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q20:variant:1": {
+    "canonical": "-6或6",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "5+(-8)-3",
+        "expect": -6
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-5+8-(-3)",
+        "expect": 6
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "(5*(-8))<0 and (5*3)>0 and ((-5)*8)<0 and ((-5)*(-3))>0",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q20:variant:2": {
+    "canonical": "|a|+|b|-|c|=8；a-b+c=4或-4",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "6+4-2",
+        "expect": 8
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "6-4+2",
+        "expect": 4
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "-6-(-4)+(-2)",
+        "expect": -4
+      }
+    ]
+  },
+  "wb_260906_q20:variant:3": {
+    "canonical": "(1)a与b同号，b与c异号，c与d同号，从而a,b与c,d异号；(2)8或-8",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "3-5+(-7)-(-1)",
+        "expect": -8
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-3-(-5)+7-1",
+        "expect": 8
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "(3*5)>0 and (5*(-7))<0 and ((-7)*(-1))>0",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q24:source": {
+    "canonical": "(1)-19，表示终点站下车19人（清空）；(2)B站与C站之间；(3)108元",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "15+17-4+12-9+6-15+4-7",
+        "expect": 19
+      },
+      {
+        "round": 2,
+        "type": "list_stats",
+        "values": [
+          15,
+          28,
+          31,
+          22,
+          19
+        ],
+        "op": "max",
+        "expect": 31
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(15+17+12+6+4)*2",
+        "expect": 108
+      }
+    ]
+  },
+  "wb_260906_q24:variant:1": {
+    "canonical": "(1)-17，终点下车17人清空；(2)Q与R之间，最多21人；(3)105元",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "12+10-3+8-6+5-9",
+        "expect": 17
+      },
+      {
+        "round": 2,
+        "type": "list_stats",
+        "values": [
+          12,
+          19,
+          21,
+          17
+        ],
+        "op": "max",
+        "expect": 21
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(12+10+8+5)*3",
+        "expect": 105
+      }
+    ]
+  },
+  "wb_260906_q24:variant:2": {
+    "canonical": "(1)东边，4千米；(2)22千米；(3)48元",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "5-3+8-6",
+        "expect": 4
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "5+3+8+6",
+        "expect": 22
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "11+7+17+13",
+        "expect": 48
+      }
+    ]
+  },
+  "wb_260906_q24:variant:3": {
+    "canonical": "(1)-22；(2)C与D之间，29人；(3)145元",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "20+15-8+9-12+11-6+3-10",
+        "expect": 22
+      },
+      {
+        "round": 2,
+        "type": "list_stats",
+        "values": [
+          20,
+          27,
+          24,
+          29,
+          22
+        ],
+        "op": "max",
+        "expect": 29
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(20+15+9+11+3)*25/10",
+        "expect": 145
+      }
+    ]
+  },
+  "wb_260906_q25:source": {
+    "canonical": "(1)50；(2)2475分钟",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "abs(-50)",
+        "expect": 50
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "99*100//2",
+        "expect": 4950
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(99*100//2)//2",
+        "expect": 2475
+      }
+    ]
+  },
+  "wb_260906_q25:variant:1": {
+    "canonical": "(1)-40，距离40；(2)885分钟",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-80//2",
+        "expect": -40
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "59*60//2",
+        "expect": 1770
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(59*60//2)//2",
+        "expect": 885
+      }
+    ]
+  },
+  "wb_260906_q25:variant:2": {
+    "canonical": "22或23",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-1+sum([ (2*i) if i%2==1 else -(2*i) for i in range(1,23)])",
+        "expect": -23
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "-1+sum([ (2*i) if i%2==1 else -(2*i) for i in range(1,24)])",
+        "expect": 23
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "abs(-23)==23 and abs(23)==23",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q25:variant:3": {
+    "canonical": "(1)100；(2)向右跳199步",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2*100-1",
+        "expect": 199
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "sum([-(2*i-1) if i%2==1 else (2*i-1) for i in range(1,101)])",
+        "expect": 100
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "100%2==0 and (2*100-1)==199",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q26:source": {
+    "canonical": "(1)示例：1+2+3+4-5-6-7+8=0；1+2-3-4-5-6+7+8=0（答案不唯一）；(2)当n≡0或3(mod 4)时最小值为0；当n≡1或2(mod 4)时最小值为1",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "1+2+3+4-5-6-7+8",
+        "expect": 0
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "1+2-3-4-5-6+7+8",
+        "expect": 0
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "(8%4 in (0,3)) and (5%4 in (1,2))",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q26:variant:1": {
+    "canonical": "(1)示例：-1-2-3-4-5+6-7-8-9+10+11+12=0；(2)n=15为0；n=16为0",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "-1-2-3-4-5+6-7-8-9+10+11+12",
+        "expect": 0
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "15%4==3 and 16%4==0",
+        "expect": true
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "12*13//2",
+        "expect": 78
+      }
+    ]
+  },
+  "wb_260906_q26:variant:2": {
+    "canonical": "1",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "2022*2023//2 % 2",
+        "expect": 1
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "2022%4",
+        "expect": 2
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "(2022%4 in (1,2))",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q26:variant:3": {
+    "canonical": "(1)n≡0或3(mod4)；(2)最小值1；正部示例{9,8,6}",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "9%4",
+        "expect": 1
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "9+8+6-(1+2+3+4+5+7)",
+        "expect": 1
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(9+8+6-(1+2+3+4+5+7))",
+        "expect": 1
+      }
+    ]
+  },
+  "wb_260906_q28:source": {
+    "canonical": "(1)-2；(2)①不是；②1秒或10秒；(3)-44,-32,-14,-12,-5,-4",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr",
+        "expr": "(-8+4)/2",
+        "expect": -2
+      },
+      {
+        "round": 2,
+        "type": "expr_true",
+        "expr": "abs(0+8)==3*abs(0-4)",
+        "expect": false
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "abs(1+8)==3*abs(1-4) and abs(10+8)==3*abs(10-4)",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q28:variant:1": {
+    "canonical": "(1)0或12；(2)12秒；(3)是",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr_true",
+        "expr": "abs(0+6)==2*abs(0-3) and abs(12+6)==2*abs(12-3)",
+        "expect": true
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "12-0",
+        "expect": 12
+      },
+      {
+        "round": 3,
+        "type": "expr_true",
+        "expr": "abs(0+6)==2*abs(0-3)",
+        "expect": true
+      }
+    ]
+  },
+  "wb_260906_q28:variant:2": {
+    "canonical": "(1)-1或15；(2)4秒；(3)16",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr_true",
+        "expr": "abs(-1+9)==2*abs(-1-3) and abs(15+9)==2*abs(15-3)",
+        "expect": true
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "(-1-(-9))/2",
+        "expect": 4
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "abs(15-(-1))",
+        "expect": 16
+      }
+    ]
+  },
+  "wb_260906_q28:variant:3": {
+    "canonical": "(1)-1或8；(2)-46；(3)-6与-14，和为-20",
+    "checks": [
+      {
+        "round": 1,
+        "type": "expr_true",
+        "expr": "abs(-1+10)==3*abs(-1-2) and abs(8+10)==3*abs(8-2)",
+        "expect": true
+      },
+      {
+        "round": 2,
+        "type": "expr",
+        "expr": "abs(-10-(-46))",
+        "expect": 36
+      },
+      {
+        "round": 3,
+        "type": "expr",
+        "expr": "(-6)+(-14)",
+        "expect": -20
+      }
+    ]
+  }
+}

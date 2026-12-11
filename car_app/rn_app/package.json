@@ -1,0 +1,39 @@
+{
+  "name": "极豆",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "reset:env": "bash scripts/reset-dev-environment.sh",
+    "start": "expo start",
+    "android": "NODE_ENV=development expo run:android",
+    "android:stable": "NODE_ENV=development expo run:android --no-bundler",
+    "android:first": "NODE_ENV=development JAVA_HOME=\"/Applications/Android Studio.app/Contents/jbr/Contents/Home\" PATH=\"$JAVA_HOME/bin:$PATH\" expo run:android",
+    "android:fast": "NODE_ENV=development JAVA_HOME=\"/Applications/Android Studio.app/Contents/jbr/Contents/Home\" PATH=\"$JAVA_HOME/bin:$PATH\" expo start --dev-client",
+    "apk:debug": "NODE_ENV=development JAVA_HOME=\"/Applications/Android Studio.app/Contents/jbr/Contents/Home\" PATH=\"$JAVA_HOME/bin:$PATH\" sh -lc 'cd android && ./gradlew app:assembleDebug -x lint -x test --no-daemon'",
+    "apk:release": "NODE_ENV=development JAVA_HOME=\"/Applications/Android Studio.app/Contents/jbr/Contents/Home\" PATH=\"$JAVA_HOME/bin:$PATH\" sh -lc 'cd android && ./gradlew app:assembleRelease -x lint -x test --no-daemon'",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "gate:scaffold": "node scripts/generate-gate-artifacts.mjs",
+    "gate:capture:meta": "node scripts/capture-scene-metadata.mjs",
+    "gate:visual:diff": "node scripts/generate-visual-diff.mjs",
+    "icons:sync": "node scripts/sync-android-icons.mjs",
+    "splash:sync": "node scripts/generate-splash-background.mjs && npx expo prebuild --platform android --no-install && node scripts/patch-android-splash-styles.mjs"
+  },
+  "dependencies": {
+    "expo": "~54.0.33",
+    "expo-linear-gradient": "~15.0.8",
+    "expo-splash-screen": "~31.0.13",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-qrcode-svg": "^6.3.21",
+    "react-native-svg": "15.12.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "pixelmatch": "^7.2.0",
+    "pngjs": "^7.0.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}

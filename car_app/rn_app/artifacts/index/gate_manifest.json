@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-09T08:33:20.695Z",
+  "baseline": {
+    "resolution": "1920x1080",
+    "orientation": "landscape",
+    "seed_profile": "seed_v1"
+  },
+  "gates": {
+    "gate:domain": {
+      "required": true,
+      "artifacts": [
+        "artifacts/tests/domain_integrity.xml",
+        "artifacts/tests/flow_transitions.xml",
+        "artifacts/reports/domain_state_trace.json"
+      ]
+    },
+    "gate:visual": {
+      "required": true,
+      "artifacts": [
+        "artifacts/visual/home_roi_diff.json",
+        "artifacts/visual/home_full_diff.json",
+        "artifacts/visual/checkout_roi_diff.json",
+        "artifacts/visual/checkout_full_diff.json",
+        "artifacts/visual/success_roi_diff.json",
+        "artifacts/visual/success_full_diff.json",
+        "artifacts/visual/order_detail_roi_diff.json",
+        "artifacts/visual/order_detail_full_diff.json"
+      ]
+    },
+    "gate:animation": {
+      "required": false,
+      "artifacts": [
+        "artifacts/animation/success_timeline.json"
+      ]
+    },
+    "gate:fallback": {
+      "required": true,
+      "artifacts": [
+        "artifacts/fallback/screen_flag_matrix.json",
+        "artifacts/fallback/native_on_web_off_replay.mp4",
+        "artifacts/fallback/native_off_web_on_replay.mp4"
+      ]
+    }
+  },
+  "notes": [
+    "This manifest is a single source of truth index for CI gate outputs (Section 38).",
+    "Populate generated_at and actual files when gate jobs are implemented."
+  ]
+}

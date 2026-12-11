@@ -1,0 +1,459 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2022
+    },
+    "query": "七年级 1089 三位数交换 恒值",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-387e287bdfee64fa549c219cc5cba96c",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_0354fdc58bfb12fdef6bd914",
+        "title": "选择题：全等三角形综合问题",
+        "display_text": "如图，边长为 ![](https://ali-cdn.actwise.xyz/images/mirrors/c51066529f292b2154ef604284431aca01a0111ca56dccedd759d1619d09ae55.png) 的等边 ![](https://ali-cdn.actwise.xyz/images/mirrors/7f18b88ff05bd080758134b009ee54708103ba7f6e0367658c7ef9be5df703fe.png) 中，![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png) 是高 ![](https://ali-cdn.actwise.xyz/images/mirrors/3b0ad2e9e3a3a7c8b5f3015750e53c26cf038b31d719d4652ff6396e1e00fc5f.png) 所在直线上的一个动点，连接 ![](https://ali-cdn.actwise.xyz/images/mirrors/62d73c1a72908b26786ef2625d5fea28c5fc146dc2dfd77326a2c1f901cb9f13.png)，将线段 ![](https://ali-cdn.actwise.xyz/images/mirrors/94f1eeda7f644e0c714d93fbd130f0895172b032b51b250a0138fa3b3d7e2aa6.png) 绕点 ![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png) 逆时针旋转 ![](https://ali-cdn.actwise.xyz/images/mirrors/791873ed69f5bf53927464e88fb046317d3131e15d5f1cedf0653b7b07ea2ca2.png) 得到 ![](https://ali-cdn.actwise.xyz/images/mirrors/52ee56b8b476990b85af30b565715c3493366be97b3a80ab2d07d463afa5c6df.png)，连接 ![](https://ali-cdn.actwise.xyz/images/mirrors/077a9731471ec751da6804b845b370f9921276bec616b0b4126c2e796b3757e5.png)．则在点 ![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png) 运动过程中，线段 ![](https://ali-cdn.actwise.xyz/images/mirrors/077a9731471ec751da6804b845b370f9921276bec616b0b4126c2e796b3757e5.png) 长度的最小值是（　　）![](https://ali-cdn.actwise.xyz/images/mirrors/3d2b03320eedb962165e1b9abd079d2ec6631f03bbee7cc3d8d122ba8dd4c83a.png)\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/4692e37b90ebcb6abe4974896a527dfc8d763e4352aa8b9cc337a7e0f1da8725.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/5880e265aa47440f01b3327adb4ffd10f341089a5caee81261866c3d76d72a6b.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/589ca15660bbd00805df7e1ca8337567b28c84e0cc11a2c011a5d8d77df691d4.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "全等三角形综合问题",
+            "含30度角的直角三角形",
+            "垂线段最短",
+            "等边三角形的性质"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23八年级下·广东梅州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_0ce3e0a16094a1fefa331819",
+        "title": "选择题：整式的混合运算",
+        "display_text": "已知正整数a，b，c，d满足：abcd，abcd2022，![](https://ali-cdn.actwise.xyz/images/mirrors/d78b368f51a4a60e67166fe3ca4640946c56dea6d45fd968468c16d680532833.png)，则这样的4元数组(a，b，c，d)共有（       ）A．251组B．252组C．502组D．504组",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "整式的混合运算",
+            "不等式的解集"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "2022九年级·福建·竞赛"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_25e6435c79a1dbcc8af2055d",
+        "title": "选择题：与实数运算相关的规律题",
+        "display_text": "按顺序排列的若干个数：![](https://ali-cdn.actwise.xyz/images/mirrors/819d375b067c0ac25ad470c2cb5c73dd41f07adb64897b32e985e440630b9322.png)，（![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)是正整数），从第二个数![](https://ali-cdn.actwise.xyz/images/mirrors/f6d49072cdec411283aa1667064298c0f1006fd252807d10b91b34dc501fab4b.png)开始，每一个数都等于![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)与它前面的那个数的差的倒数，即：![](https://ali-cdn.actwise.xyz/images/mirrors/87ce5d40a4dbc66fda05c831d6eae41fab94b03dfd550b65fe1de8ae94985785.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/d88a391fc313071a04350f0dbbb84ef1dfa673b9eaa5a1bd832389f6a94d6f1c.png)，……，下列说法正确的个数有（       ）\n①若![](https://ali-cdn.actwise.xyz/images/mirrors/3513b99ea45d3cd329f4757a2a88593ad2ca64df5c3f908f15d4d1d61858ac5a.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/14b01ea2645bc81db177681863dcfa12fb4b1e9ffbacbadab29b833509220bb7.png)\n②若![](https://ali-cdn.actwise.xyz/images/mirrors/399b8e479f041792624bcc2d26981e3da62a353b678dc709ea7ef57569f3c1e2.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/efd2b307fe74aa16cefb88fb3c222df71e0cd4cb7ec8bc756914bd0a70416a9b.png)\n③若![](https://ali-cdn.actwise.xyz/images/mirrors/084db36b7ce58787ea50574c7122432355a5064bb30515cf245d39f297437387.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/2f4655353ab40b230257b941533fa4f2d9c6f5c277545ca4d737f2a5700079fb.png)\n④当![](https://ali-cdn.actwise.xyz/images/mirrors/d96608c58fca9780909cfb44b5fa4dad576feb2f5b27408010c6516345530433.png)时，代数式![](https://ali-cdn.actwise.xyz/images/mirrors/298ba43d079d45b24e969f2c3407b365cf313f18b6b822d92297c22c7b2e4e6c.png)的值恒为负A．1个B．2个C．3个D．4个",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "与实数运算相关的规律题",
+            "y=ax²+bx+c的最值",
+            "分式化简求值",
+            "二次根式的混合运算"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级下·重庆渝中·开学考试"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_3271140ebe9e4b76c1b8483f",
+        "title": "选择题：图象法解一元二次不等式",
+        "display_text": "对于三个数a、b、c，P{a，b，c}表示这三个数的平均数，min{a，b，c}表示a、b、c这三个数中最小的数，max{a，b，c}表示这三个数中最大的数，例如：P{﹣1，2，3}＝![](https://ali-cdn.actwise.xyz/images/mirrors/d98a83b280ff36b4d47674f0c5f9373fd8a9c28ed832defa91a4d574ff3d07ae.png)，min{﹣1，2，3}＝﹣1，max{﹣2，﹣1，a}＝![](https://ali-cdn.actwise.xyz/images/mirrors/d6a7a8879e689eafcc660a4538fd0c5694973242d0af6520e298d21dc7bdff66.png)．\n下列判断：\n①P![](https://ali-cdn.actwise.xyz/images/mirrors/529cdedf782dec7343e55243f9eee4e67388780ddf59fe9526a1fcc758c1ef1d.png)；\n②max![](https://ali-cdn.actwise.xyz/images/mirrors/ee5465e4225c7528c864e58d6b74960707c10d8bcb6e2230a7932347aa18b287.png)；\n③若min{2，2x+2，4﹣2x}＝2，则0＜x＜1；\n④若P{2，x+1，2x}＝min{2，x+1，2x}，仅有唯一解x＝1；\n⑤max{x+1，（x﹣1）2，2﹣x}的最小值为![](https://ali-cdn.actwise.xyz/images/mirrors/749bf72c2227e19e3728577fb53f8a5478aecab3990fa9e2749d690a7dea8cfd.png)．其中正确的是（　　）A．②③④⑤B．①②④⑤C．②③⑤D．②④⑤",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "图象法解一元二次不等式",
+            "求不等式组的解集"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "2022·重庆·一模"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_3833c0bfffc4d4cfe5fa2638",
+        "title": "选择题：y=ax²+bx+c的图象与性质",
+        "display_text": "抛物线y＝﹣x2+2x+m+1（m为常数）交y轴于点A，与x轴的一个交点在2和3之间，顶点为B．有下列结论：①关于x的方程﹣x2+2x+m+1（m为常数）＝0有两个不相等的实数根；②﹣1＜m＜2；③将该抛物线向左平移2个单位，再向下平移2个单位，所得抛物线解析式为y＝﹣（x+1）2+m；④点A关于直线x＝1的对称点为C，点D、E分别在x轴和y轴上，当m＝1时，四边形BCDE周长的最小值为![](https://ali-cdn.actwise.xyz/images/mirrors/2bcc1b3219dcbd10b49997f7ac65f437a657b6750a5ce2b2bf90df4b70041128.png)．其中正确的个数是（　　）A．1B．2C．3D．4",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "y=ax²+bx+c的图象与性质",
+            "利用二次函数对称性求最短路径",
+            "抛物线与x轴的交点问题",
+            "二次函数图象的平移"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "2022·广东广州·一模"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_39a70a118b14c55a6251e98e",
+        "title": "选择题：解直角三角形的相关计算",
+        "display_text": "将含有![](https://ali-cdn.actwise.xyz/images/mirrors/2828c2fc1466b992879d994231ffc3835213826fe7860d3edf73e003bc46dfa8.png)角的直角三角板![](https://ali-cdn.actwise.xyz/images/mirrors/d2e343e1b3ea0bf9954969847942b66273ec96954e6a4d0c5c1a432e2424f4da.png)按如图所示的方式放置在平面直角坐标系中，![](https://ali-cdn.actwise.xyz/images/mirrors/7f8c41526c4ebfccea8ec8cf6a8066e68eb13b013e088067c3953d44069c4733.png)在x轴上，若![](https://ali-cdn.actwise.xyz/images/mirrors/22cdb2b26a819a7be6a664edf9fc6fe2959089d04549eb58d2b553e9464d7350.png)，将三角板绕原点O逆时针旋转，每秒旋转![](https://ali-cdn.actwise.xyz/images/mirrors/846a239cd12cffc75f09946d081365ea1a6c12af9de9d1428dd635be37904b7d.png)，则第2022秒时，点A的对应点![](https://ali-cdn.actwise.xyz/images/mirrors/92d5e75eabcd29e193be0b8545b47975de09d7ea53f8b0267dfbcf892179ed99.png)的坐标为（       ）![](https://ali-cdn.actwise.xyz/images/mirrors/ba7c52ebae885f9afc4974f93ae1ba0ae9d14c2938e3977baaee6fb97ff60fb3.png)\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/5653e834897b0a9102b944e715f3b3f225efbb36bcf899ae108462a457b0c9da.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/c47382c302d304e2bafb93965b4518a263d20cdcf141e41f2afc59bc50f90e1c.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/48ffcf032fb813b10787071519218e7377aed8cbf1d2b30fedb472a3b11a4e93.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/bc7d51321a2afec9387f3c0860fe0d9a77b50debfcfb60ed758db63cc81e0cef.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "解直角三角形的相关计算",
+            "根据旋转的性质求解",
+            "点坐标规律探索",
+            "用勾股定理解三角形"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23八年级下·河南郑州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_3d48e092de0f26c40500fa87",
+        "title": "选择题：根据平行线的性质求角的度数",
+        "display_text": "如图，AB![](https://ali-cdn.actwise.xyz/images/mirrors/e1d3568c04ad5318dc35b41bba44fbef46cace490a0c41fdc7272bb68f9b70cc.png)CD，![](https://ali-cdn.actwise.xyz/images/mirrors/f4f983eb85d473197ba105b9af47e9dead6df111ef0404722c1e2edce091035f.png)平分![](https://ali-cdn.actwise.xyz/images/mirrors/1c7bddcaae258eca390667ba72af03b93bbce3f287e6d84362e502f899f96a35.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/5007fd40d00c024e4e63880f1385d93d6fa56339400b1945e37b31e30ea0d8e0.png)平分![](https://ali-cdn.actwise.xyz/images/mirrors/4b657ecbf1087b5656aa591af7fb2e36884b3d4d9382267a2961703f455c9150.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/700b2b29af6aeca96fbccdeacfe9c0ddfca375905da4c02fed748d39e532bf39.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1eb12d187f4a48da18628b9ea57d59246cde68d07076bce14af749bccf1e7822.png)，则下列结论：①![](https://ali-cdn.actwise.xyz/images/mirrors/436a775f24dce224c250666469ba106d8f16bcb5dc54fc625a559cabe9a734cf.png)；②![](https://ali-cdn.actwise.xyz/images/mirrors/414c5ec6047e86c5a2cb04aa164b2986ae0bc823339105be7118c64f86d2cbe3.png)；③![](https://ali-cdn.actwise.xyz/images/mirrors/bd241dfd1720724beecb766bc87ddff6b96a0a0dc0fd01b22acfbf152ac3cd0d.png)；④![](https://ali-cdn.actwise.xyz/images/mirrors/29e6d35509e008b3bdaf31e109ea8956023dcfd20ca6b70507719c08ecf4438d.png)；⑤![](https://ali-cdn.actwise.xyz/images/mirrors/6a3e80db5e39e33ddf6f03ce7c759b7b2834ebc324eae141c4f3b66e971f2a14.png)；⑥![](https://ali-cdn.actwise.xyz/images/mirrors/833857ff3f5a7b7b6496a111b2e3f5a5628b179a3dc12d916617f722a92a11d4.png)．其中正确结论有（       ）个．![](https://ali-cdn.actwise.xyz/images/mirrors/c33db276484b21d9cc2e60fc2f492131dea5f63c54c4af299c9680388174ea3b.png)\nA．5B．4C．6D．2",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "根据平行线的性质求角的度数",
+            "角平分线的有关计算",
+            "与余角、补角有关的计算",
+            "垂线的定义理解"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23七年级下·山东临沂·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_46cd7778a0ac769d4e728c3a",
+        "title": "选择题：动点问题的函数图象",
+        "display_text": "如图，矩形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/7dac12e3bbab71e4a003e350c7a585d90ea1a6f26c4e12ac1d43cc5e9b2302a1.png)，动点![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)和动点![](https://ali-cdn.actwise.xyz/images/mirrors/e87dd1948346f1e69b5bc6b435a898704d8eac72776769969828c3a4e71efb3a.png)以![](https://ali-cdn.actwise.xyz/images/mirrors/d246d7854f37c5c15a5070f23a9ae9b18df16ea3c4cc55cc522a4dfb060c7c66.png)的速度从点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)出发，分别沿折线![](https://ali-cdn.actwise.xyz/images/mirrors/370af7631fd987c26c6956b006243dd48ee547e9d094e0618c3baa345b5e4b73.png)和折线![](https://ali-cdn.actwise.xyz/images/mirrors/2030440861afbb100187286634d0c8b48e7b45105bb0f2ea96e6d0e7064590bc.png)运动到点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)停止，同时，动点![](https://ali-cdn.actwise.xyz/images/mirrors/307873e4ad3b63080bf579aab0479164bfa82cf888c54b603c2bc706734b7db5.png)和动点![](https://ali-cdn.actwise.xyz/images/mirrors/9ecc186e39c512584db5749cdda30c6735e05576b220674da322ac7e9b89517f.png)也以![](https://ali-cdn.actwise.xyz/images/mirrors/d246d7854f37c5c15a5070f23a9ae9b18df16ea3c4cc55cc522a4dfb060c7c66.png)的速度从点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)出发，分别沿折线![](https://ali-cdn.actwise.xyz/images/mirrors/964f3b7ac7d1284a49a1439f422a69e8b7d3beeeb42f41708bd614ba4eb8a1e2.png)和折线![](https://ali-cdn.actwise.xyz/images/mirrors/e16dd2b75065b4884a35b0537551842ea1c48c1dfb9ecc40c6cc3ce84145d78e.png)运动到点![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)停止，若点![](https://ali-cdn.actwise.xyz/images/mirrors/78213e2a87d96c85b6cff0c55db58c449ad136c34d40446b0415281fea73712e.png)同时出发了![](https://ali-cdn.actwise.xyz/images/mirrors/e2d4cd168f45e4117ba0612ceb8aa4420411be7576ef8e7562b02f401fd7e8d8.png)，记封闭图形![](https://ali-cdn.actwise.xyz/images/mirrors/49f310d10b002b7a9bf769e6135874ca173d852207c2d66589097137608759f4.png)的面积为![](https://ali-cdn.actwise.xyz/images/mirrors/2bfa7b7c5edcc7624cfd4b0c0d0ba06c0b2753c880fd657ffea02174269816d2.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/7b7d8cd2fdfd763cbd6c0df911a5764e331b26560e4ff5f58100f918ca2fa672.png)关于![](https://ali-cdn.actwise.xyz/images/mirrors/ec39320e5e9b4b9b58f993a54c6e4bc7cb98e6ccca9da4e051d72f41ded20551.png)的函数图象大致为（　　）![](https://ali-cdn.actwise.xyz/images/mirrors/71da3498274e790c045399c93a170cf1f2a80e4f5ee56591d5ffc86547e05a5a.png)\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/fa03728b1f3856e0205f88df335d8c83bd216b8a14a447c513ff0e13255632ef.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/925020cbbddd02102bade865233d99ea1856486150f3b764b243a868f4b6f0ed.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/6d4ea95ffc3827f334c86e5699301983a5319201ca9d72d6544a327efe01aec5.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/725546605f2efd40488f856194559bad23bff0ef40e2340f5502feca9c4b862c.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "动点问题的函数图象",
+            "图形运动问题(实际问题与二次函数)"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级上·广东梅州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_4891ec6d183b3af66d59e5ee",
+        "title": "选择题：反比例函数与几何综合",
+        "display_text": "如图，在平面直角坐标系xOy中，点A，B分别在函数![](https://ali-cdn.actwise.xyz/images/mirrors/e7968ab95f1a1b1ef905e38233b2dd4f68248b842db740d7001c13a80500c3e7.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1b477aaac41be5689f31e1371b7d76620959d1f384b69f8e069d53107329a997.png)的图象上，![](https://ali-cdn.actwise.xyz/images/mirrors/dd30253f5c868068a03b27b422fbab36106f5d07c34871d9613323e2d63681b4.png)轴，点C是y轴上一点，线段AC与x轴正半轴交于点D．若![](https://ali-cdn.actwise.xyz/images/mirrors/58e0e6a153a45df7c7c93539883175b5b784168188e118689c58fb0e503439b6.png)的面积为8，![](https://ali-cdn.actwise.xyz/images/mirrors/c387cc9142a9440832cf636ce0c0b0c28b86530f5162eeac3cfe40efd6e4d360.png)，则k的值为（       ）![](https://ali-cdn.actwise.xyz/images/mirrors/b71d771dcbd5746595cad6d2675f85a93a7b5e954d6cd5e7fd593d932da4adf7.png)\nA．2B．4C．－2D．－4",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "反比例函数与几何综合",
+            "相似三角形的判定与性质综合"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "2022·广东深圳·二模"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_5abd7d3b0298eb263cda302b",
+        "title": "选择题：根据旋转的性质求解",
+        "display_text": "如图，在平面直角坐标系![](https://ali-cdn.actwise.xyz/images/mirrors/d4a44521090e75f396f814d24430be322bcc1b61a02c32ef99981d1fbaffcfad.png)中，等腰梯形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)的顶点坐标分别为![](https://ali-cdn.actwise.xyz/images/mirrors/6e1a1f161a666a97b047bb9588c7344f377927ccf750341b32828646959c2eab.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/687305115bedba2ffa43edfe7060cc6bc5415f50bdb641d0bfdcee3dbe889476.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e584d8894ee850ea02efec9d9b48fb61270514b45b3f8bab93f71c0c5217d5e7.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/1778df6209c1d1c0585531b5b58c310402491422016ecf3e45bca7cd1359c599.png)，y轴上一点![](https://ali-cdn.actwise.xyz/images/mirrors/481dab9c1c4b8344a487d6e8741f6fd30a431fc7b078aceb3dfd3696b1a58c75.png)绕点A旋转180°得点![](https://ali-cdn.actwise.xyz/images/mirrors/f0de2a616ac3722700ff733f88ed2b6bd50fdb7f4dc249af3304bdc707d637e5.png)，点![](https://ali-cdn.actwise.xyz/images/mirrors/f0de2a616ac3722700ff733f88ed2b6bd50fdb7f4dc249af3304bdc707d637e5.png)绕点B旋转![](https://ali-cdn.actwise.xyz/images/mirrors/24e41c4bc02dbb6a9e1483168d0382245026389cc3c2fa231a73f9bf9f4b7ba2.png)得点![](https://ali-cdn.actwise.xyz/images/mirrors/6c7c3e8af4f372761a9e8b0569f678c3bb2cd15c1f735fe28c739f0a6086aff3.png)，点![](https://ali-cdn.actwise.xyz/images/mirrors/6c7c3e8af4f372761a9e8b0569f678c3bb2cd15c1f735fe28c739f0a6086aff3.png)绕点C旋转![](https://ali-cdn.actwise.xyz/images/mirrors/24e41c4bc02dbb6a9e1483168d0382245026389cc3c2fa231a73f9bf9f4b7ba2.png)得点![](https://ali-cdn.actwise.xyz/images/mirrors/fdaf157a1e39b936b301608dd6737a54dc3eb8a93d1e71381cc990ee8cfe0c28.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/fdaf157a1e39b936b301608dd6737a54dc3eb8a93d1e71381cc990ee8cfe0c28.png)绕点D旋转![](https://ali-cdn.actwise.xyz/images/mirrors/24e41c4bc02dbb6a9e1483168d0382245026389cc3c2fa231a73f9bf9f4b7ba2.png)得点![](https://ali-cdn.actwise.xyz/images/mirrors/fdc7a4d3db9a9215197e7e4de56e2d554cc7bdd90f7e3a30efee1642b20c7bcd.png)，…，重复操作依次得到点![](https://ali-cdn.actwise.xyz/images/mirrors/f0de2a616ac3722700ff733f88ed2b6bd50fdb7f4dc249af3304bdc707d637e5.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/6c7c3e8af4f372761a9e8b0569f678c3bb2cd15c1f735fe28c739f0a6086aff3.png)…，则点![](https://ali-cdn.actwise.xyz/images/mirrors/c157642f4d37bfd52943d1a122e3937f38de0bfff1c5bfe251fd09a00e1cd5b0.png)的坐标是（     ）![](https://ali-cdn.actwise.xyz/images/mirrors/b47d47523f48828dcb4581bd6ff514946f1a3159f2c3528a9e8e421e716aeff0.png)\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/0eb06b480ec17a805c14f389211fdc9a666b532d6a6007d79ac9ada2397e24e7.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/a12a6e00a09eb10af84f5874d6507aba0a42a41826362bf32159aeced94f0574.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/023565ec2845af3101f023897319347d0ee5179668cef2541e9d216862792c6d.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/9552e8f477ce7ef2f7e89203802c65429fc9b584d2247f81a2ca7ad8342ff524.png)E．![](https://ali-cdn.actwise.xyz/images/mirrors/cf4bc0bc86e735aa8fbf911bce673b2f794788ce8959adec63edcc4a11857b6a.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "根据旋转的性质求解",
+            "点坐标规律探索",
+            "坐标与旋转规律问题"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "2022八年级·广东深圳·竞赛"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_5cbf386563988083a11a5aa1",
+        "title": "选择题：解直角三角形的相关计算",
+        "display_text": "如图，![](https://ali-cdn.actwise.xyz/images/mirrors/5bb039394c703630b90a4e9513ad8a73904fcb7a897c4bc7d2d62d8cc38d41c9.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/48df2707e44036440172c13bee2e66e629d840a712adf2e80dd2f2324c0002e8.png)分别是矩形![](https://ali-cdn.actwise.xyz/images/mirrors/e968076dc784ffaaf38b53002ac75f73edfc56e5f55df4358648797e7595b543.png)的边![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)、![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)上点，且![](https://ali-cdn.actwise.xyz/images/mirrors/7c98a34a99bcd2642d4e55b60341667a3146231bd0a3c8f631614133cab50293.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/82d76fb24e7e907c098ca5072c8e4d68bdc309c919531920d48ae003e3b2cd28.png)，以![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)边上点![](https://ali-cdn.actwise.xyz/images/mirrors/4521ba5c648e7ee3fe780b02dc4adc1dc4d47d2e7eaa02d13fdf5d4c69e89c07.png)为圆心作![](https://ali-cdn.actwise.xyz/images/mirrors/655677fb76b694fe289601300f5f0ecd76ceeb2e09e55de81d834e72f2cd1ba7.png)，以![](https://ali-cdn.actwise.xyz/images/mirrors/30288a1b4f4b7180a4935a0d16ef2d46c65f6d65d49b376aa3a3ffc47b8d6122.png)边上点![](https://ali-cdn.actwise.xyz/images/mirrors/7525eefcae391881e07e1b73ec3ff9b2ab276d9afe90e354c2a0bf86167bc877.png)为圆心作![](https://ali-cdn.actwise.xyz/images/mirrors/f7ecd791ed715d044eded728bae2b8735497dd26dfd4007c09253138beae7153.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/655677fb76b694fe289601300f5f0ecd76ceeb2e09e55de81d834e72f2cd1ba7.png)所在的![](https://ali-cdn.actwise.xyz/images/mirrors/69d0d849dd064749bf35f78f4f55bbf1dd1a911d31e8f90f129ac9e193ba1054.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/f7ecd791ed715d044eded728bae2b8735497dd26dfd4007c09253138beae7153.png)所在的![](https://ali-cdn.actwise.xyz/images/mirrors/f6e43ab6c1d9c88f8a1c107b733b712ec1b9060b4cd9a2b81697c89a7dca5679.png)相切于点![](https://ali-cdn.actwise.xyz/images/mirrors/9d238df99e7c4afb80aa3e6b82bab0ff9679df88b7d7ec21741ebbc63d57c624.png)，若![](https://ali-cdn.actwise.xyz/images/mirrors/c8c0e1c34be28c9c2eb3fb70c3c33d7b1f9b249fc45b6e9a6bc3324bcdd23cec.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/0168ba380d2b78c84feefd85f66411cf0b437f1bcfb218e6df6775e3649e4c69.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/f6e43ab6c1d9c88f8a1c107b733b712ec1b9060b4cd9a2b81697c89a7dca5679.png)的半径是（       ）![](https://ali-cdn.actwise.xyz/images/mirrors/66003c8daf3b4618aad118c6299e288326c4511101aef50d3efbcb0f77ecad0c.png)\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/1d7a0df2ec5582bf72bcec968af7bafcf15ab62243ea8d69426e20af491d3d58.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/f4e827f1cd1653dcbd5976a58a79c6db2a210eee719ab5060a6bd906b3a00632.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/60321aba50b31b59f2fd455ccc2d8cc7979a43770bba8be38817fb53a4623143.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/3ec54f6aa33f22600b00c8801d2e9654dbf4052801af439f994c8075b4056f32.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "解直角三角形的相关计算",
+            "根据矩形的性质求线段长",
+            "解分式方程（化为一元一次）"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级上·四川绵阳·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_61f7112e6ec9a388e88c861f",
+        "title": "选择题：解直角三角形的相关计算",
+        "display_text": "在平面直角坐标系中，已知点![](https://ali-cdn.actwise.xyz/images/mirrors/d58bcd4df9d33d7a1cfe87ab239be1d5fb01f13e0ad603e3aa6b5eb546bac917.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/0e39af3e519a9bb09d43f6856d7cdc10b08c9e5f0e626d063d5adba2757e08e9.png)，过M作x轴的垂线交线段AM的垂直平分线于点P，若到直线l：![](https://ali-cdn.actwise.xyz/images/mirrors/eae0e60a6dfe4fb2e8cbcdfd34eb56993663ad9dc45bd77d7496e9951b44e26d.png)的距离为d的点P有且只有三个，则![](https://ali-cdn.actwise.xyz/images/mirrors/5a63207bcd726001e5c9a31d027cf2a1e998ef93f5ba2d8785731e66fe47f544.png)（       ）．A．![](https://ali-cdn.actwise.xyz/images/mirrors/0ff9e4f6a1f1e8d2079d694a723f42e72a38a536208fb14b628ae1054d125342.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/9310fa5463943230e62a4f753d3e1b935a7964ad372b3a04275e9de18899df4f.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/8cf6182b9fc33f49f74a8dc00047a1a4c5ba81a331f314a9c223fd50f97a8a9e.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/9967193af5611005a774279701c0203f49c6374ea413bc05d507ad5de0f27808.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "解直角三角形的相关计算",
+            "一次函数与几何综合",
+            "相似三角形的判定与性质综合",
+            "图形运动问题(实际问题与二次函数)"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级下·湖北武汉·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_78471e82141c9c2d9d42badb",
+        "title": "选择题：y=ax²+bx+c的图象与性质",
+        "display_text": "二次函数![](https://ali-cdn.actwise.xyz/images/mirrors/238dffa06385a6cc28381ca472495f51e755ea483fd7c48520ca613e14a7e77f.png)．\n①当![](https://ali-cdn.actwise.xyz/images/mirrors/dde1e59c29fa209c36110f0c1ebf64ffef3f552305caae8ae3d53f5dc6131688.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的取值范围是![](https://ali-cdn.actwise.xyz/images/mirrors/b485dc6a7cd68c700a7193ddf568d07a3c367765a69f67735308e9bd2d791c01.png)，该二次函数的对称轴为![](https://ali-cdn.actwise.xyz/images/mirrors/43443718e1a0e12d85a29e8631f9270342312e82f3ae2340ecbfc248cd3b2e0b.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的最小值为![](https://ali-cdn.actwise.xyz/images/mirrors/8010fbc43de924d13da03b5ccf4ccd7795b0a7938d432b558f91b8e1d4ab2c1c.png)\n②存在实数![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/3ee11db68747e7a85f2518afad197a2758f83f342b909af38d7f757f3a8de552.png)，使得当![](https://ali-cdn.actwise.xyz/images/mirrors/dde1e59c29fa209c36110f0c1ebf64ffef3f552305caae8ae3d53f5dc6131688.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的取值范围是![](https://ali-cdn.actwise.xyz/images/mirrors/b485dc6a7cd68c700a7193ddf568d07a3c367765a69f67735308e9bd2d791c01.png)，且![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)随![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)增大而增大．\n③当![](https://ali-cdn.actwise.xyz/images/mirrors/dde1e59c29fa209c36110f0c1ebf64ffef3f552305caae8ae3d53f5dc6131688.png)时，存在函数值![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)，使得![](https://ali-cdn.actwise.xyz/images/mirrors/b485dc6a7cd68c700a7193ddf568d07a3c367765a69f67735308e9bd2d791c01.png)．对于任意给定的实数![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/3ee11db68747e7a85f2518afad197a2758f83f342b909af38d7f757f3a8de552.png)，该函数均有最小值![](https://ali-cdn.actwise.xyz/images/mirrors/cc52175f60e6faf4a4c9bbdca794e221a32b9e07b350564e9cb0892532b0aa04.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/cc52175f60e6faf4a4c9bbdca794e221a32b9e07b350564e9cb0892532b0aa04.png)的最大值为1．\n④若只存在两个自变量值![](https://ali-cdn.actwise.xyz/images/mirrors/cd066734312d4539f12078405137a372c38c2f560524b8c69c70b85b691286c2.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/f6d49072cdec411283aa1667064298c0f1006fd252807d10b91b34dc501fab4b.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/f7f49244d595c27302ecf49a23505629b81546dc66d4c3fca0d3f093eb0c2d42.png)，使得对于相应的函数值![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)，有![](https://ali-cdn.actwise.xyz/images/mirrors/aefab28269da34c697d5cab3a7d79f295145c39b876d2a897dba8eefc2fb2607.png)，则该函数最小值为![](https://ali-cdn.actwise.xyz/images/mirrors/5dac74023b0677810cac7b095c7a7ea8dd84b82d66ed3b2ece166f6a7640653e.png)\n上述结论中，所有正确结论的序号是（       ）A．①②B．①③④C．①④D．②③④",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "y=ax²+bx+c的图象与性质",
+            "公式法解一元二次方程"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级上·北京海淀·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_96f8c9bd0e8183b1dedba353",
+        "title": "选择题：反比例函数与几何综合",
+        "display_text": "如图，直线![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)轴、![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)轴分别交于![](https://ali-cdn.actwise.xyz/images/mirrors/f679c91525473e4eb4eed6c58e8c5a458c3e6a9f40707d737033c83829b95187.png)两点，与反比例函数![](https://ali-cdn.actwise.xyz/images/mirrors/4dd051a092a8322269b2bf80d04da59066df8d4a0e9484ff941fa212bca92e00.png)的图像交于![](https://ali-cdn.actwise.xyz/images/mirrors/8896d87cb550bd02803c1ce04d42dd7ae4ad4ef86fd2e3a97e239aa7e9fb8c6e.png)两点（点![](https://ali-cdn.actwise.xyz/images/mirrors/ac8d4e3c8d866fe2450590d9bacadf6df38436df7c7b2242f2da0cb8defc7c7a.png)在点![](https://ali-cdn.actwise.xyz/images/mirrors/968c2667ea5b1e44f588dfae783d3a245142b967d6c6650bd6b6678420d6d12e.png)的左边）．若![](https://ali-cdn.actwise.xyz/images/mirrors/92181e627cff5eeffb46e442b76fdba84b97d7d6945e662965e905b804388d30.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/0f4556c9650f2b16a1ce8bfd00df4951df3e3c44923240b60697bef67f12b541.png)平分![](https://ali-cdn.actwise.xyz/images/mirrors/37b1296bd23fb54c5c2cfac1dd3d8addf6fb35a264b08ba709e8624b79faefe2.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/604ac0ebeb256470175b2c200787fc4eaaccc9da55f26fea7c284aa4a70b8456.png)的值为（　　）![](https://ali-cdn.actwise.xyz/images/mirrors/568db487474feb0e9d7d51467c3686d400c447f150f1a3ecadd32261debf30c9.png)\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/27af62a54019020b6b91f3f44584815acebf6f23ea41be976a16f17de873cc88.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/4075cd403903d7d23ea66f59067a7c9877a1b11675bc5d043a2afd124e1733fc.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/6e0c55251cccf113bad9a01b89f2b44a161477a7d9fddd444413a14d06ba1cdc.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/45d7312e0a1831192d9c42b4cd97eaa2fc0a154a1e0bd5727155976160e1a6a5.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "反比例函数与几何综合",
+            "解非直角三角形",
+            "一次函数与反比例函数的交点问题",
+            "用勾股定理解三角形"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级下·黑龙江大庆·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_ba77ff45f015e28b133221b6",
+        "title": "选择题：多项式乘法中的规律性问题",
+        "display_text": "关于![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的多项式：![](https://ali-cdn.actwise.xyz/images/mirrors/6d93a70fb3b2346e76b6f39eb669f102f2421eef54c2e7f287f74fd7beb5140c.png)，其中![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)为正整数，各项系数各不相同且均不为0．当![](https://ali-cdn.actwise.xyz/images/mirrors/7885db0100dd9d0c10393d33e77ac415b0593b4f64312264e49c675dfb7ac566.png)时，![](https://ali-cdn.actwise.xyz/images/mirrors/1c8ce9593e8cea5ffb8be26a7bb72c05ce66c2dcae1e93aa55abaa15622f5d33.png)，\n交换任意两项的系数，得到的新多项式我们称为原多项式的“兄弟多项式”．\n给出下列说法：①多项式![](https://ali-cdn.actwise.xyz/images/mirrors/52729f2523f16f4c83ff5b0f2ce7b6a4050287f5f084cd196fb27695b7bad782.png)共有6个不同的“兄弟多项式”；\n②若多项式![](https://ali-cdn.actwise.xyz/images/mirrors/f685e119368a62865c685c741f398f523202f0cedb621c2ff465447ca6287201.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/fbde27396cff6fbba26edcd8ffeeb195c1c7be45ec63e02a55b3d9adaff314b6.png)的所有系数之和为![](https://ali-cdn.actwise.xyz/images/mirrors/78b83eeb5cd849e2093b62ac6546371fb4e23b461c8a9e8865731b239a38e3d5.png)；\n③若多项式![](https://ali-cdn.actwise.xyz/images/mirrors/e8c7138b1b30997c6ac8d1c9108edd80fc59ff552e395944259fac685de8431d.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/d7d6952b8fcd69072375afecf811d91e7e8301cac8015de8ab32e30f7f436c01.png)；\n④若多项式![](https://ali-cdn.actwise.xyz/images/mirrors/340f72d8f8ccb2feb32367b3c07a99ead9532628573bed02cde16e16f8be8516.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/50514da8000bd0b176ab94ff597bda9c6a58ebc801fb657abf662628ea05ef07.png)．\n则以上说法正确的个数为（　　）A．1B．2C．3D．4",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "多项式乘法中的规律性问题",
+            "已知字母的值 ，求代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23八年级下·重庆南岸·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_c1541010dd4fc5e92a7e118c",
+        "title": "选择题：作已知线段的垂直平分线",
+        "display_text": "如图，![](https://ali-cdn.actwise.xyz/images/mirrors/7f18b88ff05bd080758134b009ee54708103ba7f6e0367658c7ef9be5df703fe.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/f47eab041ef5fcdbc2e7c299f7f5c09f9b78360c1033fa98d1c7d28c06a4fe9f.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/663a656e207c9f8fc4b54df42deb981812237cddc22702717335722a036ffef1.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/7f9407874e3f02f3d5abf45e1315e8ca0196da3a12f2530ccef5e6e1e999458b.png)，若D，E是边![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)上的两个动点，F是边![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)上的一个动点，![](https://ali-cdn.actwise.xyz/images/mirrors/5a00377055f4cd4af9c9e474ab94f46bab533fbf4c96b62bc63dfe5c836166de.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/a57e1daba45347181c4574a11e072594b2c1b82fc12115fdbd6abd8a4efccec4.png)的最小值为（　　）![](https://ali-cdn.actwise.xyz/images/mirrors/5bd9278579ad3be9a2ec241c5513338d1a6ca16a3035b53b4e0909b6fdfc093d.png)\nA．3![](https://ali-cdn.actwise.xyz/images/mirrors/48c4838e3c5c75c37a0be47c3daa8bd80a4424f0e1a196c87dbe8b2cf9f29dac.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/80a888f41250db19666927fe56ab81a32fb1c73ef23f1b9671c4ed255142dba2.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/0fa46d61f7cec2211137f5d8db8a05d4058afbb469d75f7d9d57a8b66f673f62.png)D．3",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "作已知线段的垂直平分线",
+            "含30度角的直角三角形",
+            "最短路径问题",
+            "利用平行四边形的判定与性质求解"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23八年级上·江苏南通·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_ccabc390b656be275e2bcc7c",
+        "title": "选择题：全等的性质和ASA（AAS）综合（ASA或者AAS）",
+        "display_text": "如图，如图，![](https://ali-cdn.actwise.xyz/images/mirrors/7f18b88ff05bd080758134b009ee54708103ba7f6e0367658c7ef9be5df703fe.png)中，![](https://ali-cdn.actwise.xyz/images/mirrors/390ac9f28a45d510833bfc2e34d14c4dd6c166016d3cea3f56350c2be8521ee1.png)，以![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)为边向上作正方形![](https://ali-cdn.actwise.xyz/images/mirrors/41fa1cff1f87cab8d23e4a833f2548a2d68841161e1df9c59df94c30c2ba804f.png)，以![](https://ali-cdn.actwise.xyz/images/mirrors/9a71a44ef46c1acf22a83a4abbcef7a8cfd547069e1b31aa8ac98f8909ca6739.png)为边作正方形![](https://ali-cdn.actwise.xyz/images/mirrors/ab539f1397488fb4ff564901e866aa1ae8bd3a31c18fed4c3a98b2ccf8936655.png)，点![](https://ali-cdn.actwise.xyz/images/mirrors/968c2667ea5b1e44f588dfae783d3a245142b967d6c6650bd6b6678420d6d12e.png)落在![](https://ali-cdn.actwise.xyz/images/mirrors/04cc06315f8d4dcfbea1225d0f41887a48dfd2f1c4574c0597ee3de48c625491.png)上．连结![](https://ali-cdn.actwise.xyz/images/mirrors/5c05b60463ca8f21b3536f17d29b13d61efbf66bba13884efd41a79821178781.png)．若![](https://ali-cdn.actwise.xyz/images/mirrors/119e39de4712b264941921435453ed8f049d7ce08fb8e85afae76fd535146fe5.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/b6238e6b761f0d10b069c53a8a368bc873bd8be85950b32fe7e7cb52308283ed.png)的值是（       ）\n![](https://ali-cdn.actwise.xyz/images/mirrors/e461fae866e58327b3719bdc0dcc6d7ace4e40410de28dd0bee4e995e426a55e.png)\nA．![](https://ali-cdn.actwise.xyz/images/mirrors/1c4fcbdea361a765be159c98605d565870585304c8e67b4e0a690ec644d28053.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/27af62a54019020b6b91f3f44584815acebf6f23ea41be976a16f17de873cc88.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/5a1b6e56b99bc17d4cfb84a0a82ce0b3c3b1a5d68d89c1f9e7ab7694e818586d.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/8de1899b2716d67f9f6c1941fba329fbd7c8a9799665166cf860d407ee7eafb5.png)",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "全等的性质和ASA（AAS）综合（ASA或者AAS）",
+            "与余角、补角有关的计算",
+            "根据正方形的性质证明",
+            "用勾股定理解三角形"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23八年级上·浙江温州·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_e396e436934b2e524413b0c6",
+        "title": "选择题：数字类规律探索",
+        "display_text": "对整式![](https://ali-cdn.actwise.xyz/images/mirrors/ba7f80e9c74d40b29894aee9cb09ec4bef0a7908197b95a091d72171e88d3d02.png)进行如下操作：将![](https://ali-cdn.actwise.xyz/images/mirrors/ba7f80e9c74d40b29894aee9cb09ec4bef0a7908197b95a091d72171e88d3d02.png)与另一个整式![](https://ali-cdn.actwise.xyz/images/mirrors/cd066734312d4539f12078405137a372c38c2f560524b8c69c70b85b691286c2.png)再相加，使得![](https://ali-cdn.actwise.xyz/images/mirrors/ba7f80e9c74d40b29894aee9cb09ec4bef0a7908197b95a091d72171e88d3d02.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/cd066734312d4539f12078405137a372c38c2f560524b8c69c70b85b691286c2.png)的和等于![](https://ali-cdn.actwise.xyz/images/mirrors/851b1c5d7a326524585cc33484bf2e8a6592d07266dcaa1ac0ce3c2b82dab3cc.png)，表示为![](https://ali-cdn.actwise.xyz/images/mirrors/f8eb5cf29b11fda5f37bf9d72d14804d3ae664f0e15ca0f68364edcc75c2afb6.png)，称为第一次操作；将第一次操作的结果![](https://ali-cdn.actwise.xyz/images/mirrors/f44fe826a34030fdba3391ce2bfcea275937c516cbb288b11dda30c676141643.png)与另一个整式![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)相减，使得![](https://ali-cdn.actwise.xyz/images/mirrors/f44fe826a34030fdba3391ce2bfcea275937c516cbb288b11dda30c676141643.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/fbb69dd63a7ab39185c85a8e7bf53386e967ec215849687061b462d38cab196a.png)的差等于![](https://ali-cdn.actwise.xyz/images/mirrors/7cf8c27410a58e825540373b19d35682ca57fef81c16e1249ece090fc8975322.png)，表示为![](https://ali-cdn.actwise.xyz/images/mirrors/8b5f139d9b1567158ed4428abe93257921087128cb97f5bad04a5baabdf6a669.png)，称为第二次操作；将第二次的操作结果![](https://ali-cdn.actwise.xyz/images/mirrors/2a1bf4f8b584104fc12ae8173b0aebfa82762ef232fff0a30388675d50bd50d1.png)与另一个整式![](https://ali-cdn.actwise.xyz/images/mirrors/f6d49072cdec411283aa1667064298c0f1006fd252807d10b91b34dc501fab4b.png)相加，使得加![](https://ali-cdn.actwise.xyz/images/mirrors/2a1bf4f8b584104fc12ae8173b0aebfa82762ef232fff0a30388675d50bd50d1.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/f6d49072cdec411283aa1667064298c0f1006fd252807d10b91b34dc501fab4b.png)的和等于![](https://ali-cdn.actwise.xyz/images/mirrors/82957f35d04d2d32ea8e1657a34ee3bf9edaa3503abe0274198499938815d0ed.png)，表示为![](https://ali-cdn.actwise.xyz/images/mirrors/25431f949c8d33cec58e5b374d50e7d5c6a85a0459c6d66e22f245a9b9ff4ef9.png)，称为第三次操作；将第三次操作的结果![](https://ali-cdn.actwise.xyz/images/mirrors/fa33c99fad7933a221e2ad7f474a46316f6e256fcf6cfc7d13329de91c686953.png)与另一个整式![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)相减，使得![](https://ali-cdn.actwise.xyz/images/mirrors/fa33c99fad7933a221e2ad7f474a46316f6e256fcf6cfc7d13329de91c686953.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/a86625bf98ca9cd2b6792ea04b7a2b48926a41dc991904fcd9980f66309b2523.png)的差等于公![](https://ali-cdn.actwise.xyz/images/mirrors/c7c6aa5a585149b7fe0befb3024a921ca75efdf003a8168070a24f2b989e5772.png)，表示为![](https://ali-cdn.actwise.xyz/images/mirrors/473325720c8712738e89bd1e7b39785e4bc81ab7f7f734d56b9b62ff7503c8e0.png)，称为第四次操作，以此类推，下列四种说法：①![](https://ali-cdn.actwise.xyz/images/mirrors/f7461a307a4c61ae4602c236e625bd15aea7d70769b9a278ee04f0e85c694200.png)；②![](https://ali-cdn.actwise.xyz/images/mirrors/48fb8324b7317456a436a077e549aab2f33caf01398c189113a5e2b74e9bbfca.png)；③![](https://ali-cdn.actwise.xyz/images/mirrors/6c55beee70c7825cb8aaa5c6f6294b1d9bc824e56ecf914c869f0082e50f724f.png)；④当![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)为奇数时，第![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)次操作结果为![](https://ali-cdn.actwise.xyz/images/mirrors/236e597aa690edc9650eb2c369276bc485bd1edc3a147c3256817ad95bec8928.png)；当![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)为偶数时，第![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)次操作结果为![](https://ali-cdn.actwise.xyz/images/mirrors/5613d71cec3c5881fa411697fd21eae683aff0ca0c464215a3da35ccbfc1314b.png)；四个结论中正确的有（       ）A．1个B．2个C．3个D．4个",
+        "fields": {
+          "difficulty_label": "困难",
+          "knowledge": [
+            "数字类规律探索",
+            "整式的加减运算"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级下·重庆沙坪坝·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_000109b482b6efbba55c1b01",
+        "title": "选择题：分式除法",
+        "display_text": "计算![](https://ali-cdn.actwise.xyz/images/mirrors/9d03084b9ac1be50f23aab8dcae1da58643a91cf433c371af4b0299a6ed4c174.png)的结果是（     ）A．![](https://ali-cdn.actwise.xyz/images/mirrors/a36e9f3437115fb4e0e018a8617e342e7ba5d6482fc80413408ea95e7761f7b6.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/52a6733c649d9cbb4300eb26837d17ab9e2c2421a177b6a46d0f6f0c4dfaf0ed.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/e6d5d865ed300912588ec0db7a0a76d04579c3dc62e9bf07a77d41e10340d28b.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/c3f7888afb888b3185a492c189211a3216e3fab20fd42237c471f58daf6bb214.png)",
+        "fields": {
+          "difficulty_label": "容易",
+          "knowledge": [
+            "分式除法"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23九年级下·江西南昌·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      },
+      {
+        "id": "k12q_0007c11486757d85e2a3b6c4",
+        "title": "选择题：单项式的判断",
+        "display_text": "在式子![](https://ali-cdn.actwise.xyz/images/mirrors/14dc9a35271c6cefbb6a693bc5e026674562a635011bf451cf871e56ee8e338f.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/69f0be4763c2ff57d3e97043986ffb8b8409570ff13153b9f32e8c0489c45473.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/a24b7a8bbde3312ad51025740de2b0cebad9e87997877e0f00c73818e07d4442.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/77ae1d538d5291931bca3deea7104a0a681b02c883dcdcbbe6fcf207ba8c40b8.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/716b718bf4401aebe1d03d75635ee460b0ce9458ad0c580c76f988efe19dd115.png) ，![](https://ali-cdn.actwise.xyz/images/mirrors/3afc2e59b7808a9c651bd2e50889de4cb817d786951a499421cf7aa102c868b7.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2b0665a8fab441cb6e470ba564e5433aec477fbcd23ab4b515294e3fe16b104f.png)，0中，单项式共有（     ）A．5个B．6个C．7个D．8个",
+        "fields": {
+          "difficulty_label": "容易",
+          "knowledge": [
+            "单项式的判断"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2022
+        },
+        "evidence": {
+          "source": "22-23七年级上·广东广州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:16:00Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2022,
+      "mode": "rds",
+      "normalized_terms": [],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "1089",
+        "三位数交换",
+        "恒值"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

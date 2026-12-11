@@ -1,0 +1,10 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "fanggu",
+  "description": "凡骨",
+  "appid": "touristappid",
+  "setting": {
+    "es6": false,
+    "minified": false
+  }
+}

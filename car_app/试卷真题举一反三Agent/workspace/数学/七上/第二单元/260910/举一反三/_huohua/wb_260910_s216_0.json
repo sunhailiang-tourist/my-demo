@@ -1,0 +1,461 @@
+{
+  "ok": true,
+  "status": 200,
+  "api": "https://api.huohuaapi.com/v1",
+  "request": {
+    "source": "k12_questions",
+    "purpose": "江苏七上第二单元错题举一反三-同考点多考法",
+    "filters": {
+      "subject": "czsx",
+      "year": 2023
+    },
+    "query": "七年级 同类项 整式加减 定义新概念",
+    "return": {
+      "format": "json"
+    }
+  },
+  "response": {
+    "request_id": "req-3255b12f594d382c4d31fcd5e75f1e62",
+    "source": "k12_questions",
+    "items": [
+      {
+        "id": "k12q_809f959e9b3d97b424dd9fae",
+        "title": "选择题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "如果单项式![](https://ali-cdn.actwise.xyz/images/mirrors/5f6062c5abb0c0727521f708dd4650b504ee39bbeb13ae9646e1f74e911fae1e.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/9df74ff7a5579ac407772e00f1983d2a8446d3f9d40188d99d82043679ca6e1f.png)的和是单项式，那么![](https://ali-cdn.actwise.xyz/images/mirrors/8b1b6c19d0ad896973e36ef534461ba7138a05fa7a4d6af2fa0ec0602408358c.png)的值为（     ）A．![](https://ali-cdn.actwise.xyz/images/mirrors/1383bf67e8dc151c13b76fb98fa94958920f8b588f7fb615add82bde0c8b0ce2.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/49492b21cab505b508a58c5574aefb60779f7733ab81641f74a6ba13e97b9e21.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/be67a59d230055f59072db200a8e21ec7bd7646c954c8d55c3b756c8776d556b.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/766e903ef63f00906dcb8a48f65d2a45df2c87cf1626db7eacfbe411a013fb37.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "合并同类项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·湖北孝感·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_a5ea3e2fc1cdb04232a33c1f",
+        "title": "选择题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "如果![](https://ali-cdn.actwise.xyz/images/mirrors/c03fc7792efe158654f705e4881ff43381fb3214837804b7560f9fd455e2c3f0.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/32806d89ca266880b878f771ebf99c6f764bb01d35e74e142f3c545bbb2beb78.png)是同类项，那么a等于（　　）A．0B．1C．2D．3",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "同类项的判断",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·新疆和田·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_e8aeb616f5c7491a7b170313",
+        "title": "填空题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "多项式![](https://ali-cdn.actwise.xyz/images/mirrors/9a561f5b89028bc9c6a2f0b480c767753c90497c1a839fee4ca85225988a90a7.png)不含![](https://ali-cdn.actwise.xyz/images/mirrors/5813acbe8fe41b38e5f651ef314e4c34e683b22241892b23bc5d37920e8cccc8.png)项，则![](https://ali-cdn.actwise.xyz/images/mirrors/7b747c9a98b966d81b5a99025bfcd0ad214b6ce2e0029ae1bd452773ec5906f7.png)______．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "合并同类项",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·北京·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_009e6ed4ab3369576f929a78",
+        "title": "填空题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "如果![](https://ali-cdn.actwise.xyz/images/mirrors/c52f749b1fa344afc1c26c9a9c542adef8eb64d6cdd6785624e256f7150b84b0.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/19d1245e5b1fc1fdd83b5677ecd6a595c7f750dc1bdce8fcb21425901494310d.png)是同类项，则![](https://ali-cdn.actwise.xyz/images/mirrors/9263e9daa7856955880a34c2b7d3fd238df844c7da49e7a29f5f282e4cd33032.png)______．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级下·重庆大渡口·开学考试"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_01f6b769c7450120f1a6ed12",
+        "title": "选择题：合并同类项",
+        "display_text": "若单项式![](https://ali-cdn.actwise.xyz/images/mirrors/5474ac83540008d43faa89ab2b233fd89e7a13644555ff9a49fcc07ac427db47.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/5fb524608c4a241515d65567cff2052f5db8494d85feceae3a638e760a2fc4d2.png)的和是单项式，则这两个单项式的和为（　　）A．![](https://ali-cdn.actwise.xyz/images/mirrors/01263ed680119ce7dc6b37d9c0ee0d93d8ede860d0033af3f60dd4365c69aff1.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/123ab1610a1e07b7bea106bc5474f5a7e0474c414da1ae80394e7bf694ae547a.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/0903a461ee34b512fda3190912a464433322b43d61daf081945a516d418f8d32.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/4492062d481e9260ba69f854fb283ee08c13c4456789ca30f5340fe320d24a6f.png)",
+        "fields": {
+          "difficulty_label": "容易",
+          "knowledge": [
+            "合并同类项",
+            "同类项的判断"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河南濮阳·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_033bfbc41dcf9fa9024d3025",
+        "title": "解答题：合并同类项",
+        "display_text": "第六届山西文化产业博览交易会（以下简称文博会）于10月19日在山西潇河国际会展中心开幕．据悉，本届文博会门票种类及价格如图所示．七年级某研学小组的10名同学利用周末到文博会参观．已知他们中有![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)名同学抢到了早鸟门票，其余同学购买了常规门票．![](https://ali-cdn.actwise.xyz/images/mirrors/fc21c81898bec410b60bab5bcaaeab42719b64b7c5122ec03ecb8fdbb0077441.png)\n(1)求该研学小组此次购买文博会门票的总费用（用含![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的代数式表示并化简）；\n(2)若有5人抢到早鸟门票．求该研学小组购买文博会门票的总费用．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "合并同类项",
+            "去括号",
+            "整式的加减中的化简求值",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·山西太原·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_04a055c8f35a6604b492bd5e",
+        "title": "填空题：合并同类项",
+        "display_text": "若![](https://ali-cdn.actwise.xyz/images/mirrors/d49ded42ab3ef7df01559a3b8b8325bafbbbe0d90ca85650140facb20dc964b4.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/f446284c8f0798d548d10062147b8a9cf5f365595e5e1bc91af3862686f94d17.png)是同类项，则它们合并的结果为__________．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "合并同类项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·辽宁朝阳·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_07120fea5bc45f43b516c16f",
+        "title": "选择题：同类项的判断",
+        "display_text": "若单项式![](https://ali-cdn.actwise.xyz/images/mirrors/11171a760deb9de6557b7812915ebb347e97e350c4b97c9379678d41ebd1682c.png)与单项式![](https://ali-cdn.actwise.xyz/images/mirrors/67303c27a4fd3addfd8b0b37ab75da67fdce588405e55444bfee513130131095.png)相加的结果仍为一个单项式，则![](https://ali-cdn.actwise.xyz/images/mirrors/9da9bcf4abcf16d63efb48268c75c04255315afa597212e4742353ed3207d59d.png)（       ）A．10B．11C．12D．13",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "同类项的判断",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·陕西西安·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0975fb28a7fbd12408aa22e6",
+        "title": "填空题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "多项式![](https://ali-cdn.actwise.xyz/images/mirrors/03fa0c3099eba0688197dbd2bc632f8c1ed6a01c916b4e2d78836df6478ebaa6.png)与多项式![](https://ali-cdn.actwise.xyz/images/mirrors/839a341b7626e90d8d0ef3e0fd7f86a4f7683b59dc22b89e22b43733ceafb5cf.png)相减后，不含二次项，则常数![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)的值是_________．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "整式加减中的无关型问题"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·四川凉山·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0a63437734828ea70a4dbed4",
+        "title": "解答题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "我们定义：对于有理数数![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)，若![](https://ali-cdn.actwise.xyz/images/mirrors/4ddaf0a67d87d81b35aa0b11d98f4e5be6c047939b7dea6446327d78aac45675.png)，则称![](https://ali-cdn.actwise.xyz/images/mirrors/2c00dde4fb56da5ef9ec50b6b95d2cdd7cc7bc7cbf688517d59a6c2721cd2d73.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/2a6cf2780f087cb24f629a109c9e91ab6109cbbe4b9fc82098defbc8f393524c.png)互为“和积友好数”．\n如：因为![](https://ali-cdn.actwise.xyz/images/mirrors/38b67de2a3b5cf419c8fdc469100ec1f37a348dfff1ad2855bc66060b0c7cd46.png)，所以![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/0379f3fef366e7743ee1032f9a0c42cd19aeeab75901f3794a7d851d5a82a56a.png)互为“和积友好数”．\n(1)下列各组数中，互为“和积友好数”的是________；（填序号）\n①![](https://ali-cdn.actwise.xyz/images/mirrors/1856ec1f513f27b956a02a8d77a163b90a026a2f9e809b78ad9344692fc077a4.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/749bf72c2227e19e3728577fb53f8a5478aecab3990fa9e2749d690a7dea8cfd.png)       ②![](https://ali-cdn.actwise.xyz/images/mirrors/61ad5740489893f280e022f271c98f812c6cab6fdd991d278b4aa1353856458b.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/bc677ebba5abd67a06e215cb4150a0943c5f1afe989ede19402febb69d942a62.png)\n(2)若![](https://ali-cdn.actwise.xyz/images/mirrors/e692748fc8a1397c1498fd68b970c900d32e0126a37aaef592e11db3e6bfc1ad.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/dce7ba4476258fb6ad94c7439a3c76c2a347fdb055d8b802a9bdbea1593620bc.png)互为“和积友好数”，求![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)的值；\n(3)若![](https://ali-cdn.actwise.xyz/images/mirrors/12b11a69df9d6f2482f949c6889f757dac47b8a44df7f9b52ebd514f4fdc272a.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/93160efb53b5520ccd0ce1053da1112f33c2012119e1d0723a738225457f7e6a.png)互为“和积友好数”，求式子![](https://ali-cdn.actwise.xyz/images/mirrors/ef14dcbb29e3d4e1d9f3f7ec1d8fc9a32189d2d0ddcbe906fbf33e9e3ecb75f1.png)的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "有理数乘法的实际应用",
+            "合并同类项"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·江西南昌·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0c6c2e930336c62a4b832d12",
+        "title": "选择题：合并同类项",
+        "display_text": "如果![](https://ali-cdn.actwise.xyz/images/mirrors/f129d18b3b2f6918ed46f199af8db0aa64ae780a92ea58b631e3ab840820da50.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/2c6a6cdf7d248353797a67766e1cb948f0b73395dcb67a4f7ecd6105976c144f.png)的和是单项式，则以m、n的值分别为（     ）A．1和![](https://ali-cdn.actwise.xyz/images/mirrors/1ff41afba1b38fc9108925c92b46f48488edd8484fa4b55a14eba0e2069d4668.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/7f959f6881a88f7816576cb8af9856f5fa3ffaf2ace4aaf12f7fc99df97b6474.png)和2C．1和2D．![](https://ali-cdn.actwise.xyz/images/mirrors/7f959f6881a88f7816576cb8af9856f5fa3ffaf2ace4aaf12f7fc99df97b6474.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/1ff41afba1b38fc9108925c92b46f48488edd8484fa4b55a14eba0e2069d4668.png)",
+        "fields": {
+          "difficulty_label": "容易",
+          "knowledge": [
+            "合并同类项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·重庆沙坪坝·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0c9b79ceb97051f3ced43f98",
+        "title": "选择题：合并同类项",
+        "display_text": "教材中“整式的加减”一章的知识结构图如下图所示，则①和②分别表示为（       ）![](https://ali-cdn.actwise.xyz/images/mirrors/5cf9d8d6eb2cb7943d81f031799d09201a8a8503468276e9422f36db22929a74.png)\nA．系数，次数B．单项式，合并同类项C．多项式，合并同类项D．同类项，合并同类项",
+        "fields": {
+          "difficulty_label": "容易",
+          "knowledge": [
+            "合并同类项",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·广东惠州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0d69dc932db8c8ce1ddfe2bd",
+        "title": "填空题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "若单项式![](https://ali-cdn.actwise.xyz/images/mirrors/da9704abdb3eee2ceb0c1bf288dd7b230e3b1a08365fe3428d5259038256c865.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/c15f880ab7abbcb46ff83baf9ae019e6000a17cdc6cfad82eebaed0b18be9753.png)是同类项，则![](https://ali-cdn.actwise.xyz/images/mirrors/6a37f328be828d8f60d05b8df1632d52df8b8167daaef34a24b9870846f05514.png)_______．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·福建三明·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0e6aaec2cc56d09203e5c4c2",
+        "title": "解答题：带有字母的绝对值化简问题",
+        "display_text": "已知单项式![](https://ali-cdn.actwise.xyz/images/mirrors/fb78831f46175bc1aa0350b0afcdd8eab178f349dca6edbfbefa52c819a6cefa.png)与单项式![](https://ali-cdn.actwise.xyz/images/mirrors/6c6ffb1a98f60cc25d6d3609c095dc6a17277082b837e30c012307a54c89dfa4.png)的和为单项式，且a，b，c满足![](https://ali-cdn.actwise.xyz/images/mirrors/cb1daf30b97bb9ef4ef1d5a4a1298b4bf4c350486c98c4f88f0ed3f0d46913b8.png)．![](https://ali-cdn.actwise.xyz/images/mirrors/91b9007adfb67dd11f5bf99c424f0957bef343fa85561b569fb73f9d14208dda.png)\n(1)填空：![](https://ali-cdn.actwise.xyz/images/mirrors/7e8c77b41c7ea5074a211c950c037fe2e5af9f2c9719d5d0c2bb7fedd81a6d37.png)______，![](https://ali-cdn.actwise.xyz/images/mirrors/3b0cc98b6ee06b812f55fdb4ab00fe79e093cf37e83a71ce0462ce80a6b8e31c.png)______，![](https://ali-cdn.actwise.xyz/images/mirrors/9255271b8ad750a0ae81f5444d0680f21850260b0eee4cf69e3c43f72d4da59d.png)______；\n(2)a，b，c在数轴上所对应的点分别为A，B，C，点P为数轴上一动点，其对应的数为x，点P在1到2之间运动时（![](https://ali-cdn.actwise.xyz/images/mirrors/ca933cee8d08b52a403648e92f2654d441783bd33928c1da167d6bde2906f794.png)时），请化简式子：![](https://ali-cdn.actwise.xyz/images/mirrors/f91070a97fd276b4458722dfb2e6f4ee676a509bfd244e0780a3317cdd09f28e.png)（请写出化简过程）；\n(3)在（1）（2）的条件下，点A，B，C开始在数轴上运动，若点A以每秒1个单位长度向左运动，同时点B和点C分别以每秒![](https://ali-cdn.actwise.xyz/images/mirrors/1791885fb823ff3175da42138dab1d126036bb234ea45a3d0a0e9da0a594d229.png)个单位长度和5个单位长度的速度向右运动，假设t秒钟后，点B与点C之间的距离表示为![](https://ali-cdn.actwise.xyz/images/mirrors/112d1ff4eebb21737c1a3d9a3110b8912c195761f901855a4e30b783558fc9d1.png)，点A与点B之间的距离表示为![](https://ali-cdn.actwise.xyz/images/mirrors/44c8583ceeb5a657c88bf626207d3e342aeea9a321ab35e3d88f70aff0ffa640.png)，若![](https://ali-cdn.actwise.xyz/images/mirrors/7608a1ee68eec2f950550fa18a0f1debe1584652071f411c3c535d64298965b4.png)的值保持不变，求m的值．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "带有字母的绝对值化简问题",
+            "已知同类项求指数中字母或代数式的值",
+            "绝对值非负性",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·广东广州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0e9b9a5ce36ece1fbae1889a",
+        "title": "填空题：解一元一次方程（一）——合并同类项与移项",
+        "display_text": "若关于x的方程![](https://ali-cdn.actwise.xyz/images/mirrors/53ad4b01f76f5cfdf38e1b2e896f7e08dc2e1a5319ca9e7660a4df5b1b08f34a.png)是一元一次方程，且方程的解为![](https://ali-cdn.actwise.xyz/images/mirrors/905484ea98ef4fc8e9466cf83ce46974df5110d3a86be667246907ccbcf6b563.png)．根据条件，判断下列说法正确的有_____．\n①一组按规律排列的数：![](https://ali-cdn.actwise.xyz/images/mirrors/651e2528861a069b02068e1502cd6a61c527aa0e79cd3aa90ce33fd9b3703eba.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/e5e0c91eba7b446945416da75496f5b4f271ed4b3025060e3989525d1f9363fd.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/c8293cb82099a88bb25fe5db302f26df95110e788387ee5b2ceeddc56d1d6352.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/4cac0225c3a95967b72c9c5a95c171f04dd36ce99d456cfa6409114982274116.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/d705d1fb5bd44cf2f414a9d7c2b00aee2f79bac46dedbca538ec1898f7fa9a7b.png)，第n个数可归纳为![](https://ali-cdn.actwise.xyz/images/mirrors/89509e5f54e3fa653fb1c2784e2e9b1fb00cde3b5210dec60fc86e66c63b2bd7.png)；\n②代数式![](https://ali-cdn.actwise.xyz/images/mirrors/4a292f440e9acf082581f210475bf0499aab8af368533e5f3d1877ab65c5bc57.png)的最小值为4；\n③若![](https://ali-cdn.actwise.xyz/images/mirrors/24251f4f02bd1566ebfd8e2436582f506a5fd68d008e1cac191ad865af989e21.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/1ed0db006df25c0022fd8b642aba74eef080a77a70665e1e6a64b3c562ff73ac.png)．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "解一元一次方程（一）——合并同类项与移项",
+            "数字类规律探索",
+            "绝对值的几何意义",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·重庆北碚·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_0f3b3783253d9f64a095069f",
+        "title": "解答题：合并同类项",
+        "display_text": "某同学做一道数学题，已知两个多项![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)和![](https://ali-cdn.actwise.xyz/images/mirrors/da935f69fdb7b1647a55d9a370add8a2baceea8ade8b321c223febcbb07f291a.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/68c0f78568a668e64c33eb2b83bff32fa950651af3d966eab2b7917330edf685.png)，试求![](https://ali-cdn.actwise.xyz/images/mirrors/5be3038f058aac79cad9f5768c63a0eeb391750955fdea64329ec14c03b178a6.png)，这位同学把![](https://ali-cdn.actwise.xyz/images/mirrors/5be3038f058aac79cad9f5768c63a0eeb391750955fdea64329ec14c03b178a6.png)看成![](https://ali-cdn.actwise.xyz/images/mirrors/a33fb6ec7075286ec0cae905698a01b8b272b266e2502b90471dba683da55aad.png)，结果求出的答案为![](https://ali-cdn.actwise.xyz/images/mirrors/d3e54d76ae7b591d93b3221488647f090210c93bb5058bef72724fbd0fb75794.png)．\n(1)求多项式![](https://ali-cdn.actwise.xyz/images/mirrors/c7e337291be406feadcc4e75f061182d68505d6218b70f919c252ed61bdbd087.png)；\n(2)请你替这位同学求出的正确答案．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "合并同类项",
+            "去括号",
+            "整式加减的应用"
+          ],
+          "subject": "czsx",
+          "type": "solve",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·江西赣州·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_107d3500839cd93979c0158f",
+        "title": "选择题：合并同类项",
+        "display_text": "下列计算正确的是（       ）A．![](https://ali-cdn.actwise.xyz/images/mirrors/c06249156e4537428c4ee817cb9fc2b5b38ed11908c14c525b5ad6d35299828d.png)B．![](https://ali-cdn.actwise.xyz/images/mirrors/6a82c2d2580f848b1a89739007c7078070771e1b7aed3217fd50b4b2b8ebc1b2.png)C．![](https://ali-cdn.actwise.xyz/images/mirrors/f0061adc4320124b73dbf379901916a8c055548f4c1422256023f779ab6f08cd.png)D．![](https://ali-cdn.actwise.xyz/images/mirrors/dc000f5a8992cb9ad75d1c5d951f4864fd7bd6224b8c6557eec8ca26b8ac24e3.png)",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "合并同类项",
+            "同类项的判断"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河南周口·月考"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_10ce10ba9c6812edd290432f",
+        "title": "填空题：已知字母的值 ，求代数式的值",
+        "display_text": "若![](https://ali-cdn.actwise.xyz/images/mirrors/b591233d1f130eab6986cbb79373ae0b01962396d25008b615eda1c0d5891c7f.png)，则![](https://ali-cdn.actwise.xyz/images/mirrors/246a8fabe1289b5e7426eeeee0307345e0b5e684d9171139e6b08224bfedbf86.png)______．",
+        "fields": {
+          "difficulty_label": "适中",
+          "knowledge": [
+            "已知字母的值 ，求代数式的值",
+            "合并同类项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·黑龙江绥化·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_11202a031a24fc547b278b66",
+        "title": "填空题：合并同类项",
+        "display_text": "如果单项式![](https://ali-cdn.actwise.xyz/images/mirrors/8c9315d8da4fd715b8e41420996340610f725fa2300bfbc3e88cba213e8144c7.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/9df74ff7a5579ac407772e00f1983d2a8446d3f9d40188d99d82043679ca6e1f.png)的和仍是单项式，那么![](https://ali-cdn.actwise.xyz/images/mirrors/d4779b282e51192533ea4d1a0839b4ac0c48342cfc2979c3cfa6054d2c5d7c16.png)______．",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "合并同类项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "fill_blank",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·河北邯郸·期末"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      },
+      {
+        "id": "k12q_11fe44f9441a279ad40e7f39",
+        "title": "选择题：合并同类项",
+        "display_text": "若关于![](https://ali-cdn.actwise.xyz/images/mirrors/bf6c7f8b75ef6612b1c008390d70bf772a6ae6d4864c14ca8b54ab651ffa3034.png)，![](https://ali-cdn.actwise.xyz/images/mirrors/5d5badf771435bc29130a42b8a28a0c1c39d29cf28b39475f3426526051ebdb2.png)的单项式![](https://ali-cdn.actwise.xyz/images/mirrors/e188f686e87dd12d823635328bb19ed5bbb8f123094b244d38feccd578c39ee3.png)与![](https://ali-cdn.actwise.xyz/images/mirrors/131dc4c291ae7a5ca837ed275bb31a65fc4029dcf0eaf1441928565f88e25dee.png)的和仍为单项式，则![](https://ali-cdn.actwise.xyz/images/mirrors/f26d136ac5bbec8d8373b0ed5e00ad609ce5d299b3d5061c0dae3cce6c0954a4.png)的值为（       ）A．2B．5C．7D．9",
+        "fields": {
+          "difficulty_label": "较易",
+          "knowledge": [
+            "合并同类项",
+            "已知同类项求指数中字母或代数式的值"
+          ],
+          "subject": "czsx",
+          "type": "choice",
+          "year": 2023
+        },
+        "evidence": {
+          "source": "23-24七年级上·辽宁沈阳·期中"
+        },
+        "score": 1,
+        "updated_at": "2026-06-03T11:38:13Z"
+      }
+    ],
+    "meta": {
+      "effective_year": 2023,
+      "mode": "rds",
+      "normalized_terms": [
+        "合并同类项",
+        "同类项",
+        "同类项的判断",
+        "已知同类项求指数中字母或代数式的值",
+        "整式加减中的无关型问题",
+        "整式加减的应用",
+        "解一元一次方程（一）——合并同类项与移项"
+      ],
+      "rds_attached": true,
+      "retrieval_signals": [
+        "structured",
+        "normalized_terms",
+        "semantic_text"
+      ],
+      "returned_count": 20,
+      "semantic_terms": [
+        "七年级",
+        "整式加减",
+        "定义新概念"
+      ],
+      "subject": "czsx"
+    }
+  }
+}

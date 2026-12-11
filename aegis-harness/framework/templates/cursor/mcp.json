@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aegis": {
+      "command": "aegisctl",
+      "args": ["--root", "${workspaceFolder}", "mcp", "serve"]
+    }
+  }
+}

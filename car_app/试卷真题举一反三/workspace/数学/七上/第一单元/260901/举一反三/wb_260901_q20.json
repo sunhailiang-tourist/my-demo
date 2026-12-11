@@ -1,0 +1,125 @@
+{
+  "id": "wb_260901_q20",
+  "created_at": "2026-09-01T12:45:00+08:00",
+  "updated_at": "2026-09-01T12:45:00+08:00",
+  "subject": "数学",
+  "grade": "七上",
+  "unit": "第一单元",
+  "batch_dir": "workspace/数学/七上/第一单元/260901",
+  "textbook": "苏科版",
+  "core_points": [
+    "数轴描点",
+    "有理数大小比较",
+    "乘方与绝对值"
+  ],
+  "knowledge_path": "数与代数>有理数>数轴",
+  "difficulty": 3,
+  "syllabus_align": [
+    "数轴",
+    "有理数"
+  ],
+  "exam_tags": {
+    "is_zhongkao_real": false,
+    "region": "江苏",
+    "year": null,
+    "paper": "",
+    "source_cite": ""
+  },
+  "source": {
+    "stem": "在数轴上画出表示下列各数的点：-(-2.5)，+1 1/2，(-1)^2025，-|-4|。再把这四个数按从小到大的顺序用“<”连接。",
+    "answer": "化简得 2.5，1.5，-1，-4；顺序：-4 < -1 < 1.5 < 2.5",
+    "solution": "-(-2.5)=2.5；+1 1/2=1.5；(-1)^2025=-1（奇次幂）；-|-4|=-4。在数轴上从左到右：-4，-1，1.5，2.5。",
+    "ocr_text": "周末检测第20题",
+    "image_refs": [
+      "c78738c0b8112b4f66cca0dbee1d3f38.jpg"
+    ]
+  },
+  "error_meta": {
+    "error_type": "计算",
+    "my_wrong_answer": "",
+    "note": "(-1)^奇数与-|-4|易算错。"
+  },
+  "variants": [
+    {
+      "index": 1,
+      "stem": "化简并比较大小：-(-3)，+2.5，(-1)^2024，-|-2|。用“<”连接。",
+      "answer": "-2 < 1 < 2.5 < 3",
+      "solution": "-(-3)=3；2.5=2.5；偶次幂(-1)^2024=1；-|-2|=-2。",
+      "difficulty": 3,
+      "core_points": [
+        "化简多重符号",
+        "大小比较"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 2,
+      "stem": "化简并比较大小：-(-1.5)，-2 1/2，(-2)^2，-|-3|。用“<”连接。",
+      "answer": "-3 < -2.5 < 1.5 < 4",
+      "solution": "1.5；-2.5；4；-3。注意(-2)^2=4，不要写成-4。",
+      "difficulty": 3,
+      "core_points": [
+        "乘方",
+        "大小比较"
+      ],
+      "similarity_to_source": "同型",
+      "origin": "synthesized",
+      "exam_tags": {
+        "is_zhongkao_real": false,
+        "region": "江苏",
+        "year": null,
+        "paper": "",
+        "source_cite": ""
+      },
+      "verify_rounds": 3
+    },
+    {
+      "index": 3,
+      "stem": "用数轴上的点表示下列各数，其中与原点距离最近的是（　　）\nA. -3　　B. 1　　C. 2　　D. 3\n并写出这四个数的绝对值。",
+      "answer": "B；绝对值依次为3,1,2,3",
+      "solution": "到原点的距离就是绝对值：|-3|=3，|1|=1，|2|=2，|3|=3。最小的是1，选B。",
+      "difficulty": 3,
+      "core_points": [
+        "绝对值几何意义",
+        "数轴"
+      ],
+      "similarity_to_source": "同考点",
+      "origin": "web",
+      "exam_tags": {
+        "is_zhongkao_real": true,
+        "region": "苏州",
+        "year": 2024,
+        "paper": "中考",
+        "source_cite": "2024·苏州中考第1题（并要求写出绝对值，保持难度）"
+      },
+      "verify_rounds": 3
+    }
+  ],
+  "review": {
+    "mastered": false,
+    "review_count": 0,
+    "next_review_at": null,
+    "last_result": null
+  },
+  "verify": {
+    "rounds": 3,
+    "passed": true,
+    "checked_at": "2026-09-01T12:45:00+08:00",
+    "notes": "R1逐个化简再排序；R2对照数轴左右；R3属描点比较大小。"
+  },
+  "pdf_paths": {
+    "questions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q20_题目.pdf",
+    "answers": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q20_答案.pdf",
+    "solutions": "workspace/数学/七上/第一单元/260901/举一反三/wb_260901_q20_思路.pdf"
+  },
+  "status": "active"
+}

@@ -1,0 +1,26 @@
+---
+description: Aegis 注释门禁 — 文件头/函数/字段可读成业务流程
+globs:
+alwaysApply: false
+---
+
+# Aegis-Comments · 注释绝对门禁
+
+**真源**：`aegis_govern/checks/comments.py` · `comments_ts.py` · Profile `gate.comments`
+
+## 要求
+
+1. **文件头**：作用 · 业务关联 · 上游 · 下游（中文关键词）
+2. **公开函数**：功能/业务含义 · 上下游 · 参数/返回/异常（TS：JSDoc 同等）
+3. **字段**：Pydantic `Field(description=…)`；TS 导出函数禁止裸 export
+4. **复杂体**：足够长的函数体须有块注释（`#` / `//`）
+
+## 命令
+
+```bash
+aegisctl comments --staged          # 或交互 commit hook
+aegisctl comments --full
+python -m aegis_govern.checks.comments_ts   # 前端
+```
+
+违规 → 先归类 FT-SENSOR-LINT / 注释门禁，再回灌规则或骨架，禁止只改业务糊弄过关。

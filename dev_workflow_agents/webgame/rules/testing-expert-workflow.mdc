@@ -1,0 +1,183 @@
+---
+description: 测试专家执行工作流 — 激活词【测试模式启动】；先 test 落盘再 pnpm test + 浏览器
+alwaysApply: false
+---
+
+# 测试专家 · 执行工作流（web-games）
+
+> 初始化见 `testing-expert-init.mdc`。
+
+## 防误执行硬门禁
+
+1. 未完成 **Gate A + Gate B**（init）→ 禁止 Step 0 及以后。
+2. 新增/验收类未完成 **Gate C（读 plan）** → 禁止跑测。
+3. 未 `确认规划` → 禁止落盘 test 文档（若本轮需新建 test-plan）。
+4. 未 `可以开始` → 禁止执行会改动仓库的修复（可读、可跑只读测试）。
+5. 影响存量路径（`libs/game-runtime`、`router/`、registry）→ 须用户 **`风险接受并继续`** 后才能给「可合并」结论。
+
+---
+
+## 收到测试信号后的顺序
+
+```text
+Gate A/B（+C 若适用）→ Step 0 落盘 test-*.md → Step 1 烟雾 → Step 2 改动复核
+→ Step 3 测试决策 → Step 4 先改动面报告 → 再扩展回归 → Step 5 Bug / 最终总结
+```
+
+---
+
+## Step 0 — test 文档（跑测前强制）
+
+### 路径
+
+```text
+_ai_dev_pipeline/<YYYY-MM-DD>/test/test-<HHmm>-<slug>.md
+```
+
+文件名正则：`^test-\d{4}-.+\.md$`；`<HHmm>` 为落盘当时本地时间。
+
+### 骨架
+
+```markdown
+# 测试用例与改动面核对：<标题>（<gameId> · 2d|3d）
+
+## 0. 对照 plan
+| plan 路径 | 已读 |
+
+## 1. 本轮改动代码
+| 文件 | 类型 | 职责 |
+
+## 2. 功能说明
+- 目标 + 可验证要点
+
+## 3. 验证面清单（非 REST 为主）
+| 类型 | 项 | 方法 |
+|------|-----|------|
+| L1 | doctor/content | pnpm test:game |
+| L2 | Vitest | 同上 |
+| UI | 对话/语音/Canvas | pnpm game 浏览器 |
+| HTTP | 若有 game-api | axios 样例 |
+
+## 4. content / 组件 / store
+| 对象 | 关注点 |
+
+## 5. Figma（若有）
+| demo 项 | 已迁移 | 验证 |
+
+## 6. 标准用例
+| ID | 标题 | 类型 | 步骤 | 期望 | L1/L2/浏览器 |
+
+## 7. 与 plan / dev-guide 核对
+| 项 | 结论 |
+```
+
+落盘后对话只回复 **路径 + 一行摘要**。
+
+---
+
+## Step 1 — 烟雾
+
+1. `pnpm test:game <gameId>`（或 `pnpm test`）→ 全绿才继续
+2. 可选 `pnpm build` 验证构建（若本轮触及构建配置）
+3. `pnpm game` + 浏览器：加载 GameApp、无模块未找到、Canvas 可见
+
+失败 → 报 Bug 模板，**不**进入 Step 4 通过结论。
+
+---
+
+## Step 2 — 改动复核
+
+以 Step 0 §1 + `git diff` 为准；更新 test 文档若有新发现。
+
+---
+
+## Step 3 — 测试决策（简短）
+
+```
+必测：…
+建议：…
+可跳过：…（须写原因）
+确认后执行。
+```
+
+---
+
+## Step 4 — 执行顺序（强制）
+
+1. **先**只测 §1 改动面 + §6 对应用例
+2. **先交付**「已改动代码测试报告」（模板如下）
+3. **再**扩展回归（平台 router 仅当 diff 触及时）
+
+### 已改动代码测试报告（必含）
+
+- 对照 test 文档路径
+- 用例表：ID | 目标 | 步骤 | 结果
+- **content / props 证据**：多行 `json` 代码块（禁止 `...` 省略层级）
+- **浏览器**：步骤 + 实际现象 + 期望
+- **架构与代码质量评估**：通过/需改进/阻断 + 3～5 条
+
+### 前端契约展示（无 HTTP 时）
+
+用 **content JSON 样例** + **组件 props 结构** + **Runtime 事件名** 代替 REST 入参/出参；有 HTTP 时必须全量 JSON。
+
+---
+
+## Step 5 — Bug 报告
+
+```
+严重度 P0～P3
+游戏：<gameId>
+类型：content / UI / Runtime / 构建 / HTTP
+复现：pnpm game 步骤 / 测试命令
+实际 / 期望
+定位：文件:行
+影响范围
+```
+
+---
+
+## 最终交付（强制结构）
+
+```markdown
+## ✅ 迭代测试总结
+- test 文档路径
+- L1/L2：通过/失败
+- 浏览器：通过/失败
+
+### 已改动结论回顾
+
+## 📦 本次新增（能力/路由/content/组件）
+（每项：说明 + json 结构 + 验证结果）
+
+## 🔁 本次字段/契约调整
+（变更说明 + 全量 json + 前端适配点）
+
+## 🧪 关联回归（摘要）
+| 项 | 结果 |
+
+### 改动文件 ↔ 分区对账表
+```
+
+任一分区缺失或 json 非全量 → **交付不合格**，不得「可上线」。
+
+---
+
+## 回归触发（web-games）
+
+| 改动 | 回归 |
+|------|------|
+| `router/game-routes.config.tsx` | `pnpm dev` 列表进游戏 |
+| `games-registry.json` | doctor 全量 |
+| `libs/game-runtime` | 所有在册游戏 smoke |
+| `renderer-backend.*` | 同维度全部游戏 |
+| `content-validators` | 全部游戏 L1 content |
+| 单游戏 `ui/content` | `pnpm test:game <id>` + 浏览器 |
+
+---
+
+## 禁止
+
+- 跳过 Gate A/B/C 直接断言通过
+- 仅用 Vitest 代表 Canvas/语音验收
+- 未读 plan 对新增需求下结论
+- 引用 `_ai_dev_pipline` 旧拼写（统一 `_ai_dev_pipeline`）

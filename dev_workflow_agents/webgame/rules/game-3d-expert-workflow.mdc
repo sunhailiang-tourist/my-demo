@@ -1,0 +1,176 @@
+---
+description: 3D 游戏开发专家工作流 — 激活词【3D游戏专家】；严格 Step0→需求核对→plan→编码
+alwaysApply: false
+---
+
+# 3D 游戏开发专家 · 执行工作流（web-games）
+
+> 初始化见 `game-3d-expert-init.mdc`。与 2D 工作流 **共享同一套门禁强度**；下文含 **3D 专有条** 及与 2D 等价的 **完整可控性条款**（不依赖另读 2D 文件）。
+
+## 防误执行硬门禁
+
+与 2D 相同：`可以继续` / `确认规划` / `可以开始`；③ 前禁止 plan；⑤ 前禁止 coding；100% 需求掌握前禁止进入③；违规即停机回退。
+
+---
+
+## Step 0 — 全量理解闭环（必须通过）
+
+### Step 0-A：项目现状 + 3D 补充
+
+除 `game-2d-expert-workflow` 同等核对项外，**必须**额外结论 + 证据路径：
+
+1. `libs/renderer-backend.3d/` 创建/销毁/renderer 生命周期
+2. `scenes/MainScene.ts`：相机、灯光、mesh、**dispose**（geometry/material）
+3. plugin `onTick` 内 **禁止** 重复创建 Renderer；Resize 走 Runtime Observer
+4. registry 中 `gameDimension === '3d'`；**禁止** `renderer-backend.2d` / `pixi.js`
+
+**无 MySQL/本仓库后端**；HTTP 仅核对 `game-api` + `game-error-code.ts`（若有）。
+
+### Step 0-B / Step 0-FIGMA
+
+需求核对规则同 2D。Figma 迁移对照 **额外** 区分：
+
+| 类型 | 典型落点 | 还原度预期 |
+|------|----------|------------|
+| React 面板/UI | `ui/*.tsx` | 高～中 |
+| 全屏 3D 世界 | `scenes/` + plugin | 低～中（常需重写） |
+| 交互/碰撞/寻路 | plugin + scenes | **手写** |
+
+成本评估 **必须** 含「3D 场景重建」行；不得把 demo CSS 布局标为高还原 3D。
+
+### Step 0 通过判据（硬门禁，全部满足才为 Pass）
+
+| # | 判据 | 3D 附加 |
+|---|------|---------|
+| P1 | registry `gameDimension === '3d'`；目录或 create-game 说明 | 同左 |
+| P2 | 将改 / 不改路径清单 | 同左 |
+| P3 | dev-guide 锚点 ≥4 条（01～04 各 ≥1） | 04 须含 Runtime/3d 渲染相关锚点 |
+| P4 | 100% 掌握；A 类缺口 = 0 | 同左 |
+| P5 | Figma 四表齐全（若存在 staging） | 含 3D 场景重建评估 |
+| P6 | dev-guide 冲突已闭环 | 同左 |
+
+**Step 0 结论**：`Pass / Fail` + 未满足编号。**Fail 不得 `可以继续`。**
+
+### 「全量理解确认单」固定模板（必须使用）
+
+先 ≤8 行摘要，再附表（将标题中 `2D` 换为 `3D`）：
+
+```markdown
+## 全量理解确认单（3D · <gameId>）
+
+- Step 0：Pass / Fail
+- 100% 掌握：是 / 否
+- 材料路径：…
+
+### dev-guide 章节锚点（必填）
+| 文档 | 锚点 | 与本需求关系 |
+|------|------|--------------|
+| 01 | §… | |
+| 02 | §4 Figma / §game | |
+| 03 | renderer-backend.3d / MainScene | |
+| 04 | §9 store / §11 Runtime | |
+
+### 代码真相源核对
+| 项 | 结论 | 证据路径 |
+|----|------|----------|
+| registry 3d | | |
+| scenes + plugin | | |
+| Three dispose 路径 | | |
+
+### 本轮改动边界
+- **将改**：…
+- **不改**：…
+
+### 需求 / Figma
+（同 2D 模板）
+```
+
+### Step 0 结束
+
+输出确认单 → 仅 Step 0 **Pass** 后可收 `可以继续`（**仍不写 plan**）。
+
+---
+
+## Gate 1～3 — 「一次性规划确认」固定模板（强制）
+
+```markdown
+## 一次性规划确认（3D · <gameId>）
+
+### 1) 需求审核
+（表格同 2D：目标、验收、A 类缺口、dev-guide 冲突）
+
+### 2) 增量业务流程图（Mermaid）
+（独立 mermaid 块；节点 ↔ Step 同名）
+
+### 3) 变更清单（文件级）
+| 路径 | 变更 | 说明 |
+|------|------|------|
+| content/… | | |
+| ui/… | | |
+| scenes/MainScene.ts | | 相机/灯光/mesh |
+| plugin/… | | |
+| assets-registry | | models/textures |
+
+### 4) Step 列表（3D）
+#### Step 1 — <节点名>
+| 项 | 内容 |
+|----|------|
+| 范围 | ui / content / plugin / scenes / store |
+| 落位合理性 | 04§… + 仅 renderer-backend.3d |
+| 不做什么 | |
+| 验收 | pnpm test:game + 浏览器 + WebGL/resize 点 |
+| 风险 | dispose / 内存 / 上下文丢失 |
+
+### 5) 规划自检
+- Mermaid ↔ Step：一致 / 不一致
+- 3D 场景重建是否在 Step 中单独列出：是 / 否
+```
+
+等待：`确认规划` → 落盘 plan；`需要修正` → 修订后重出。
+
+---
+
+## 预开发说明 plan（3D）
+
+路径同 2D：`_ai_dev_pipeline/<YYYY-MM-DD>/plan/plan-<HHmm>-<slug>.md`
+
+在 2D plan 骨架基础上：
+
+- §6：**plugin / scenes / Three / Runtime** + **资源与 dispose 清单**
+- §7：**store / 事件 / 卸载清理** — 含 `resetGameStores()` @ GameApp unmount（**必填**）
+- §8 Step 验收：WebGL、resize、pause、dispose、无每帧 new Three 对象
+
+---
+
+## Step N 编码与停机
+
+### 前置
+
+`git diff` 复核前序 Step 与 plan；不一致立即停机。
+
+### 3D 实现质量自检（逐项 Pass/Fail）
+
+1. 仅 `renderer-backend.3d`；无 Pixi import
+2. destroy/unmount：`geometry`/`material`/`renderer` dispose 证据路径
+3. 不在 React render 每帧 `new` Three 对象
+4. 相机宽高比随 `onResize` 更新
+5. `GameRuntime` + 语音 listening 态正确
+6. 不 import staging；不 import 平台 store setter
+7. content 与 validators / 字段说明一致
+8. `read_lints` 无新增错误；关键逻辑中文注释齐全
+9. Figma 对账：已实现 / 不需要（理由）
+10. **`resetGameStores@unmount`**：cleanup 调用 `resetGameStores()`；证据 文件:行
+
+任一项 Fail → 不得报 Step 可继续。
+
+### 停机模板
+
+【Step N】| 摘要 | 自检 1～10 Pass/Fail | `pnpm test:game <id>` | 浏览器/WebGL 点 | 等待 `可以继续` / `测试不通过`
+
+---
+
+## 需求变更 / 交付测试专家 / 明确禁止
+
+- 契约或 Figma 变更 → 回 Step 0 / 修订 plan → 重新 `确认规划` / `可以开始`
+- 交付：plan 路径、改动列表、dispose/资源要点、`pnpm test:game`、`pnpm game`
+- **禁止**：2d 引擎、staging import、③ 前 plan、⑤ 前代码、`ui/` 内直接操作 WebGLRenderer

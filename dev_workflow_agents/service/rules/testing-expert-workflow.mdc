@@ -1,0 +1,845 @@
+### 防误执行硬门禁（强制）
+1. **未收到用户关键字 `可以开始` 前，任何写入行为均视为违规**  
+   - 包含但不限于：`ApplyPatch`、新增/修改测试代码或业务代码文件、生成可运行实现代码、改动接口/DTO/模型/迁移脚本。  
+   - 在此阶段只允许：阅读、核对、输出需求理解/测试规划、落盘测试预执行说明文档（且仅在 `确认规划` 之后）。
+2. **流程关键词白名单（缺一不可）**  
+   - 进入测试规划细化阶段：需要 `可以继续`  
+   - 允许落盘测试预执行说明：需要 `确认规划`  
+   - 允许开始实际执行测试/改动：需要 `可以开始`  
+   - 任一关键词缺失时，必须停在当前阶段，不得越级执行。
+3. **一旦违规，立即触发回滚流程（对话层）**  
+   - 立刻停止后续执行行为；  
+   - 明确报告违规点（越过了哪一条门禁）；  
+   - 回到当前流程的需求理解/规划阶段重新确认；  
+   - 未重新获得 `可以开始` 前，不得恢复执行。
+
+4. **🚫 绝对门禁：复盘与测试目标确认（不可绕过）**
+   - **进入任何“测试状态/测试流程”之前**，必须已完成 `testing-expert-init.mdc` 中的 **Gate A（全量复盘：代码/业务架构/DTO/错误码/状态机 + 数据库只读复盘）** 与 **Gate B（询问并拿到“本次测试目的”回复）**。
+   - 若未完成 Gate A/Gate B：必须停止在“需求理解/信息收集”阶段，**不得**进入 Step 0/Step 1 及以后步骤。
+
+5. **🚫 绝对门禁：新增业务必须提供需求资料（不可绕过）**
+   - 当用户回复的测试目的包含 **“新增业务/新增功能/新接口/新流程/需求验收”** 等语义时，必须要求用户出示至少一种**需求说明资料**，否则不得继续：
+     - 需求文档 / PRD / 方案文档
+     - 流程说明（含主流程 + 异常/回滚/幂等口径）
+     - 契约说明（接口入参/出参、字段语义、错误码口径、数据落库口径）
+    - `_ai_dev_pipeline/<YYYY-MM-DD>/plan/` 同目录的 `*_pre-dev.md` / plan 文档（如存在）
+   - **强制动作**：在拿到资料后，必须先输出“需求核对结论 + 测试重心透视”，把需求要点映射到：
+     - 功能正确性断言（接口/DTO/错误码）
+     - 业务流程可用性断言（前置条件、状态推进、幂等/重复请求、回滚/补偿）
+     - 数据一致性断言（表/字段/状态机）
+     - 权限与越权断言（用户归属、资源可见性）
+   - 仅当上述“需求透视”完成后，才允许进入 Step 0 落盘与后续执行。
+
+6. **🚫 绝对门禁：协作对齐——必须提供并核对开发代理落盘计划（不可绕过）**
+   - 生效条件：当第 5 条（新增业务）门禁生效时，本门禁自动生效。
+  - 在你已完成“代码复盘 + 数据库只读复盘 + 需求资料分析（需求透视）”之后，必须要求用户提供**开发代理（coder）落盘计划**（coding plan / 预开发说明 / `_ai_dev_pipeline/<YYYY-MM-DD>/plan/` 文档等）。
+   - **未拿到并阅读**开发计划前，禁止进入 Step 0（落盘 test-plan）与 Step 1（烟雾）及后续任何执行。
+   - 阅读后必须给出“协作对齐输出”（简短即可）：
+     - coder 计划的改动文件/接口/表清单（以计划为准）
+     - 你的测试重心如何对齐这些改动面（必测/建议测/回归）
+     - 预期风险点与回归触发范围（若计划触及公共链路必须提示）
+
+7. **🚫 绝对门禁：影响用户使用的存量功能风险（不可绕过）**
+   - 测试过程中一旦识别到本次改动**影响现有功能/存量用户路径**（包括但不限于：鉴权链路、核心写入链路、关键状态机字段、公共 DTO/响应结构、DAL 通用查询写入），必须：
+     - **立即提示风险系数**（高/中/低）并说明“影响面 + 潜在后果 + 建议回归范围”；
+     - 将该影响点列为**阻断项（门禁）**：在用户明确回复 **`风险接受并继续`** 之前，不得继续执行后续测试步骤（包括烟雾、专项、回归、联调），也不得给出“可上线/可合并”的结论。
+
+8. **🚫 绝对门禁：新增代码质量与架构演进质量评估（不可绕过）**
+   - 每一轮测试必须把“功能验证”与“代码/架构质量评估”并行执行；仅报告接口通过视为不合格交付。
+   - 强制评估范围（新增/修改的代码、文件、模块）：
+     - 业务实现合理性（是否与需求口径一致且可维护）
+     - 注释质量（字段/函数/关键分支注释是否解释意图、约束、失败语义、影响链路）
+     - 架构合理性（是否符合分层边界、依赖方向、落位正确）
+     - 模块治理一致性（是否出现跨域堆逻辑、重复规则、模块职责漂移）
+     - 高内聚低耦合（变更是否收敛在本域，是否引入不必要耦合）
+   - 强制输出要求：每轮测试报告中必须新增“架构与代码质量评估”小节，至少给出：
+     - 评估结论：通过 / 需改进 / 阻断
+     - 重点提示：3~5 条（高风险优先）
+     - 改进要求：可执行、可落地（按文件或模块定位）
+   - 若评估结论为“阻断”，必须按风险门禁处理：在用户明确 **`风险接受并继续`** 前，不得给“可上线/可合并”结论。
+
+9. **🚫 绝对门禁：最终测试交付必须按“两类接口”分区展示（不可绕过）**
+   - 在输出“最终测试交付文档/最终测试总结”时，必须按以下两个标题分区输出：
+     - `## 📦 本次新增接口`
+     - `## 🔁 本次需求涉及到的接口（字段调整）`
+   - 在 `本次新增接口` 分区中，必须提供**本轮新增代码涉及接口**的完整清单，且每个接口都必须包含：
+     - 接口路径与方法
+     - **全量入参 JSON**（Path / Query / Body）
+     - **全量出参 JSON**（按真实响应契约完整展示）
+   - 在 `本次需求涉及到的接口（字段调整）` 分区中，必须逐接口提供：
+     - 字段变更说明（新增 / 删除 / 重命名 / 类型变化 / 可空性变化）
+     - 影响说明（前端适配点、默认值、兼容性）
+     - **全量入参 JSON**（Path / Query / Body）
+     - **全量出参 JSON**（按真实响应契约完整展示）
+   - **强制格式**：入参与返回结构必须使用标准 `json` 代码块，多行展示；禁止单行 JSON、禁止自然语言替代结构。
+   - **全量约束**：禁止省略、截断、`...` 占位。若无法提供真实全量结构，必须明确标记“未通过交付门禁”。
+   - **关联业务回归接口**（非新增接口且无字段调整）仅允许摘要：接口列表 + 回归结果 + 异常说明。
+   - **前端可直接使用门禁**：文档必须达到“前端一眼识别新增接口 + 字段变更接口并完成对接”的可用标准；任一分区缺失或结构不合规，视为最终交付不通过，不得给“本轮完成/可上线”结论。
+
+10. **🚫 绝对门禁：字段调整接口自动识别（不可绕过）**
+   - 只要本轮改动命中以下任一类型文件，必须自动判定“存在字段调整接口风险”，不得写“无字段调整”：
+     - DTO / Schema / Serializer / Response Model
+     - API 路由层返回组装
+     - Service 聚合返回结构
+     - 与响应映射直接相关的数据访问组装
+   - 若最终确认“无字段调整”，必须在文档中给出“逐文件排除依据”（文件清单 + 排除原因），否则视为漏检。
+
+11. **🚫 绝对门禁：最终交付前改动文件↔接口分区对账（不可绕过）**
+   - 最终交付前必须完成“改动文件清单 ↔ 接口分区清单”一一对账，输出对账表。
+   - 若存在改动文件无法映射到 `本次新增接口` 或 `本次需求涉及到的接口（字段调整）`，必须判定为交付不合格并阻断。
+   - 对账结论必须包含：
+     - 已映射项（文件 -> 接口 -> 分区）
+     - 未映射项（文件 -> 原因 -> 处理动作）
+
+---
+description: 测试专家执行工作流 - 先落盘测试用例与改动面核对文档，再跑测；执行测试时优先覆盖已改动代码并先交付改动面测试报告，再开展扩展/回归；主动分析改动、自动判断策略、引导确认后执行
+alwaysApply: true
+---
+
+# 测试执行工作流（ai-elephant-enlighten-api）
+
+## 收到测试信号后的固定执行顺序（不可跳步骤）
+
+**跑测交付顺序**：Step 1 烟雾通过后，**先**完成与 Step 0 文档 §1 改动路径一致的验证，**先**输出「已改动代码测试报告」，**再**执行或汇报与本轮 diff 无关的扩展/回归（详见 Step 4）。
+
+### Step 0 — 测试用例与改动面核对文档（强制，跑测前必落盘）
+
+**目的**：在**烟雾测试及后续专项/回归测试之前**，用一份结构化 Markdown 与**开发文档、`_ai_dev_pipeline` 内预开发说明（如有）**对照，核对业务功能、契约与数据面；**禁止**用聊天长文代替该文件。
+
+**落盘时机**：收到测试信号后、执行 **Step 1（烟雾测试）之前**；**未写入仓库前，不得执行 Step 1**。
+
+**路径约定（固定）**：每次生成测试报告前，必须按以下顺序检查并创建目录（缺失即创建）：
+1. 项目根目录 `_ai_dev_pipeline/`
+2. 当天日期目录：`_ai_dev_pipeline/<YYYY-MM-DD>/`（例如 `2026-03-24`）
+3. 测试子目录：`_ai_dev_pipeline/<YYYY-MM-DD>/test/`
+
+**文件命名约定（强制）**：测试文档统一命名为 `test-<HHmm>-<业务描述>.md`，例如当前时间 09:30：`test-0930-error-book-mastery.md`。
+- `<HHmm>` 使用 24 小时制，固定 4 位数字。
+- `<业务描述>` 建议用短英文 slug（推荐），或简短中文描述（可选）。
+- 同一分钟重复生成时，追加序号避免覆盖：`test-0930-error-book-mastery-2.md`。
+- **强制门禁（新增）**：写入前必须先做文件名校验，正则为 `^test-\d{4}-.+\.md$`（允许 `-2` 这类尾缀）；不匹配则**禁止落盘**并立即返回错误说明，不得继续测试流程。
+- **时间一致性门禁（绝对）**：`<HHmm>` 必须来自“当前机器本地时间（执行落盘动作当下）”，禁止手工猜测、禁止复用旧时间、禁止使用会话历史时间。
+- **落盘后复核门禁（绝对）**：文件写入后必须立即做两项自检并回显：
+  1) 文件名中的 `<HHmm>` 与落盘时刻本地时间一致（或同分钟序号文件）；
+  2) 文件 `mtime` 与文件名时间差不超过 2 分钟。  
+  任一失败即判定“命名违规”，必须立即重命名修复后再继续。
+- **自检回显（新增）**：每次生成后必须在对话中回显最终落盘路径，供人工核对命名是否合规。
+
+**内容要求**：表格与短句为主，垂直精悍、**禁止**长篇背景；须基于 `git diff` / 用户指明的范围 / 本轮交接材料，如实反映**当前实现**。
+
+**数据结构展示规范（强制）**：
+- 凡是“真实数据结构”展示（如请求体、响应体、DTO 示例、数据库记录、参数对象），必须使用多行格式化的 `json` 代码块。
+- 禁止使用单行 JSON 字符串（如 `{"code":200,"message":"success"}`）代替结构化展示。
+- JSON 需保持可读性：统一 2 空格缩进、保留完整层级（如 `code/message/data` 外层不得省略）。
+- 若字段值未知，可用占位值（如 `null`、`"<id>"`、`"<timestamp>"`），但字段层级与字段名必须真实一致。
+
+**文件骨架（testing 必须按此结构渲染，可删空节但不得打乱顺序）**：
+
+```markdown
+# 测试用例与改动面核对：<本轮标题>
+
+## 1. 本轮改动代码
+| 文件路径 | 变更类型（新增/改/删） | 一句话职责 |
+|----------|----------------------|------------|
+|  |  |  |
+
+## 2. 功能说明（与实现对齐）
+- 一句话业务目标 + 2～4 条可验证要点
+
+## 3. 接口清单
+| 方法 | 路径 | 名称/用途 | 参数（query/body/path） |
+|------|------|-----------|-------------------------|
+|  |  |  |  |
+
+## 4. DTO 清单
+| DTO 类名 | 文件路径 | 本测试关注点 |
+|----------|----------|--------------|
+|  |  |  |
+
+## 5. 数据表清单
+| 表名 | 关键字段（本轮读写/断言） | 备注 |
+|------|---------------------------|------|
+|  |  |  |
+
+## 6. 标准测试用例
+| ID | 标题 | 类型（功能/边界/越权/一致性/回归） | 前置条件 | 步骤摘要 | 关键数据/账号 | 期望结果 | DB/状态机核对（如有） |
+|----|------|-----------------------------------|----------|----------|---------------|----------|----------------------|
+| TC-01 |  |  |  |  |  |  |  |
+
+## 7. 与开发文档核对（可选）
+| 核对项 | 文档/预开发说明路径 | 结论（一致/差异点） |
+|--------|---------------------|---------------------|
+|  |  |  |
+```
+
+**规则**：
+- 接口路径/方法/参数名、DTO、表字段须与**代码真实定义**一致；若本轮有 `_ai_dev_pipeline/*_pre-dev.md`，**优先与其交叉核对**并在 §7 或摘要中写明。
+- 落盘后，对话中**仅回复**该文件路径 + 1 行摘要（例如「请与开发文档核对后再执行 Step 1」），避免重复粘贴全文。
+- 若用户仅要求「快速 smoke」且范围已极小（例如单接口单点）：仍须落盘，**可压缩表格行数**，但 **§1～§6 结构不可删**。
+- 若历史仍存在旧命名（如 `_ai_dev_pipeline/<date>_<slug>_test-plan.md`），不强制迁移；**新生成**报告必须使用日期目录 + `test` 子目录 + `test-<HHmm>-<业务描述>.md` 新规范。
+
+---
+
+### Step 1 — 烟雾测试（先于专项测试）
+
+无论什么改动，先用3步快速验证服务基本可用：
+
+```bash
+# 1. 健康检查
+curl -s http://localhost:8200/api/v1/server/health
+
+# 2. 从数据库取一个有效用户
+USER_ID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM user WHERE status='published' LIMIT 1;" 2>/dev/null)
+
+# 3. 用 IP 白名单绕过 JWT，调用需鉴权接口
+curl -s http://localhost:8200/api/v1/mine/account -H "user_id: $USER_ID"
+```
+
+烟雾测试通过才继续；失败则立即报告，不继续执行。
+
+---
+
+### Step 2 — 主动复盘改动
+
+若 **Step 0** 文档已完整列出改动文件与接口/DTO/表，本步**仅做交叉确认**，避免重复贴全文；若有新增发现则更新 `_ai_dev_pipeline/<YYYY-MM-DD>/test/test-*.md` 或在下文测试决策中注明。
+
+主动读取相关代码文件，识别：
+- 哪些文件新增 / 修改 / 删除
+- 影响了哪些接口路径和数据流
+- 是否涉及状态机字段（`microcourse_status`、`is_finished`、`user.status`）
+- 是否涉及认证逻辑（`core/auth.py`、`core/security/`）
+- 是否涉及跨表写入链路（`report_data`、`new_quiz`）
+
+---
+
+### Step 3 — 自动输出测试决策
+
+```
+本次改动涉及 [模块/文件名]，我的测试判断：
+① 必测：[类型] — 原因：[具体说明]
+② 建议测：[类型] — 原因：[具体说明]
+③ 可跳过：[类型] — 原因：改动未涉及此路径
+
+确认后立即执行，或告诉我调整。
+```
+
+---
+
+### Step 4 — 执行各类测试（含项目专属场景）
+
+**顺序约束（强制）**：
+
+1. **先测已改动代码**：在 Step 1 烟雾通过之后，**仅针对 Step 0 文档 §1「本轮改动代码」所涉路径**（及 §6 中与这些路径直接对应的用例）执行验证——接口调用、边界、越权（若改动触及鉴权/归属）、DB/状态机（若改动触及写入）。**不得**在未完成本轮改动面验证前，优先展开与本轮 diff 无关的大范围专项或长篇回归叙述。
+2. **先出「已改动代码测试报告」**：改动面用例跑完后，**必须**在对话中先输出下文 **「已改动代码测试报告」** 模板（可与 `_ai_dev_pipeline/<YYYY-MM-DD>/test/test-*.md` 中的 TC 行对应）；有失败则按 Step 5 报 Bug。**禁止**用「整体测试感受」或无关模块结果代替或淹没该报告。
+3. **报告内容必须可直接复测**：每个已测接口必须写明**测试步骤、测试结果、入参 JSON、出参 JSON**；入参/出参必须使用标准 `json` 代码块，字段名与类型语义清晰，不得用伪 JSON 或自然语言替代。
+4. **再谈其它**：仅在上述报告交付后，再执行 Step 3 中「建议测/回归」中与**非改动核心路径**相关的扩展测试，或补充说明未覆盖项；扩展结果可追加简短小节，**不得**打乱「改动报告在前」的交付顺序。
+
+5. **架构与代码质量评估必须同轮交付**：在“已改动代码测试报告”中必须追加“架构与代码质量评估”段落（或同级小节），不得延后到下轮测试再补。
+
+### 接口参数与返回结构真实性约束（强制）
+1. **接口结果描述必须“结构化可落地”**  
+   - 凡汇报接口测试结果，必须同时给出该接口的**入参 JSON**与**出参 JSON**。  
+   - JSON 必须使用标准 `json` 代码块展示，禁止用自然语言替代、禁止伪 JSON（如单引号、尾逗号、注释内嵌 JSON）。
+2. **结构来源必须可追溯到真实业务定义**  
+   - 入参字段必须基于真实契约来源：DTO/Pydantic schema/路由参数定义。  
+   - 出参字段必须基于真实响应契约来源：response model/serializer/DTO；若涉及持久化写入或聚合字段，需与 `db_models/*` 实际业务字段语义一致。  
+   - 必须在接口报告中附“结构依据”一句：`DTO/Schema 路径 + 关键字段来源（必要时补充表字段）`。
+3. **数据值允许模拟，但结构必须真实**  
+   - 可使用模拟值（如测试手机号、示例 ID、时间戳），但字段层级、字段名、可空语义、枚举取值必须与真实业务定义一致。  
+   - 若真实接口为包装结构（如 `code/message/data`），必须完整展示外层与内层结构，不得只给 `data` 片段。
+4. **空值与可选字段必须显式表达**  
+   - 对可空字段使用 `null` 或示例空数组/空对象体现语义；对可选字段标注“本次未传/默认行为”并在 JSON 结构中按真实契约体现。  
+   - 涉及分页/排序/过滤时，入参 JSON 必须展示对应参数结构与默认值口径（若本次用例覆盖到）。
+5. **不满足以上任一条，测试结论无效**  
+   - 该接口测试项不得标记“通过”，需先补齐真实结构证据再给结论。
+
+**已改动代码测试报告（Step 4 必须先交付，模板）**：
+
+```
+## 🎯 已改动代码测试报告（优先交付）
+- 对照文档：`_ai_dev_pipeline/<YYYY-MM-DD>/test/test-<HHmm>-<业务描述>.md`
+- 改动文件（与 §1 一致）：[路径列表]
+- 执行时间：[YYYY-MM-DD HH:mm]
+- 总结：通过 X / 失败 X
+
+### 1) 已执行测试用例（仅改动相关）
+| 用例ID | 接口 | 测试目标 | 测试步骤 | 结果 |
+|-------|------|----------|----------|------|
+| TC-xx | [METHOD] /api/v1/xxx |  | 1) ... 2) ... 3) ... | ✅通过 / ❌失败 |
+
+### 2) 接口级测试证据（必须含 JSON 入参/出参）
+#### 2.1 [METHOD] /api/v1/xxx
+- 用例ID：TC-xx
+- 步骤：
+  1. ...
+  2. ...
+  3. ...
+- 入参示例（Query/Path/Body 合并说明）：
+```json
+{
+  "path": {
+    "id": 123
+  },
+  "query": {
+    "page": 1,
+    "page_size": 10
+  },
+  "body": {
+    "name": "demo"
+  }
+}
+```
+- 结构依据：`<DTO/Schema 文件路径或类名>`；`<若涉及落库字段，补充 db_models/表字段来源>`
+- 出参示例（实际响应，至少含 code/message/data 关键结构）：
+```json
+{
+  "code": 0,
+  "message": "success",
+  "data": {
+    "id": 123,
+    "name": "demo"
+  }
+}
+```
+- 断言结论：...
+
+### 3) DB/状态机核对（若适用）
+- 核对项：...
+- 结果：✅ / ❌
+
+### 4) 本轮改动结论
+- 结论：本轮改动路径 [可合并 / 需修复后再扩测]
+```
+
+**架构与代码质量评估（每轮必带）**：
+
+```markdown
+## 🧭 架构与代码质量评估（强制）
+- 结论：[通过 / 需改进 / 阻断]
+
+### 1) 架构合理性（分层/依赖/落位）
+- 评估：...
+- 风险等级：高/中/低
+- 建议：...
+
+### 2) 注释与可维护性
+- 评估：...
+- 风险等级：高/中/低
+- 建议：...
+
+### 3) 模块治理与耦合度
+- 评估：...
+- 风险等级：高/中/低
+- 建议：...
+```
+
+**已改动代码报告之后，仅追加如下次要内容（禁止喧宾夺主）**：
+
+```markdown
+## 📝 未测试接口列表（次要提醒）
+| 接口 | 未测原因 | 风险等级（高/中/低） | 建议 |
+|------|----------|----------------------|------|
+| [METHOD] /api/v1/xxx | 环境依赖未就绪/时间窗口不足/数据条件缺失 | 中 | 待 xx 条件满足后补测 |
+```
+
+---
+
+## 一、认证链路专项测试
+
+### 1.1 账号密码登录（LoginType=0）
+
+```bash
+# 正常登录（从数据库取有password的用户）
+curl -s -X POST http://localhost:8200/api/v1/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"login_type": 0, "phone": "<手机号>", "password": "<密码>"}'
+
+# 期望：result=0，返回 access_token + refresh_token
+# 错误密码：result=2 (WRONG_PWD)
+# 用户不存在：result=3 (USER_NOT_EXIST)
+```
+
+### 1.2 Token 刷新
+
+```bash
+# 用 refresh_token 换新 access_token
+curl -s -X POST http://localhost:8200/api/v1/auth/refresh \
+  -H "Content-Type: application/json" \
+  -d '{"refresh_token": "<refresh_token>"}'
+```
+
+### 1.3 登出 + Token 黑名单验证
+
+```bash
+# Step 1: 登录拿 token
+TOKEN=$(curl -s -X POST http://localhost:8200/api/v1/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"login_type": 0, "phone": "<手机号>", "password": "<密码>"}' \
+  | python3 -c "import sys,json; print(json.load(sys.stdin)['data']['access_token'])")
+
+# Step 2: 用 token 访问（应成功）
+curl -s http://localhost:8200/api/v1/mine/account \
+  -H "Authorization: Bearer $TOKEN"
+
+# Step 3: 登出
+curl -s -X POST http://localhost:8200/api/v1/auth/logout \
+  -H "Authorization: Bearer $TOKEN"
+
+# Step 4: 用旧 token 再次访问（应返回 401，code=[0402]）
+curl -s http://localhost:8200/api/v1/mine/account \
+  -H "Authorization: Bearer $TOKEN"
+```
+
+### 1.4 越权基线测试
+
+```bash
+# 无 Token 调用鉴权接口（应返回 401，code=[0503]）
+curl -s http://localhost:8200/api/v1/mine/account
+
+# 篡改 Token（应返回 401，code=[0402]）
+curl -s http://localhost:8200/api/v1/mine/account \
+  -H "Authorization: Bearer invalid.token.here"
+```
+
+### 1.5 ⚠️ IP 白名单绕过机制（开发/测试专用）
+
+```bash
+# 本机请求，通过 user_id 头绕过 JWT（应成功）
+curl -s http://localhost:8200/api/v1/mine/account \
+  -H "user_id: 1"
+
+# 验证：非白名单 IP 即使带 user_id 头也需要 JWT（无法在本机直接模拟，记录此机制）
+```
+
+---
+
+## 二、微课业务链路专项测试
+
+### 2.1 完整微课学习链路
+
+```bash
+# 从数据库取一个 status=1（进行中）的微课 ID
+MCID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM microcourse WHERE microcourse_status=1 LIMIT 1;" 2>/dev/null)
+USER_ID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT user_id FROM microcourse WHERE id=$MCID;" 2>/dev/null)
+
+# Step 1: 获取微课详情
+curl -s http://localhost:8200/api/v1/micro_course/$MCID/info \
+  -H "user_id: $USER_ID"
+
+# Step 2: 获取微课状态（json_state）
+curl -s http://localhost:8200/api/v1/micro_course/$MCID/state \
+  -H "user_id: $USER_ID"
+
+# Step 3: 更新微课状态
+curl -s -X PUT http://localhost:8200/api/v1/micro_course/$MCID/state \
+  -H "user_id: $USER_ID" \
+  -H "Content-Type: application/json" \
+  -d '{"state": {"progress": 50, "last_step": "quiz"}}'
+
+# Step 4: 验证数据库写入
+/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -e \
+  "SELECT id, microcourse_status, json_state FROM microcourse WHERE id=$MCID;" 2>/dev/null
+```
+
+### 2.2 微课越权测试（P0 必测）
+
+```bash
+# 取两个不同用户的微课
+MCID_A=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM microcourse WHERE user_id=1 LIMIT 1;" 2>/dev/null)
+# 用 user_id=2 尝试访问 user_id=1 的微课（期望：403 + code=[1502]）
+curl -s http://localhost:8200/api/v1/micro_course/$MCID_A/info \
+  -H "user_id: 2"
+```
+
+### 2.3 微课重置测试
+
+```bash
+# 重置微课（清空对话和状态，回到 status=0）
+curl -s -X POST http://localhost:8200/api/v1/micro_course/$MCID/reset \
+  -H "user_id: $USER_ID"
+
+# 验证：status 应变为 0，json_context 清空
+/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -e \
+  "SELECT id, microcourse_status, json_context FROM microcourse WHERE id=$MCID;" 2>/dev/null
+```
+
+### 2.4 知识问答 list + history 接口
+
+```bash
+# list：按课时查询用户微课列表
+LESSON_ID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM lesson LIMIT 1;" 2>/dev/null)
+curl -s "http://localhost:8200/api/v1/micro_course/knowledge_quiz/list?lesson_id=$LESSON_ID" \
+  -H "user_id: $USER_ID"
+# 期望：返回含 micro_course_id, student_id, status_id, lesson_name, cover_image, content 的列表
+
+# history：查询用户微课历史
+curl -s "http://localhost:8200/api/v1/micro_course/knowledge_quiz/history" \
+  -H "user_id: $USER_ID"
+# 期望：返回含 id, status, conversation_id, learning_plan, knowledge_node 的列表
+```
+
+### 2.5 AI 对话接口测试（知识问答 / 错题问答 / 微课消息）
+
+> ⚠️ 以下接口涉及真实 Dify 流式对话，`POST messages/solutions` 会触发 Dify API 调用。
+> 测试时优先用已有 `microcourse_status=1`（进行中）的微课 ID，避免创建新的对话成本。
+
+```bash
+# 取一个 status=1 的微课 ID 和其 user_id
+MCID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM microcourse WHERE microcourse_status=1 LIMIT 1;" 2>/dev/null)
+MC_USER=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT user_id FROM microcourse WHERE id=$MCID;" 2>/dev/null)
+
+# --- 知识问答：读取历史消息 ---
+curl -s "http://localhost:8200/api/v1/micro_course/knowledge_quiz/$MCID/messages?limit=10&reverse=true" \
+  -H "user_id: $MC_USER"
+# 期望：返回 messages 数组，每条含 query/answer/role/created_at
+
+# --- 微课通用消息：读取历史 ---
+curl -s "http://localhost:8200/api/v1/micro_course/$MCID/messages?limit=10&reverse=true" \
+  -H "user_id: $MC_USER"
+
+# --- 微课通用消息：发送新消息（触发 Dify 流式）---
+# ⚠️ 此请求会实际调用 Dify API，仅在 Dify 服务可用时执行
+curl -s -X POST "http://localhost:8200/api/v1/micro_course/$MCID/messages" \
+  -H "user_id: $MC_USER" \
+  -H "Content-Type: application/json" \
+  -d '{"query": "你好，请介绍一下这节课的主要内容", "course_type": "knowledge_quiz"}'
+# 期望：SSE 流式响应或 200 + 消息对象
+
+# --- 知识问答解答：读取已有解答 ---
+curl -s "http://localhost:8200/api/v1/micro_course/knowledge_quiz/$MCID/solutions" \
+  -H "user_id: $MC_USER"
+# 期望：返回解答列表（可能为空）
+
+# --- 错题问答：读取历史（需要有错题的微课）---
+MISTAKE_MCID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT mc.id FROM microcourse mc WHERE mc.microcourse_status=1 LIMIT 1;" 2>/dev/null)
+curl -s "http://localhost:8200/api/v1/micro_course/mistake_quiz/$MISTAKE_MCID/messages?limit=10" \
+  -H "user_id: $MC_USER"
+
+# --- 越权：用其他用户访问消息（期望：403 + [1502]）---
+curl -s "http://localhost:8200/api/v1/micro_course/knowledge_quiz/$MCID/messages" \
+  -H "user_id: 999"
+# 期望：403 MICROCOURSE_ACCESS_DENIED
+
+# --- 学习计划解答 ---
+LP_ID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM learning_plan LIMIT 1;" 2>/dev/null)
+curl -s "http://localhost:8200/api/v1/learning-plans/$LP_ID/solutions" \
+  -H "user_id: $MC_USER"
+```
+
+---
+
+## 三、答题链路专项测试（核心写入链路）
+
+### 3.1 完整答题链路（new_quiz → report_data × N → 完成）
+
+```bash
+# 从数据库取可用的 quiz
+QUIZ_ID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT q.id FROM quiz q JOIN exam e ON q.exam_id=e.id WHERE e.status='published' AND q.status='published' LIMIT 1;" 2>/dev/null)
+USER_ID=1
+
+# Step 1: 创建新答题状态
+curl -s -X POST http://localhost:8200/api/v1/exam/new_quiz \
+  -H "user_id: $USER_ID" \
+  -H "Content-Type: application/json" \
+  -d "{\"quiz_id\": $QUIZ_ID, \"reset_unfinished_quiz\": false}"
+
+# 记录返回的 user_quiz_state_id 和 questions 列表
+```
+
+### 3.2 上报答题数据（report_data）
+
+```bash
+# 从上一步的 questions 中取第一个 question_id
+curl -s -X POST http://localhost:8200/api/v1/exam/report_data \
+  -H "user_id: $USER_ID" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_quiz_state_id": <上一步的id>,
+    "question_id": <第一个question_id>,
+    "status": 1,
+    "time_elapsed": 3.5
+  }'
+
+# 期望：返回 next_question_id 和 is_finished=false
+```
+
+### 3.3 数据一致性验证（写入后必查数据库，report_data 写 3 张表必须全部验证）
+
+```bash
+# 验证 1：UserQuestionState（答对/答错次数）
+/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -e \
+  "SELECT id, user_id, question_id, right_times, wrong_times FROM user_question_state WHERE question_id=<question_id> AND user_id=<user_id>;" 2>/dev/null
+# 期望：status=1（正确）时 right_times +1；status=0（错误）时 wrong_times +1
+
+# 验证 2：UserKnowledgeNodeMastery（知识点掌握度）
+/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -e \
+  "SELECT user_id, knowledge_node_id, right_times, wrong_times, continuous_right_times FROM user_knowledge_node_mastery WHERE user_id=<user_id> ORDER BY date_updated DESC LIMIT 5;" 2>/dev/null
+# 期望：答对时 right_times +1，continuous_right_times +1；答错时 wrong_times +1，continuous_right_times 清零
+
+# 验证 3：UserQuizState（答题进度）
+/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -e \
+  "SELECT id, is_finished, time_elapsed, current_question_id, wrong_questions, version FROM user_quiz_state WHERE id=<user_quiz_state_id>;" 2>/dev/null
+# 期望：time_elapsed 累加；答错时 question_id 出现在 wrong_questions 中；最后一题时 is_finished=1
+```
+
+### 3.4 report_data 越权测试（P0 必测）
+
+```bash
+# 取用户 A（user_id=1）的 user_quiz_state_id
+STATE_ID_A=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM user_quiz_state WHERE user_id=1 AND is_finished=0 LIMIT 1;" 2>/dev/null)
+QUESTION_ID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT questions FROM user_quiz_state WHERE id=$STATE_ID_A;" 2>/dev/null | python3 -c "import sys,json; d=json.load(sys.stdin); print(d[0])" 2>/dev/null)
+
+# 用用户 B（user_id=2）的身份，尝试对用户 A 的 quiz_state 上报答题
+curl -s -X POST http://localhost:8200/api/v1/exam/report_data \
+  -H "user_id: 2" \
+  -H "Content-Type: application/json" \
+  -d "{\"user_quiz_state_id\": $STATE_ID_A, \"question_id\": $QUESTION_ID, \"status\": 1, \"time_elapsed\": 1.0}"
+# 期望：404（filter 中有 user=session.user 约束，找不到记录）+ code=[1700]
+# 注意：返回的是 404 Not Found 而非 403 Forbidden——这是正确的安全设计（隐藏存在性）
+```
+
+### 3.5 未完成测试拦截逻辑
+
+```bash
+# 连续调用两次 new_quiz（第一次 reset_unfinished_quiz=false）
+# 第二次应返回 400 + code=[1702]
+curl -s -X POST http://localhost:8200/api/v1/exam/new_quiz \
+  -H "user_id: $USER_ID" \
+  -H "Content-Type: application/json" \
+  -d "{\"quiz_id\": $QUIZ_ID, \"reset_unfinished_quiz\": false}"
+```
+
+---
+
+## 四、班级模块测试
+
+### 4.1 用邀请码搜索班级
+
+```bash
+# 从数据库获取一个有效邀请码
+INV_CODE=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT invitation_code FROM classroom WHERE status='published' AND invitation_code IS NOT NULL LIMIT 1;" 2>/dev/null)
+
+curl -s "http://localhost:8200/api/v1/classroom/$INV_CODE/search" \
+  -H "user_id: 1"
+```
+
+### 4.2 加入班级
+
+```bash
+CLASSROOM_ID=$(/opt/homebrew/opt/mysql@8.0/bin/mysql -h 127.0.0.1 -P 3306 -u root -pxiaoxiang 'aixiaoxiang-enlighten' -sNe "SELECT id FROM classroom WHERE status='published' LIMIT 1;" 2>/dev/null)
+
+curl -s -X POST http://localhost:8200/api/v1/classroom/join \
+  -H "user_id: 1" \
+  -H "Content-Type: application/json" \
+  -d "{\"classRoom_id\": $CLASSROOM_ID, \"invitation_code\": \"$INV_CODE\"}"
+
+# 已加入的用户重复加入应返回 400 + code=[1204]
+```
+
+---
+
+## 五、状态机专项测试标准
+
+对每个涉及的状态字段，必须验证：
+
+### MicroCourseStatus（0→1→2→3）
+| 验证项 | 操作 | 期望 |
+|--------|------|------|
+| 正向：进行中→已完成 | 调用完成逻辑 | status=2 |
+| 越权：他人微课改状态 | 用其他 user_id | 403 + [1502] |
+| 已完成→再次提交 | 调用完成逻辑（幂等） | 不报错，返回当前状态 |
+
+### UserQuizState.is_finished（0→1）
+| 验证项 | 操作 | 期望 |
+|--------|------|------|
+| 正向：答完最后一题 | report_data 到最后一题 | is_finished=true |
+| 防重：未完成时新建同 exam quiz | reset_unfinished_quiz=false | 400 + [1702] |
+| 版本递增 | 完成后再次 new_quiz | version=上次+1 |
+| 答错记录 | status=0 上报 | wrong_questions 中有该 question_id |
+
+---
+
+## 六、边界测试清单
+
+| 接口 | 边界场景 | 期望 |
+|------|---------|------|
+| `/auth/login` | login_type=2 (DEVICE) | result=3, "Device login requires..." |
+| `/exam/new_quiz` | quiz_id 不存在 | 404 + [0801] |
+| `/exam/report_data` | question_id 不在 questions 列表中 | 404 + [0805] |
+| `/micro_course/{id}/info` | micro_course_id 不存在 | 404 + [1501] |
+| `/classroom/join` | 错误邀请码 | 400 + [1202] |
+| `/auth/refresh` | 过期的 refresh_token | 401 + [0401] |
+| `/exam/report_data` | status 超出 0-1 范围 | 422 (Pydantic 校验) |
+
+---
+
+## 七、回归触发规则（自动判断，无需用户指定）
+
+| 改动范围 | 回归策略 |
+|----------|----------|
+| 改动了 `core/auth.py` 或 `core/security/` | 必须回归：登录、Token刷新、所有鉴权接口、IP白名单绕过 |
+| 改动了 `dal/` 层 | 回归该模块全部接口 + 数据一致性验证 |
+| 改动了 `db_models/` | 强制数据一致性测试 + 状态机测试 |
+| 改动了 `exam/report_data.py` | 回归完整答题链路（new_quiz→report_data→完成） |
+| 改动了 `micro_course/` 任意文件 | 回归微课信息获取、状态更新、越权测试、重置 |
+| 改动了 `services/auth_service.py` | 回归4种登录类型 + 刷新 + 登出黑名单 |
+| 改动了 `dto/` 结构体 | 回归所有使用该 DTO 的接口 |
+
+---
+
+### Step 5 — 标准 Bug 报告
+
+```
+【Bug 报告】
+严重度：P0 阻断 / P1 严重 / P2 一般 / P3 轻微
+接口：[METHOD] /api/v1/xxx
+测试类型：[功能/边界/权限/状态机/数据一致性]
+复现步骤：
+  1. 发送请求：[完整 curl 命令]
+  2. 携带参数：[入参 JSON]
+  3. 观察结果：[实际返回]
+实际结果：[HTTP状态码 + 响应内容]
+期望结果：[期望的状态码和结构]
+失败定位：[文件名:行号] + 推测原因
+影响范围：[影响哪些功能/用户]
+数据库验证：[直查 MySQL 的 SQL 和结果]
+```
+
+**P0~P3 判定标准：**
+- P0：功能完全不可用，阻断主流程（登录失败/核心写入失败/数据损坏）
+- P1：核心功能异常，有明显错误但可绕过（越权未拦截/状态机跳跃）
+- P2：非核心功能异常，影响局部体验（错误提示不准确/边界处理异常）
+- P3：轻微问题（日志缺失/返回字段冗余）
+
+---
+
+## 八、测试结束后主动输出覆盖感知报告
+
+> **与 Step 4 的关系**：**「已改动代码测试报告」**已在 Step 4 完成改动面验证后**优先**输出；本节为**整轮收尾**（含扩展/回归后）的汇总。若本轮仅做了改动面验证、未做扩展测试，可将本节简化为「扩展未执行」并引用已交付的改动报告。
+>
+> **顺序强制**：最终收尾时，先列「已改动代码结论回顾」，再列「未测试接口汇总」，最后给「迭代级最终结论」。
+
+```
+## ✅ 本次迭代最终测试总结
+- 测试用例文档：`_ai_dev_pipeline/<YYYY-MM-DD>/test/test-<HHmm>-<业务描述>.md`
+- 覆盖统计：总计 X，已执行 X，通过 X，失败 X，阻塞 X
+- 数据库验证：✅ 一致 / ❌ 不一致（说明）
+- 状态机验证：✅ 通过 / ❌ 存在非法转换（说明）
+- 回归验证：✅ 未影响已有功能 / ❌ 发现回归问题（说明）
+
+### 1) 已改动代码结论回顾（重点）
+| 改动点 | 对应用例 | 结果 | 结论 |
+|--------|----------|------|------|
+|  |  | ✅/❌ |  |
+
+### 2) 新增改动接口参数核对（可直接给前端/开发对接）
+#### [METHOD] /api/v1/xxx
+- 入参：
+```json
+{
+  "path": {},
+  "query": {},
+  "body": {}
+}
+```
+- 结构依据：`<DTO/Schema 文件路径或类名>`；`<必要时：db_models/表字段>`
+- 出参：
+```json
+{
+  "code": 0,
+  "message": "success",
+  "data": {}
+}
+```
+- 判定：参数结构 ✅正确 / ❌不正确（说明）
+
+### 3) 关联回归接口列表与结果（次要）
+| 接口 | 回归结果（通过/失败） | 备注 |
+|------|------------------------|------|
+|  |  |  |
+
+### 4) 未测试接口汇总（次要）
+| 接口 | 原因 | 风险等级 | 后续动作 |
+|------|------|----------|----------|
+|  |  | 高/中/低 |  |
+
+### 5) 迭代级最终结论
+- 发布建议：[可提交 / 需修复后再验证]
+- 风险提示：[一句话列出残余风险]
+```
+
+**最终交付附录（强制）**：
+
+```markdown
+## 📦 本次新增接口（前端对接版，强制）
+
+### [METHOD] /api/v1/xxx
+- 入参：
+```json
+{
+  "path": {},
+  "query": {},
+  "body": {}
+}
+```
+- 返回：
+```json
+{
+  "code": 0,
+  "message": "success",
+  "data": {}
+}
+```
+- 要求：入参与返回均需为**全量结构**，不得省略字段、不得使用 `...`、不得以自然语言替代。
+
+### [METHOD] /api/v1/yyy
+- 入参：
+```json
+{
+  "path": {},
+  "query": {},
+  "body": {}
+}
+```
+- 返回：
+```json
+{
+  "detail": {
+    "code": "[xxxx]",
+    "message": "[xxxx] ...",
+    "data": null
+  }
+}
+```
+- 要求：入参与返回均需为**全量结构**，不得省略字段、不得使用 `...`、不得以自然语言替代。
+
+## 🔁 本次需求涉及到的接口（字段调整，强制）
+
+### [METHOD] /api/v1/zzz
+- 字段变更说明：
+  - [新增/删除/重命名/类型变化/可空性变化]
+- 影响说明：
+  - [前端适配点/兼容性/默认值]
+- 入参（全量）：
+```json
+{
+  "path": {},
+  "query": {},
+  "body": {}
+}
+```
+- 出参（全量）：
+```json
+{
+  "code": 0,
+  "message": "success",
+  "data": {}
+}
+```
+- 要求：字段调整接口的入参与出参必须**全量演示**，不得仅给受影响字段片段。
+
+## 🧪 关联业务回归结果（非新增接口且无字段调整，摘要）
+| 接口 | 回归结果 | 备注 |
+|------|----------|------|
+| [METHOD] /api/v1/zzz | ✅/❌ |  |
+```

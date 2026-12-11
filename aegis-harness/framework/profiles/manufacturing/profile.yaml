@@ -1,0 +1,170 @@
+name: manufacturing
+summary: modular monolith / manufacturing-style layout — contracts + 16 harness checks + kernel write paths
+version: "0.2.0"
+ceremony: standard
+lane: backend
+
+paths:
+  business_prefixes:
+    - "src/server/os_core/"
+    - "src/server/api/"
+    - "src/integration/"
+    - "src/server/db/"
+  test_prefixes:
+    - "src/tests/"
+  always_ok_prefixes:
+    - ".aegis/"
+    - ".cursor/"
+    - "contracts/"
+    - "docs/"
+    - "_factoryos_pipeline/"
+    - "_aegis_pipeline/"
+    - "scripts/"
+
+harness:
+  pytest_paths:
+    - "src/tests"
+  pytest_contract_workflow:
+    - "src/tests/contract"
+    - "src/tests/workflow"
+  pytest_full_regression:
+    - "src/tests/contract"
+    - "src/tests/workflow"
+    - "src/tests/integration"
+  tier_from_paths:
+    base_tier: contracts
+    default_tier: full
+    rules:
+      - prefix: "contracts/"
+        tier: contracts
+      - prefix: "src/server/os_core/"
+        tier: boundaries
+      - prefix: "src/integration/"
+        tier: boundaries
+      - prefix: "src/server/api/"
+        tier: step
+      - prefix: "src/apps/"
+        tier: step
+  checks:
+    - id: openapi
+      label: OpenAPI schema refs
+      command: "{python} -m aegis_govern.core.harness.launch check_openapi_schema_refs.py"
+      tiers: [contracts, boundaries, step, full]
+    - id: cmv
+      label: CMV sync
+      command: "{python} -m aegis_govern.core.harness.launch check_cmv_sync.py"
+      tiers: [contracts, boundaries, step, full]
+    - id: error_registry
+      label: Error registry SSOT
+      command: "{python} -m aegis_govern.core.harness.launch check_error_registry_sync.py"
+      tiers: [contracts, boundaries, step, full]
+    - id: import
+      label: Import boundaries
+      command: "{python} -m aegis_govern.core.harness.launch check_import_boundaries.py"
+      tiers: [boundaries, step, full]
+    - id: kernel_registry
+      label: os_core kernel registry
+      command: "{python} -m aegis_govern.core.harness.launch check_kernel_registry.py"
+      tiers: [boundaries, step, full]
+    - id: router_registry
+      label: API router registry
+      command: "{python} -m aegis_govern.core.harness.launch check_router_registry.py"
+      tiers: [boundaries, step, full]
+    - id: integration_registry
+      label: GIP integration registry
+      command: "{python} -m aegis_govern.core.harness.launch check_integration_registry.py"
+      tiers: [boundaries, step, full]
+    - id: registry_annotations
+      label: Registry annotations
+      command: "{python} -m aegis_govern.core.harness.launch check_registry_annotations.py"
+      tiers: [boundaries, step, full]
+    - id: legacy_paths
+      label: Legacy path cleanup
+      command: "{python} -m aegis_govern.core.harness.launch check_legacy_paths.py"
+      tiers: [step, full]
+    - id: repo_structure
+      label: Repo structure snapshot
+      command: "{python} -m aegis_govern.core.harness.launch check_repo_structure.py"
+      tiers: [step, full]
+    - id: structure_change
+      label: Structure change gate
+      command: "{python} -m aegis_govern.core.harness.launch check_structure_change.py"
+      tiers: [step, full]
+    - id: directory_readmes
+      label: Directory README manifest
+      command: "{python} -m aegis_govern.core.harness.launch check_directory_readmes.py"
+      tiers: [step, full]
+    - id: path_consistency
+      label: Docs path consistency
+      command: "{python} -m aegis_govern.core.harness.launch audit_path_consistency.py"
+      tiers: [step, full]
+    - id: redundancy
+      label: Code redundancy
+      command: "{python} -m aegis_govern.core.harness.launch check_code_redundancy.py"
+      tiers: [step, full]
+    - id: python_comments
+      label: Python Chinese comments
+      command: "{python} -m aegis_govern.core.harness.launch check_python_comments.py"
+      tiers: [step, full]
+    - id: devkit_profiles
+      label: DevKit app profiles
+      command: "{python} -m aegis_govern.core.harness.launch check_devkit_profiles.py"
+      tiers: [step, full]
+
+gate:
+  docs_sync:
+    command: "{python} -m aegis_govern.core.harness.launch docs_baseline.py gate"
+  harness_eval: native
+  harness_gc: native
+  comments:
+    python_prefixes:
+      - "src/server/os_core/"
+      - "src/server/api/"
+    full_roots:
+      - "src/server/os_core"
+      - "src/server/api"
+  static_quality:
+    lint_targets:
+      - "src/server"
+      - "src/tests"
+  pr_traceability:
+    plan_re: "(_aegis_pipeline|_factoryos_pipeline)/[^\\s)]+/plan/plan-[^\\s)]+\\.md"
+    ac_re: "\\b[A-Z][A-Z0-9]*-\\d{2}\\b"
+  pr:
+    extra_checks:
+      - id: static_quality
+        command: "{python} -m aegis_govern.core.checks.static_quality --with-comments"
+      - id: deptry
+        command: "{python} -m aegis_govern.core.checks.deptry"
+      - id: comments_full
+        command: "{python} -m aegis_govern.core.checks.comment_cli --full"
+
+mcp:
+  allowlist:
+    - server: aegis
+      always: true
+    - server: figma
+      stamps_required: [plan.ok]
+      agents: [pm, dev]
+      tools_allow:
+        - get_design_context
+        - get_screenshot
+      tools_deny:
+        - generate_figma_design
+  audit:
+    enabled: true
+    path: _aegis_pipeline/mcp
+
+skills:
+  bundled:
+    - skills/plan-review.skill.yaml
+
+agents:
+  - pm
+  - dev
+  - test
+  - verify
+
+init:
+  pipeline_dir: _aegis_pipeline
+  contracts_dir: contracts

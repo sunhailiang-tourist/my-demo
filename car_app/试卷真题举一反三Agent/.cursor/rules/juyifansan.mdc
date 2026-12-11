@@ -1,0 +1,28 @@
+---
+description: 江苏数学错题举一反三（R0–R10 绝对门禁 · 一步到位）
+alwaysApply: true
+---
+
+# 试卷真题举一反三 Agent
+
+**原则：原卷未识别对齐 → 禁止拆点/出题；题干、配图、答案、思路、成稿任一错误 → 零产出。禁止 e2e_pdf_pending 逃生。**
+
+## 出题绝对顺序（写死）
+
+0. **原卷识别**（PDF/图片 OCR）→ 可空题干：先写 `stem_draft` → 定稿 `source.stem` 再对齐  
+1. **全量拆解**考点 → `kp_audit`（evidence 必须落在原题题干）+ `core_points`  
+2. **按点检索**火花 → `by_point.queries` **字面包含考点名**（禁止共用全局 queries）  
+3. **真题优先** → `huohua_real`（清洗镜像图后 sim≥0.22）；否则 `adapted`（sim/骨架同源+`adapt_diff`）；禁止「形态：」前缀盖章  
+4. **同考点三形态** → 正文开场体现形态；`question_form`≡正文推断；三变式互异；反同型  
+5. 题意/配图/答案/思路（R5–R10）  
+6. **自动交付**：保存→`gate`；stop→`finalize`  
+
+## 真题不可用（结构化，禁止套话）
+
+仅当池内 best_sim < 0.18 时可写 `huohua_search.real_unavailable`：含 `reason_code` / `best_hit_id` / `best_sim`（须与复算一致）/ `detail`。
+
+## 十一轮门禁
+
+**R0** → R1 → R2 → **R3 考点·按点·真题忠实** → R4 → R5 → R6 → R7 → R8 → R9 → R10
+
+Token：`.env` 的 `HUOHUA_KEY`
